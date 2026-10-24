@@ -1,0 +1,5 @@
+transform,transform_source,n_columns
+log10,8.xlsx 标定表,37
+log10,含负值（必为 log10）,145
+log10_assumed,无对照无负值；量级 4–9，按 log10 峰面积处理,16
+raw,8.xlsx 标定表,33

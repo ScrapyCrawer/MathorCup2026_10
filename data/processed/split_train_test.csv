@@ -1,0 +1,251 @@
+beer,style,strat_group,split
+10,Low/No alcohol,Low/No alcohol,train
+86,Low/No alcohol,Low/No alcohol,train
+2,Low/No alcohol,Low/No alcohol,train
+83,Low/No alcohol,Low/No alcohol,test
+40,Low/No alcohol,Low/No alcohol,test
+247,Fruitbeer,Fruitbeer,test
+48,Dubbel,Dubbel,train
+165,Fruitbeer,Fruitbeer,train
+124,Pils/Lager,Pils/Lager,test
+207,Fruitbeer,Fruitbeer,test
+155,Low/No alcohol,Low/No alcohol,train
+141,Low/No alcohol,Low/No alcohol,train
+179,Flanders old brown,Flanders old brown,train
+33,Fruitbeer,Fruitbeer,train
+50,Fruitbeer,Fruitbeer,train
+227,Fruitbeer,Fruitbeer,train
+88,Kriek,Kriek,train
+77,Blond,Blond,test
+22,Wheat,Wheat,train
+81,Pils/Lager,Pils/Lager,train
+202,Stout/Porter,Stout/Porter,train
+64,Blond,Blond,train
+218,Pils/Lager,Pils/Lager,train
+96,Pils/Lager,Pils/Lager,train
+230,Pils/Lager,Pils/Lager,train
+44,Wheat,Wheat,train
+161,Flanders old brown,Flanders old brown,train
+195,Wheat,Wheat,train
+142,Wheat,Wheat,train
+137,Amber,Amber,train
+236,Brett/cofermented,Brett/cofermented,train
+223,Low/No alcohol,Low/No alcohol,train
+211,Lambic,Lambic,test
+190,Flanders old brown,Flanders old brown,test
+197,Wheat,Wheat,test
+228,Tripel,Tripel,train
+185,Pils/Lager,Pils/Lager,test
+166,Saison,Saison,train
+216,Scotch,Scotch,train
+200,West Flanders ale,West Flanders ale,train
+116,Lambic,Lambic,train
+139,Pils/Lager,Pils/Lager,train
+183,Saison,Saison,test
+111,Dubbel,Dubbel,train
+46,Blond,Blond,train
+213,Hoppy,Hoppy,test
+250,Faro,Other,train
+158,Amber,Amber,test
+224,Wheat,Wheat,train
+54,Kriek,Kriek,train
+5,Blond,Blond,train
+209,Pils/Lager,Pils/Lager,train
+58,Saison,Saison,train
+11,Amber,Amber,train
+56,Saison,Saison,train
+84,West Flanders ale,West Flanders ale,train
+172,Wheat,Wheat,train
+74,Faro,Other,train
+188,Stout/Porter,Stout/Porter,test
+20,Saison,Saison,train
+122,Brett/cofermented,Brett/cofermented,train
+169,Hoppy,Hoppy,train
+194,Dubbel,Dubbel,test
+160,Wheat,Wheat,test
+43,Amber,Amber,train
+100,Dubbel,Dubbel,train
+7,Saison,Saison,train
+62,Blond,Blond,test
+55,Hoppy,Hoppy,train
+26,West Flanders ale,West Flanders ale,test
+232,Kriek,Kriek,test
+151,Faro,Other,test
+61,Stout/Porter,Stout/Porter,test
+156,Kriek,Kriek,test
+138,Kriek,Kriek,train
+70,Blond,Blond,train
+113,Blond,Blond,test
+176,West Flanders ale,West Flanders ale,train
+105,Strong ale,Strong ale,train
+167,Flanders old brown,Flanders old brown,test
+59,Blond,Blond,train
+135,Tripel,Tripel,train
+82,Kriek,Kriek,train
+241,Kriek,Kriek,test
+128,Amber,Amber,train
+244,West Flanders ale,West Flanders ale,train
+178,West Flanders ale,West Flanders ale,test
+110,Blond,Blond,train
+231,Stout/Porter,Stout/Porter,train
+112,Brown,Brown,train
+219,Hoppy,Hoppy,train
+129,Brown,Brown,train
+42,Lambic,Lambic,train
+72,Hoppy,Hoppy,train
+186,Strong ale,Strong ale,train
+109,Brown,Brown,train
+246,Blond,Blond,train
+97,Hoppy,Hoppy,train
+87,Stout/Porter,Stout/Porter,train
+220,Kriek,Kriek,train
+201,Stout/Porter,Stout/Porter,train
+14,Brett/cofermented,Brett/cofermented,train
+173,Stout/Porter,Stout/Porter,train
+37,Strong ale,Strong ale,train
+119,Pils/Lager,Pils/Lager,train
+177,Fruitbeer,Fruitbeer,train
+106,Christmas,Christmas,train
+159,Flanders old brown,Flanders old brown,train
+90,Pils/Lager,Pils/Lager,train
+92,Amber,Amber,test
+93,Tripel,Tripel,train
+238,Blond,Blond,train
+76,Blond,Blond,train
+107,Dubbel,Dubbel,test
+205,Brut,Other,test
+206,Brown,Brown,test
+53,Brown,Brown,train
+24,Kriek,Kriek,train
+136,Blond,Blond,train
+69,Tripel,Tripel,test
+180,Christmas,Christmas,train
+49,Blond,Blond,test
+243,Wheat,Wheat,train
+134,Strong ale,Strong ale,test
+193,Blond,Blond,train
+39,Hoppy,Hoppy,test
+240,Tripel,Tripel,train
+12,Lambic,Lambic,train
+150,Brett/cofermented,Brett/cofermented,test
+23,Tripel,Tripel,test
+226,Strong ale,Strong ale,train
+29,Saison,Saison,test
+132,Saison,Saison,test
+16,Dubbel,Dubbel,train
+47,Tripel,Tripel,test
+164,Blond,Blond,test
+115,Lambic,Lambic,train
+149,Blond,Blond,train
+80,Hoppy,Hoppy,train
+120,Hoppy,Hoppy,train
+222,Brett/cofermented,Brett/cofermented,test
+18,Lambic,Lambic,test
+98,Brown,Brown,test
+221,Dubbel,Dubbel,train
+32,Amber,Amber,train
+27,Hoppy,Hoppy,train
+13,Christmas,Christmas,train
+174,Dubbel,Dubbel,train
+79,Hoppy,Hoppy,test
+118,West Flanders ale,West Flanders ale,train
+152,Wheat,Wheat,test
+184,Fruitbeer,Fruitbeer,train
+19,Amber,Amber,train
+145,Saison,Saison,train
+125,Blond,Blond,test
+6,Amber,Amber,test
+212,Stout/Porter,Stout/Porter,train
+78,Brown,Brown,train
+234,Blond,Blond,train
+147,Tripel,Tripel,train
+66,Tripel,Tripel,test
+249,Blond,Blond,train
+104,Strong ale,Strong ale,train
+101,Blond,Blond,train
+237,Brown,Brown,train
+127,Blond,Blond,train
+245,Tripel,Tripel,train
+191,Tripel,Tripel,train
+60,Christmas,Christmas,train
+51,Strong ale,Strong ale,train
+144,Lambic,Lambic,test
+28,Pils/Lager,Pils/Lager,test
+41,Lambic,Lambic,train
+153,Kriek,Kriek,train
+146,Scotch,Scotch,test
+168,Scotch,Scotch,test
+30,Blond,Blond,test
+36,Brown,Brown,test
+126,Amber,Amber,test
+162,Lambic,Lambic,train
+123,Stout/Porter,Stout/Porter,train
+130,Brut,Other,train
+8,Hoppy,Hoppy,train
+31,Hoppy,Hoppy,test
+52,Stout/Porter,Stout/Porter,test
+9,Hoppy,Hoppy,train
+204,Tripel,Tripel,train
+94,Blond,Blond,train
+131,Scotch,Scotch,train
+75,Lambic,Lambic,train
+34,Tripel,Tripel,train
+108,Brown,Brown,test
+187,Dubbel,Dubbel,train
+45,Tripel,Tripel,test
+154,Tripel,Tripel,train
+121,Blond,Blond,train
+242,Saison,Saison,train
+208,Wheat,Wheat,test
+38,Christmas,Christmas,test
+170,Strong ale,Strong ale,train
+214,Christmas,Christmas,train
+35,Blond,Blond,test
+215,Blond,Blond,train
+235,Strong ale,Strong ale,train
+89,Brown,Brown,train
+114,Hoppy,Hoppy,test
+181,Christmas,Christmas,test
+225,Strong ale,Strong ale,test
+57,Tripel,Tripel,test
+143,Hoppy,Hoppy,train
+133,Strong ale,Strong ale,train
+182,Stout/Porter,Stout/Porter,test
+17,Tripel,Tripel,train
+229,Wheat,Wheat,train
+148,Strong ale,Strong ale,train
+248,Blond,Blond,test
+65,Hoppy,Hoppy,train
+73,Blond,Blond,train
+198,Dubbel,Dubbel,test
+91,Strong ale,Strong ale,test
+217,Tripel,Tripel,train
+163,Tripel,Tripel,train
+68,Tripel,Tripel,test
+15,Tripel,Tripel,train
+1,Brut,Other,train
+71,Blond,Blond,train
+102,Christmas,Christmas,train
+140,Tripel,Tripel,train
+67,Stout/Porter,Stout/Porter,train
+210,Amber,Amber,train
+189,Tripel,Tripel,test
+233,Scotch,Scotch,train
+199,Tripel,Tripel,train
+63,Amber,Amber,train
+95,Christmas,Christmas,test
+25,Brown,Brown,train
+203,Brett/cofermented,Brett/cofermented,train
+85,Tripel,Tripel,train
+3,Blond,Blond,train
+21,Lambic,Lambic,train
+192,Brut,Other,train
+239,Tripel,Tripel,train
+117,Strong ale,Strong ale,train
+171,Tripel,Tripel,train
+103,Stout/Porter,Stout/Porter,train
+175,Strong ale,Strong ale,train
+196,Strong ale,Strong ale,train
+4,Strong ale,Strong ale,test
+99,Strong ale,Strong ale,test
+157,Tripel,Tripel,train

@@ -1,0 +1,232 @@
+feature,transform,frac_log_match,frac_raw_match,transform_source,column_unit,threshold_unit,threshold_mean,threshold_median,is_derived,missing,missing_rate
+acetaldehyde,log10,1.0,0.0,8.xlsx 标定表,log10 (unit unknown),mg/L,50.0,50.0,False,0,0.0
+CS2,log10,1.0,0.0,8.xlsx 标定表,log10 (unit unknown),ug/L,50.0,50.0,False,0,0.0
+DES,log10,1.0,0.0,8.xlsx 标定表,log10 (unit unknown),ug/L,1.2,1.2,False,0,0.0
+DMS,log10,1.0,0.0,8.xlsx 标定表,log10 (unit unknown),ug/L,17.25,19.0,False,0,0.0
+ethyl_2.methyl_butyrate,log10,1.0,0.0,8.xlsx 标定表,log10 (unit unknown),mg/L,0.027,0.027,False,0,0.0
+ethyl_acetate,log10,1.0,0.0,8.xlsx 标定表,log10 (unit unknown),mg/L,24.0,23.0,False,0,0.0
+ethyl_decanoate,log10,1.0,0.0,8.xlsx 标定表,log10 (unit unknown),mg/L,1.035,1.035,False,0,0.0
+ethyl_hexanoate,log10,1.0,0.0,8.xlsx 标定表,log10 (unit unknown),mg/L,0.23,0.225,False,0,0.0
+ethyl_isovalerate,log10,1.0,0.0,8.xlsx 标定表,log10 (unit unknown),mg/L,0.1,0.1,False,0,0.0
+ethyl_octanoate,log10,1.0,0.0,8.xlsx 标定表,log10 (unit unknown),mg/L,0.7,0.75,False,0,0.0
+ethyl_propionate,log10,1.0,0.0,8.xlsx 标定表,log10 (unit unknown),mg/L,10.0,10.0,False,0,0.0
+H2S,log10,1.0,0.0,8.xlsx 标定表,log10 (unit unknown),ug/L,3.5,3.5,False,0,0.0
+isoamyl_alcohol,log10,1.0,0.0,8.xlsx 标定表,log10 (unit unknown),mg/L,40.015,45.0,False,0,0.0
+isobutanol,log10,1.0,0.0,8.xlsx 标定表,log10 (unit unknown),mg/L,80.0,100.0,False,0,0.0
+isobutyl_acetate,log10,1.0,0.0,8.xlsx 标定表,log10 (unit unknown),mg/L,1.0,1.0,False,0,0.0
+isopentyl_acetate,log10,1.0,0.0,8.xlsx 标定表,log10 (unit unknown),mg/L,0.603333333,0.6,False,0,0.0
+MeSH,log10,1.0,0.0,8.xlsx 标定表,log10 (unit unknown),ug/L,,,False,0,0.0
+octyl_acetate,log10,1.0,0.0,8.xlsx 标定表,log10 (unit unknown),mg/L,0.5,0.5,False,0,0.0
+phenethyl_acetate,log10,1.0,0.0,8.xlsx 标定表,log10 (unit unknown),mg/L,1.763333333,1.29,False,0,0.0
+phenethyl_alcohol,log10,1.0,0.0,8.xlsx 标定表,log10 (unit unknown),mg/L,35.01,32.5,False,0,0.0
+X4VG,log10,1.0,0.0,8.xlsx 标定表,log10 (unit unknown),mg/L,0.206333333,0.2,False,0,0.0
+SO2.mg.L.,log10,1.0,0.0,8.xlsx 标定表,mg/L,mg/L,15.33333333,11.0,False,0,0.0
+acetic_acid.g.L.,log10,1.0,0.0,8.xlsx 标定表,g/L,g/L,0.14025,0.145,False,0,0.0
+ammonia.mg.L.,log10,1.0,0.0,8.xlsx 标定表,mg/L,mg/L,2.6,2.6,False,0,0.0
+color.EBC.,log10,1.0,0.0,8.xlsx 标定表,EBC,EBC,,,False,0,0.0
+betaglucan.mg.L.,log10,1.0,0.0,8.xlsx 标定表,mg/L,mg/L,,,False,0,0.0
+lactic_acid.mg.L.,log10,1.0,0.0,8.xlsx 标定表,mg/L,mg/L,416.6666667,400.0,False,0,0.0
+glycerol,log10,1.0,0.0,8.xlsx 标定表,log10 (unit unknown),g/L,4.433333333,2.0,False,0,0.0
+iron,log10,1.0,0.0,8.xlsx 标定表,log10 (unit unknown),mg/L,0.1,0.1,False,0,0.0
+pH,log10,1.0,0.0,8.xlsx 标定表,log10(pH),pH,,,False,0,0.0
+protein.g.L.,log10,1.0,0.0,8.xlsx 标定表,g/L,g/L,1.023933,0.846,False,0,0.0
+bitterness,log10,1.0,0.0,8.xlsx 标定表,log10 (unit unknown),IBU,5.0,5.0,False,0,0.0
+GFS,log10,1.0,0.0,8.xlsx 标定表,log10 (unit unknown),g/L,2.9,2.9,False,0,0.0
+ethanol..v.v.,log10,1.0,0.0,8.xlsx 标定表,v/v,v/v,1.757256,1.737199,False,0,0.0
+CO2.PSI.,log10,1.0,0.0,8.xlsx 标定表,PSI,PSI,,,False,0,0.0
+unfermentables,log10,1.0,0.0,8.xlsx 标定表,log10 (unit unknown),,,,False,0,0.0
+kcalperc,log10,1.0,0.0,8.xlsx 标定表,log10 (unit unknown),kcal%,,,False,0,0.0
+X1.propanol,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+X2.3.butanedione,raw,0.0,0.9875518672199171,8.xlsx 标定表,ug/L (assumed),mg/L,0.29925,0.09,False,9,0.036
+X3.methylbutanal,raw,0.0,0.9958677685950413,8.xlsx 标定表,ug/L (assumed),A.U.,,,False,7,0.028
+propylene.glycol,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+propyl.acetate,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+n.pentanol,log10_assumed,,,无对照无负值；量级 4–9，按 log10 峰面积处理,log10 (unit unknown),,,,False,0,0.0
+X2.methyl.1.butanol,log10_assumed,,,无对照无负值；量级 4–9，按 log10 峰面积处理,log10 (unit unknown),,,,False,0,0.0
+isopentyl.formate,log10_assumed,,,无对照无负值；量级 4–9，按 log10 峰面积处理,log10 (unit unknown),,,,False,0,0.0
+ethyl.isobutyrate,raw,0.0,0.9796747967479674,8.xlsx 标定表,ug/L (assumed),mg/L,2.6,2.6,False,1,0.004
+X3.methyl.2.butenal,log10_assumed,,,无对照无负值；量级 4–9，按 log10 峰面积处理,log10 (unit unknown),,,,False,0,0.0
+X2.methyltetrahydrofuran.3.one,raw,0.0,0.992,8.xlsx 标定表,ug/L (assumed),mg/L,,,False,0,0.0
+ethyl.butyrate,raw,0.0,0.9879518072289156,8.xlsx 标定表,ug/L (assumed),mg/L,0.45,0.45,False,0,0.0
+butyl.acetate,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+methylpyrazine,raw,0.0,0.9789915966386554,8.xlsx 标定表,ug/L (assumed),mg/L,1.0,1.0,False,12,0.048
+furfural,raw,0.0,0.9879032258064516,8.xlsx 标定表,ug/L (assumed),mg/L,60.0,37.5,False,1,0.004
+ethyl.lactate,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+X3Z.hexenol,raw,0.0,0.984,8.xlsx 标定表,ug/L (assumed),mg/L,,,False,0,0.0
+n.hexanol,raw,0.0,0.976,8.xlsx 标定表,ug/L (assumed),mg/L,,,False,0,0.0
+styrene,raw,0.0,0.996,8.xlsx 标定表,ug/L (assumed),mg/L,,,False,0,0.0
+X2.furanmethanol,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+X3.methyl.2.hexanol,log10_assumed,,,无对照无负值；量级 4–9，按 log10 峰面积处理,log10 (unit unknown),,,,False,0,0.0
+X3.furanmethanol,log10_assumed,,,无对照无负值；量级 4–9，按 log10 峰面积处理,log10 (unit unknown),,,,False,0,0.0
+X2.acetylfuran,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+X2.6.dimethyl.pyrazine,log10,,,含负值（必为 log10）,log10 (unit unknown),A.U.,,,False,0,0.0
+amyl.acetate,raw,0.0,0.9955156950672646,8.xlsx 标定表,ug/L (assumed),mg/L,,,False,27,0.108
+ethyl.tiglate,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+benzaldehyde,raw,0.0,0.9959514170040485,8.xlsx 标定表,ug/L (assumed),mg/L,,,False,0,0.0
+X5.methylfurfural,raw,0.0,0.9919678714859438,8.xlsx 标定表,ug/L (assumed),mg/L,,,False,0,0.0
+n.heptanol,log10_assumed,,,无对照无负值；量级 4–9，按 log10 峰面积处理,log10 (unit unknown),,,,False,0,0.0
+X1.octen.3.ol,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+X3.methylthio.propanol,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+isomaltol,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+X6.methyl.5.hepten.2.one,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+X2.pentyl.furan,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+ethyl.hex..3E..enoate,log10_assumed,,,无对照无负值；量级 4–9，按 log10 峰面积处理,log10 (unit unknown),,,,False,0,0.0
+alpha.phellandrene,log10,,,含负值（必为 log10）,log10 (unit unknown),A.U.,,,False,0,0.0
+dehydroxy.cis.linalool.oxide,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+hexyl.acetate,raw,0.0,0.984,8.xlsx 标定表,ug/L (assumed),mg/L,,,False,0,0.0
+isopentyl.butanoate,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+X2.ethyl.1.hexanol,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+beta.phellandrene,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+limonene,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+eucalyptol,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+benzyl.alcohol,raw,0.0,0.991869918699187,8.xlsx 标定表,ug/L (assumed),mg/L,,,False,0,0.0
+ethyl.hex..2E..enoate,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+phenylacetaldehyde,raw,0.0,0.9959677419354839,8.xlsx 标定表,ug/L (assumed),mg/L,,,False,1,0.004
+X.E..beta.ocimene,raw,0.0,0.9759036144578314,8.xlsx 标定表,ug/L (assumed),mg/L,,,False,0,0.0
+prenyl.isobutyrate,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+ethyl.furoate,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+ortho.cresol,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+ethyl.5.methylhexanoate,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+X2.acetylpyrrole,log10,,,含负值（必为 log10）,log10 (unit unknown),A.U.,,,False,0,0.0
+isoamyl.lactate,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+n.octanol,log10_assumed,,,无对照无负值；量级 4–9，按 log10 峰面积处理,log10 (unit unknown),,,,False,0,0.0
+cis.linalool.oxide,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+meta.cymenene,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+terpinolene,log10_assumed,,,无对照无负值；量级 4–9，按 log10 峰面积处理,log10 (unit unknown),,,,False,0,0.0
+linalool,raw,0.0,0.9878542510121457,8.xlsx 标定表,ug/L (assumed),mg/L,0.027285,0.0045,False,0,0.0
+nonan.2.ol,log10_assumed,,,无对照无负值；量级 4–9，按 log10 峰面积处理,log10 (unit unknown),,,,False,0,0.0
+n.nonanal,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+X2.methyl.benzofuran,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+heptyl.acetate,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+X4.methyl.1.pentanol,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+neo.allo.ocimene,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+x.methyl.1.octanol,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+trans.dihydro.beta.terpineol,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+cis.beta.terpineol,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+y.methyl.1.octanol,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+camphor,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+isobutyl.hexanoate,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+nerol.oxide,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+X.E..2.nonenal,raw,0.0,0.9919678714859438,8.xlsx 标定表,ug/L (assumed),mg/L,,,False,0,0.0
+cis.dihydro.beta.terpineol,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+X4.ethyl.phenol,log10,,,含负值（必为 log10）,log10 (unit unknown),A.U.,,,False,0,0.0
+isoborneol,log10_assumed,,,无对照无负值；量级 4–9，按 log10 峰面积处理,log10 (unit unknown),,,,False,0,0.0
+ethyl.benzoate,log10_assumed,,,无对照无负值；量级 4–9，按 log10 峰面积处理,log10 (unit unknown),,,,False,0,0.0
+n.nonanol,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+terpinen.4.ol,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+diethyl.succinate,raw,0.0,1.0,8.xlsx 标定表,ug/L (assumed),mg/L,,,False,0,0.0
+vinyl.caprylate,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+X1.alpha.terpineol,raw,0.0,0.992,8.xlsx 标定表,ug/L (assumed),mg/L,1.5,1.5,False,0,0.0
+ethyl..E..linalool,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+ethyl.nicotinate,raw,0.0,0.9838709677419355,8.xlsx 标定表,ug/L (assumed),mg/L,6.0,6.0,False,2,0.008
+citronellol,raw,0.0,0.992,8.xlsx 标定表,ug/L (assumed),mg/L,0.0245,0.0245,False,0,0.0
+nerol,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+hydroxy.methyl.furfural,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+E.ocimenone,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+cumin.aldehyde,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+ethyl.phenylacetate,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+isopentyl.hexanoate,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+geraniol,raw,0.0,0.9878048780487805,8.xlsx 标定表,ug/L (assumed),mg/L,0.0315,0.023,False,0,0.0
+beta.cyclohomocitral,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+E.cinnamaldehyde,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+n.decanol,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+neryl.formate,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+X4.ethyl.guaiacol,log10,,,含负值（必为 log10）,log10 (unit unknown),A.U.,,,False,0,0.0
+X2.undecanone,log10,,,含负值（必为 log10）,log10 (unit unknown),A.U.,,,False,0,0.0
+trans.dihydro.alpha.terpinyl.acetate,log10_assumed,,,无对照无负值；量级 4–9，按 log10 峰面积处理,log10 (unit unknown),,,,False,0,0.0
+terpinen.4.ol.acetate,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+X2.undecanol,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+delta.terpinyl.acetate,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+X.E.E..2.4.decadienal,raw,0.0,0.9959839357429718,8.xlsx 标定表,ug/L (assumed),mg/L,,,False,0,0.0
+methyl.geranate,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+car.3.en.2.one,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+dimethoxy..E..citral,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+X2.butyloctanoate,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+X4.methoxysalicylaldehyde,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+ethyl.hydrocinnamate,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+eugenol,raw,0.0,0.996,8.xlsx 标定表,ug/L (assumed),mg/L,,,False,0,0.0
+gamma.nonalactone,raw,0.0,0.992,8.xlsx 标定表,ug/L (assumed),mg/L,,,False,0,0.0
+methyl.para.anisate,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+X.E..beta.damascenone,raw,0.0,0.996,8.xlsx 标定表,ug/L (assumed),mg/L,,,False,0,0.0
+ethyl..9..decenoate,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+vanillin,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+geosmin,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+dodecanal,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+X4.8.alpha.epoxy.caryophyllane,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+E.caryophyllene,raw,0.0,0.996,8.xlsx 标定表,ug/L (assumed),mg/L,0.28,0.23,False,0,0.0
+X.E..alpha.ionone,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+perillyl.acetate,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+beta.humulene,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+X2.phenyl.ethyl.butyrate,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+X.Z..beta.farnesene,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+pentyl.octanoate,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+X.E..beta.farnesene,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+X2.methylbutyl.octanoate,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+alpha.humulene,raw,0.0,0.996,8.xlsx 标定表,ug/L (assumed),mg/L,0.625,0.625,False,0,0.0
+neryl.propanoate,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+X9.epi..E..caryophyllene,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+ethyl..E..cinnamate,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+linalool.isovalerate,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+alpha.terpinyl.isobutanoate,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+n.dodecanol,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+germacrene.D,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+X.E..beta.ionone,log10_assumed,,,无对照无负值；量级 4–9，按 log10 峰面积处理,log10 (unit unknown),,,,False,0,0.0
+valencene,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+neryl.isobutanoate,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+E.methyl.isoeugenol,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+X.Z..dihydro.apofarnesal,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+butylated.hydroxytoluene,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+X.E..dihydro.apofarnesal,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+Z.nerolidol,raw,0.0,0.992,8.xlsx 标定表,ug/L (assumed),mg/L,25.0,25.0,False,0,0.0
+X.E..ortho.methoxy.cinnamaldehyde,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+alpha.calacorene,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+E.nerolidol,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+dihydroisocaryophyllene.epoxide,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+caryophyllene.alcohol,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+neryl.isovalerate,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+spathulenol,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+caryophyllene.oxide,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+humulene.epoxide.II,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+alloaromadendrene.epoxide,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+X1.10.di.epi.cubenol,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+isopropyl.laurate,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+caryophylla.4.12..8.13..dien.5.alpha.ol,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+gamma.eudesmol,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+alpha.muurolol,log10,,,含负值（必为 log10）,log10 (unit unknown),A.U.,,,False,0,0.0
+X1.2.dihydro.8.hydroxy..2E..linalool,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+tau.cadinol,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+selin.11.en.4.alpha.ol,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+alpha.eudesmol,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+X14.hydroxy.9.epi..E..caryophyllene,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+tau.muurolol,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+n.tetradecanol,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+foeniculin,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+cadalene,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+X2.3.dihydro.farnesol,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+X2E.6Z.farnesal,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+caryophyllene.acetate,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+X14.hydroxy.alpha.humulene,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+X2Z.6E.farnesal,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+X2Z.6Z.farnesol,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+X2Z.6E.farnesol,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+ambroxide,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+benzyl.benzoate,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+X2E.6E.methyl.farnesoate,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+ethyl.tetradecanoate,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+X2.ethylhexylsalicylate,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+isopropyl.tetradecanoate,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+ethyl.pentadecanoate,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+methyl.hexadecanoate,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+Z.Z.geranyl.linalool,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+ethyl.hexadecanoate,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+manool.oxide,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+X13.epi.manool.oxide,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+isopropyl.hexadecanoate,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+manool,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+ethyl.octadecanoate,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,False,0,0.0
+ethyl.pentanoate,raw,0.0,0.984,8.xlsx 标定表,ug/L (assumed),,,,False,0,0.0
+X2.ethyl.3.methylpyrazine,raw,0.0,0.9919678714859438,8.xlsx 标定表,ug/L (assumed),A.U.,,,False,0,0.0
+esters_sum,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,True,0,0.0
+aroma_hops_sum,log10_assumed,,,无对照无负值；量级 4–9，按 log10 峰面积处理,log10 (unit unknown),,,,True,13,0.052
+acids_sum,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,True,0,0.0
+sulfur_sum,log10,,,含负值（必为 log10）,log10 (unit unknown),,,,True,0,0.0
