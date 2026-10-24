@@ -44,3 +44,8 @@
 
 - 图：`output/q1/figure/README.md`
 - 表：`output/q1/table/README.md`
+
+## 外部一致性
+
+- `consumer_categories_7.csv`：250 × 10 消费端类别画像
+- `consumer_category_map.csv`：7.csv 列到词典类别的映射
