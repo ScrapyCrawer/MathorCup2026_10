@@ -1,0 +1,6 @@
+﻿dimension,compound,rho_label,in_top3,top3_rank,final_rank,boot_freq
+dms,DMS,0.0878601285304347,False,,25,0.055
+diacetyl,X2.3.butanedione,-0.1010210231623724,False,,75,0.0
+X4vg,X4VG,0.4726175296122828,True,1.0,1,1.0
+t2n,X.E..2.nonenal,-0.1505011733488238,False,,45,0.0
+stale_hops,alpha.humulene,-0.0308404262219614,False,,39,0.0

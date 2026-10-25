@@ -1,0 +1,16 @@
+﻿channel_a,channel_b,mean_jaccard,n_dim
+xgb_gain,xgb_shap,0.1979999999999999,50
+xgb_gain,pls2,0.08,50
+xgb_gain,enet,0.118,50
+xgb_gain,prior6,0.1939999999999999,50
+xgb_gain,univariate,0.228,50
+xgb_shap,pls2,0.144,50
+xgb_shap,enet,0.2179999999999999,50
+xgb_shap,prior6,0.18,50
+xgb_shap,univariate,0.256,50
+pls2,enet,0.23,50
+pls2,prior6,0.094,50
+pls2,univariate,0.106,50
+enet,prior6,0.1819999999999999,50
+enet,univariate,0.1879999999999999,50
+prior6,univariate,0.386,50

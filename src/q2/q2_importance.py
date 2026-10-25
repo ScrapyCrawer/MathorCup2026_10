@@ -32,7 +32,7 @@ import pandas as pd
 from scipy import stats
 from sklearn.cross_decomposition import PLSRegression
 from sklearn.exceptions import ConvergenceWarning
-from sklearn.linear_model import ElasticNetCV
+from sklearn.linear_model import ElasticNet, ElasticNetCV
 
 try:
     import xgboost as xgb
@@ -141,6 +141,19 @@ def fit_xgb(Xf: pd.DataFrame, Y: pd.DataFrame, params: dict | None = None):
             pd.DataFrame(shap, index=Xf.columns, columns=Y.columns))
 
 
+def fit_xgb_gain(X: pd.DataFrame, Y: pd.DataFrame,
+                 n_estimators: int = 150, n_jobs: int = 1) -> pd.DataFrame:
+    """只取 gain 的轻量 XGBoost，供 bootstrap 使用。"""
+    p = dict(XGB_PARAMS)
+    p["n_estimators"] = n_estimators
+    p["n_jobs"] = n_jobs
+    gain = np.zeros((X.shape[1], Y.shape[1]))
+    for j, d in enumerate(Y.columns):
+        m = xgb.XGBRegressor(**p).fit(X, Y[d].to_numpy())
+        gain[:, j] = m.feature_importances_
+    return pd.DataFrame(gain, index=X.columns, columns=Y.columns)
+
+
 def fit_pls(Xs: pd.DataFrame, Y: pd.DataFrame, k: int = 10) -> pd.DataFrame:
     """PLS2 多输出系数；返回 |coef| 的 231×50 矩阵。"""
     m = PLSRegression(n_components=k, scale=False).fit(Xs, Y)
@@ -177,6 +190,22 @@ def fit_enet(Xs: pd.DataFrame, Y: pd.DataFrame, seed: int = 42):
                          n_nonzero=int((m.coef_ != 0).sum())))
     return (pd.DataFrame(coef, index=Xs.columns, columns=Y.columns),
             pd.DataFrame(rows))
+
+
+def fit_enet_fixed(Xs: pd.DataFrame, Y: pd.DataFrame,
+                   params: pd.DataFrame) -> pd.DataFrame:
+    """固定全样本 ElasticNet 超参数，供 bootstrap 快速重采样。"""
+    coef = np.zeros((Xs.shape[1], Y.shape[1]))
+    pm = params.set_index("dimension")
+    for j, d in enumerate(Y.columns):
+        if d not in pm.index:
+            continue
+        alpha = float(pm.loc[d, "alpha"])
+        l1 = float(pm.loc[d, "l1_ratio"])
+        m = ElasticNet(alpha=alpha, l1_ratio=l1,
+                       max_iter=5000).fit(Xs, Y[d].to_numpy())
+        coef[:, j] = m.coef_
+    return pd.DataFrame(coef, index=Xs.columns, columns=Y.columns)
 
 
 def build_prior6(chem: pd.DataFrame, thr: pd.DataFrame,

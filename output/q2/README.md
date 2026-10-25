@@ -2,14 +2,14 @@
 
 ## 当前进度
 
-已完成 **共表达图与模块分析**、**六通道逐维重要性**；下一步做 Top-3 融合、bootstrap 稳定性与化学合理性。
+已完成 **共表达图与模块分析**、**六通道逐维重要性**、**Top-3 融合与 bootstrap 稳定性**；下一步做化学合理性与阈值核查。
 
 | 步骤 | 文件 | 状态 |
 |---|---|---|
 | 数据预处理 + 共表达图构建 | `src/q2/01_preprocess.ipynb` | 已完成 |
 | 模块、中心性、模块-感官、富集、k 敏感性 | `src/q2/02_graph.ipynb` | 已完成 |
 | 逐维重要性（六通道） | `src/q2/03_importance.ipynb` | 已完成 |
-| Top-3 融合、bootstrap、Jaccard | `src/q2/04_stability.ipynb` | 待做 |
+| Top-3 融合、bootstrap、Jaccard | `src/q2/04_stability.ipynb` | 已完成 |
 | 化学合理性、阈值核查、外部验证 | `src/q2/05_rationality.ipynb` | 待做 |
 
 ## 数据流
@@ -25,11 +25,21 @@
                           03_importance.ipynb → 逐维重要性六通道
                                               │
                                               ↓
-                          04_stability.ipynb → Top-3 + bootstrap + Jaccard
+                          04_stability.ipynb → 最终 Top-3 + bootstrap 频率 + Jaccard
                                               │
                                               ↓
                           05_rationality.ipynb → 化学解释 + 阈值核查
 ```
+
+## 关键结论（Top-3 稳定性）
+
+- **200 次 bootstrap**，每次有放回抽 250 个样本；重算 XGB-gain、PLS2、ElasticNet，SHAP/6.csv/单变量用全样本固定值。总耗时约 148 秒（8 进程）。
+- **最终表**：50 维 × Top-3 = 150 条；稳定性 **高 72、 中 58、 低 20**（频率阈值 0.7/0.4）。
+- **规则敏感性**：0.6/0.4 与“纯频率”的平均 Top-3 Jaccard 为 **0.950**，与“纯融合”为 **0.850**；“纯融合 vs 纯频率”为 **0.814**。0.6/0.4 与纯频率高度接近，说明主结果不是靠 0.6/0.4 这一个系数撑住的；换规则后 Top-3 仍然基本一致。
+- **方法间 Top-3 Jaccard** 很低：六条通道两两均值 0.08–0.39；Top-3 比 Top-20 更不稳定，单通道不能直接下结论。
+- **缺陷维度初查**：`X4vg` 的 Top-1 是 4-vinylguaiacol（ρ=0.473，频率 1.000）；但 `dms` 的 DMS 最终排名 25（ρ=0.088，频率 0.055）、`diacetyl` 的 2,3-butanedione 排名 75（ρ=−0.101，频率 0）、`t2n` 的 (E)-2-nonenal 排名 45（ρ=−0.151，频率 0）、`stale_hops` 的 alpha-humulene 排名 39（ρ=−0.031，频率 0）。这四个维度要在 05 标注“统计上不支撑/化学证据不足”，不能硬凑已知化合物。
+- **去冗余**：本数据下 Top-3 没有出现 `|ρ|>0.9` 的重复对，`raw_rank == rank`，去冗余规则未触发。
+- **示例**：`alcohol` 为 Ethyl octanoate、Acetaldehyde、Ethyl hexanoate；`A_hops_citrus` 为 Citronellol、Linalool、Geraniol；`A_malt_all` 为 Acetaldehyde、Methanethiol、Octyl acetate。
 
 ## 关键结论（重要性通道）
 
@@ -52,14 +62,15 @@
 
 ## 文件索引
 
-- 图：`output/q2/figure/f01`–`f09`，逐图说明见 `output/q2/figure/README.md`
-- 表：`output/q2/table/t01`–`t17`，逐表说明见 `output/q2/table/README.md`
+- 图：`output/q2/figure/f01`–`f12`，逐图说明见 `output/q2/figure/README.md`
+- 表：`output/q2/table/t01`–`t24`，逐表说明见 `output/q2/table/README.md`
 - 中间结果：`data/processed/q2/`
   - `node_metadata.csv`、`graph_edges.csv`、`graph_nodes.csv`、`graph_modules.csv`
   - `module_sensory.csv`、`module_enrichment_origin.csv`、`module_enrichment_class.csv`
   - `graph_null_modularity.csv`、`knn_sensitivity.csv`、`graph_summary.json`
   - `importance_*.csv`、`importance_scores.csv`、`importance_consensus.csv`、`top10_preliminary.csv`
-- 核心代码：`src/q2/q2_graph.py`、`src/q2/q2_importance.py`
+  - `bootstrap_frequency.csv`、`final_top3.csv`、`method_jaccard*.csv`、`rule_sensitivity.csv`、`stability_summary.csv`、`defect_check.csv`
+- 核心代码：`src/q2/q2_graph.py`、`src/q2/q2_importance.py`、`src/q2/q2_stability.py`
 
 ## 口径与限制
 

@@ -1,0 +1,151 @@
+﻿dimension,rank,feature,node,module,chemical_class,origin,feature_type,final_score,fused_score,boot_freq,stability,raw_rank,gate
+A_malt_all,1,acetaldehyde,Acetaldehyde,M03,aldehyde,Yeast,compound,0.8952070484581498,0.9486784140969162,0.815,high,1,ok
+A_malt_all,2,MeSH,Methanethiol,M03,sulfur,Yeast,compound,0.8175242290748899,0.8392070484581498,0.785,high,2,ok
+A_malt_all,3,octyl_acetate,Octyl acetate,M06,ester,Yeast,compound,0.6971101321585903,0.8918502202643172,0.405,medium,3,ok
+A_malt_grain,1,octyl_acetate,Octyl acetate,M06,ester,Yeast,compound,0.7792951541850219,0.93215859030837,0.55,medium,1,ok
+A_malt_grain,2,phenethyl_alcohol,Phenethyl alcohol,M03,alcohol,Yeast,compound,0.7757268722466961,0.9262114537444934,0.55,medium,2,ok
+A_malt_grain,3,Z.nerolidol,Z-nerolidol,M04,alcohol,Hops,compound,0.7449867841409692,0.914977973568282,0.49,medium,3,ok
+A_malt_bread,1,glycerol,Glycerol,M03,alcohol,Yeast,compound,0.8346343612334801,0.931057268722467,0.69,medium,1,exploratory
+A_malt_bread,2,acetaldehyde,Acetaldehyde,M03,aldehyde,Yeast,compound,0.766101321585903,0.8935022026431718,0.575,medium,2,exploratory
+A_malt_bread,3,ethyl.tiglate,Ethyl tiglate,M01,ester,Yeast,compound,0.6381321585903084,0.8502202643171806,0.32,low,3,exploratory
+A_malt_cara,1,octyl_acetate,Octyl acetate,M06,ester,Yeast,compound,0.8535242290748899,0.9392070484581498,0.725,high,1,ok
+A_malt_cara,2,furfural,Furfural,M06,aldehyde,Malt,compound,0.7330837004405286,0.871806167400881,0.525,medium,2,ok
+A_malt_cara,3,acetaldehyde,Acetaldehyde,M03,aldehyde,Yeast,compound,0.7228105726872246,0.7980176211453743,0.61,medium,3,ok
+A_malt_burn,1,MeSH,Methanethiol,M03,sulfur,Yeast,compound,0.8746519823788547,0.9277533039647576,0.795,high,1,ok
+A_malt_burn,2,methylpyrazine,Methylpyrazine,M06,pyrazine,Malt,compound,0.873762114537445,0.8696035242290749,0.88,high,2,ok
+A_malt_burn,3,DES,Diethyl sulfide,M03,sulfur,Yeast,compound,0.6117577092511013,0.7829295154185022,0.355,low,3,ok
+A_hops_all,1,ethyl_octanoate,Ethyl octanoate,M03,ester,Yeast,compound,0.9349867841409693,0.964977973568282,0.89,high,1,ok
+A_hops_all,2,DMS,Dimethyl sulfide,M03,sulfur,Malt,compound,0.9142907488986785,0.9704845814977974,0.83,high,2,ok
+A_hops_all,3,linalool,Linalool,M05,alcohol,Hops,compound,0.8921233480176212,0.9768722466960352,0.765,high,3,ok
+A_hops_citrus,1,citronellol,Citronellol,M05,alcohol,Hops,compound,0.9715066079295156,0.9925110132158592,0.94,high,1,ok
+A_hops_citrus,2,linalool,Linalool,M05,alcohol,Hops,compound,0.8968810572687225,0.9848017621145374,0.765,high,2,ok
+A_hops_citrus,3,geraniol,Geraniol,M05,alcohol,Hops,compound,0.6680396475770924,0.880066079295154,0.35,low,3,ok
+A_hops_tropical,1,DMS,Dimethyl sulfide,M03,sulfur,Malt,compound,0.9910132158590308,0.985022026431718,1.0,high,1,exploratory
+A_hops_tropical,2,linalool,Linalool,M05,alcohol,Hops,compound,0.7215770925110132,0.879295154185022,0.485,medium,2,exploratory
+A_hops_tropical,3,X4VG,4-vinylguaiacol,M05,phenol,Yeast,compound,0.6066167400881057,0.8343612334801762,0.265,low,3,exploratory
+A_hops_noble,1,ethyl_octanoate,Ethyl octanoate,M03,ester,Yeast,compound,0.9925638766519824,0.994273127753304,0.99,high,1,ok
+A_hops_noble,2,ethyl_decanoate,Ethyl decanoate,M07,ester,Yeast,compound,0.9412775330396476,0.9854625550660792,0.875,high,2,ok
+A_hops_noble,3,DMS,Dimethyl sulfide,M03,sulfur,Malt,compound,0.733215859030837,0.9220264317180616,0.45,medium,3,ok
+A_hops_woody,1,ethyl_2.methyl_butyrate,Ethyl 2-methylbutyrate,M04,ester,Others,compound,0.9444757709251104,0.9607929515418504,0.92,high,1,ok
+A_hops_woody,2,ethyl_decanoate,Ethyl decanoate,M07,ester,Yeast,compound,0.659136563876652,0.8618942731277534,0.355,low,2,ok
+A_hops_woody,3,isobutanol,Isobutanol,M03,alcohol,Yeast,compound,0.6175418502202642,0.8359030837004404,0.29,low,3,ok
+A_esters_all,1,acetaldehyde,Acetaldehyde,M03,aldehyde,Yeast,compound,0.97552422907489,0.9892070484581498,0.955,high,1,ok
+A_esters_all,2,isopentyl_acetate,Isoamyl acetate,M03,ester,Yeast,compound,0.7554449339207048,0.9290748898678414,0.495,medium,2,ok
+A_esters_all,3,lactic_acid.mg.L.,Lactic acid,M04,acid,Wild flora,compound,0.7058942731277533,0.9198237885462556,0.385,low,3,ok
+A_esters_ethac,1,acetaldehyde,Acetaldehyde,M03,aldehyde,Yeast,compound,0.9564845814977974,0.9841409691629956,0.915,high,1,ok
+A_esters_ethac,2,ethyl_acetate,Ethyl acetate,M03,ester,Yeast,compound,0.9469162995594712,0.978193832599119,0.9,high,2,ok
+A_esters_ethac,3,glycerol,Glycerol,M03,alcohol,Yeast,compound,0.6940176211453745,0.9466960352422908,0.315,low,3,ok
+A_esters_isoaa,1,isopentyl_acetate,Isoamyl acetate,M03,ester,Yeast,compound,0.9784669603524228,0.9874449339207048,0.965,high,1,ok
+A_esters_isoaa,2,n.hexanol,N-hexanol,M03,alcohol,Yeast,compound,0.870079295154185,0.9101321585903084,0.81,high,2,ok
+A_esters_isoaa,3,isoamyl_alcohol,Isoamyl alcohol,M03,alcohol,Yeast,compound,0.7943436123348018,0.9605726872246696,0.545,medium,3,ok
+A_esters_flower,1,beta.phellandrene,Beta-phellandrene,M05,terpene,Hops,compound,0.8415859030837006,0.9026431718061676,0.75,high,1,exploratory
+A_esters_flower,2,geraniol,Geraniol,M05,alcohol,Hops,compound,0.6964185022026431,0.8840308370044052,0.415,medium,2,exploratory
+A_esters_flower,3,X.E..beta.ionone,E-β-ionone,M02,ketone,Hops,compound,0.6646696035242291,0.8744493392070485,0.35,low,3,exploratory
+A_esters_fruity,1,beta.phellandrene,Beta-phellandrene,M05,terpene,Hops,compound,0.9271894273127752,0.9019823788546256,0.965,high,1,ok
+A_esters_fruity,2,lactic_acid.mg.L.,Lactic acid,M04,acid,Wild flora,compound,0.6415594713656387,0.8325991189427312,0.355,low,2,ok
+A_esters_fruity,3,neryl.formate,Neryl formate,M04,ester,Hops,compound,0.6278502202643172,0.8530837004405287,0.29,low,3,ok
+F_malt_all,1,acetaldehyde,Acetaldehyde,M03,aldehyde,Yeast,compound,0.986237885462555,0.980396475770925,0.995,high,1,ok
+F_malt_all,2,methylpyrazine,Methylpyrazine,M06,pyrazine,Malt,compound,0.8048986784140968,0.8814977973568281,0.69,medium,2,ok
+F_malt_all,3,MeSH,Methanethiol,M03,sulfur,Yeast,compound,0.7519471365638766,0.9099118942731276,0.515,medium,3,ok
+F_malt_grain,1,acetaldehyde,Acetaldehyde,M03,aldehyde,Yeast,compound,0.7917533039647577,0.8962555066079295,0.635,medium,1,exploratory
+F_malt_grain,2,octyl_acetate,Octyl acetate,M06,ester,Yeast,compound,0.7387224669603523,0.9145374449339206,0.475,medium,2,exploratory
+F_malt_grain,3,X2.3.butanedione,Diacetyl,M08,ketone,Yeast,compound,0.6459559471365639,0.7832599118942731,0.44,medium,3,exploratory
+F_malt_bread,1,acetaldehyde,Acetaldehyde,M03,aldehyde,Yeast,compound,0.925726872246696,0.9762114537444934,0.85,high,1,ok
+F_malt_bread,2,glycerol,Glycerol,M03,alcohol,Yeast,compound,0.904863436123348,0.9381057268722466,0.855,high,2,ok
+F_malt_bread,3,MeSH,Methanethiol,M03,sulfur,Yeast,compound,0.8417180616740088,0.952863436123348,0.675,medium,3,ok
+F_malt_cara,1,acetaldehyde,Acetaldehyde,M03,aldehyde,Yeast,compound,0.9870308370044052,0.9817180616740088,0.995,high,1,ok
+F_malt_cara,2,octyl_acetate,Octyl acetate,M06,ester,Yeast,compound,0.8489955947136563,0.9383259911894272,0.715,high,2,ok
+F_malt_cara,3,phenethyl_alcohol,Phenethyl alcohol,M03,alcohol,Yeast,compound,0.6802995594713657,0.8438325991189428,0.435,medium,3,ok
+F_malt_burn,1,MeSH,Methanethiol,M03,sulfur,Yeast,compound,0.9587665198237888,0.9812775330396476,0.925,high,1,ok
+F_malt_burn,2,ethyl_decanoate,Ethyl decanoate,M07,ester,Yeast,compound,0.8585814977973569,0.9409691629955949,0.735,high,2,ok
+F_malt_burn,3,methylpyrazine,Methylpyrazine,M06,pyrazine,Malt,compound,0.7461057268722466,0.8801762114537445,0.545,medium,3,ok
+F_hops_all,1,DMS,Dimethyl sulfide,M03,sulfur,Malt,compound,0.8999647577092511,0.9566079295154184,0.815,high,1,ok
+F_hops_all,2,ethyl_octanoate,Ethyl octanoate,M03,ester,Yeast,compound,0.8481850220264315,0.9403083700440528,0.71,high,2,ok
+F_hops_all,3,linalool,Linalool,M05,alcohol,Hops,compound,0.7206872246696036,0.9211453744493392,0.42,medium,3,ok
+F_hops_citrus,1,citronellol,Citronellol,M05,alcohol,Hops,compound,0.8812863436123348,0.9588105726872246,0.765,high,1,ok
+F_hops_citrus,2,DMS,Dimethyl sulfide,M03,sulfur,Malt,compound,0.7327577092511015,0.9079295154185024,0.47,medium,2,ok
+F_hops_citrus,3,geraniol,Geraniol,M05,alcohol,Hops,compound,0.7023348017621145,0.9372246696035242,0.35,low,3,ok
+F_hops_tropical,1,DMS,Dimethyl sulfide,M03,sulfur,Malt,compound,0.9290308370044054,0.9817180616740088,0.85,high,1,ok
+F_hops_tropical,2,hexyl.acetate,Hexyl acetate,M04,ester,Yeast,compound,0.8109251101321585,0.9015418502202642,0.675,medium,2,ok
+F_hops_tropical,3,geraniol,Geraniol,M05,alcohol,Hops,compound,0.7723612334801762,0.9572687224669604,0.495,medium,3,ok
+F_hops_noble,1,ethyl_octanoate,Ethyl octanoate,M03,ester,Yeast,compound,0.9676299559471366,0.9693832599118944,0.965,high,1,ok
+F_hops_noble,2,glycerol,Glycerol,M03,alcohol,Yeast,compound,0.78184140969163,0.9297356828193832,0.56,medium,2,ok
+F_hops_noble,3,ethyl_decanoate,Ethyl decanoate,M07,ester,Yeast,compound,0.7798061674008809,0.9363436123348016,0.545,medium,3,ok
+F_hops_woody,1,isobutanol,Isobutanol,M03,alcohol,Yeast,compound,0.9631718061674008,0.9552863436123348,0.975,high,1,ok
+F_hops_woody,2,ethyl_decanoate,Ethyl decanoate,M07,ester,Yeast,compound,0.8039911894273127,0.9266519823788546,0.62,medium,2,ok
+F_hops_woody,3,X.E..2.nonenal,E-2-nonenal,M08,aldehyde,Others,compound,0.6332334801762115,0.8687224669603525,0.28,low,3,ok
+F_esters_all,1,acetaldehyde,Acetaldehyde,M03,aldehyde,Yeast,compound,0.9744669603524228,0.9874449339207048,0.955,high,1,ok
+F_esters_all,2,phenethyl_alcohol,Phenethyl alcohol,M03,alcohol,Yeast,compound,0.7366872246696036,0.9211453744493392,0.46,medium,2,ok
+F_esters_all,3,isoamyl_alcohol,Isoamyl alcohol,M03,alcohol,Yeast,compound,0.7303083700440529,0.9171806167400882,0.45,medium,3,ok
+F_esters_ethac,1,ethyl_acetate,Ethyl acetate,M03,ester,Yeast,compound,0.9917885462555066,0.989647577092511,0.995,high,1,ok
+F_esters_ethac,2,acetaldehyde,Acetaldehyde,M03,aldehyde,Yeast,compound,0.9694273127753305,0.9823788546255507,0.95,high,2,ok
+F_esters_ethac,3,glycerol,Glycerol,M03,alcohol,Yeast,compound,0.931295154185022,0.98215859030837,0.855,high,3,ok
+F_esters_isoaa,1,isopentyl_acetate,Isoamyl acetate,M03,ester,Yeast,compound,0.9379911894273129,0.9766519823788546,0.88,high,1,ok
+F_esters_isoaa,2,isoamyl_alcohol,Isoamyl alcohol,M03,alcohol,Yeast,compound,0.772942731277533,0.948237885462555,0.51,medium,2,ok
+F_esters_isoaa,3,phenethyl_alcohol,Phenethyl alcohol,M03,alcohol,Yeast,compound,0.7190396475770925,0.905066079295154,0.44,medium,3,ok
+F_esters_flower,1,beta.phellandrene,Beta-phellandrene,M05,terpene,Hops,compound,0.7530484581497797,0.8284140969162995,0.64,medium,1,ok
+F_esters_flower,2,geraniol,Geraniol,M05,alcohol,Hops,compound,0.6353920704845815,0.8389867841409692,0.33,low,2,ok
+F_esters_flower,3,DES,Diethyl sulfide,M03,sulfur,Yeast,compound,0.6250484581497797,0.8284140969162995,0.32,low,3,ok
+F_esters_fruity,1,beta.phellandrene,Beta-phellandrene,M05,terpene,Hops,compound,0.8205638766519823,0.8942731277533039,0.71,high,1,ok
+F_esters_fruity,2,octyl_acetate,Octyl acetate,M06,ester,Yeast,compound,0.7804933920704844,0.9074889867841408,0.59,medium,2,ok
+F_esters_fruity,3,acetic_acid.g.L.,Acetic acid,M04,acid,Wild flora,compound,0.7527312775330397,0.8878854625550661,0.55,medium,3,ok
+acidity,1,lactic_acid.mg.L.,Lactic acid,M04,acid,Wild flora,compound,0.9911453744493391,0.9852422907488988,1.0,high,1,ok
+acidity,2,acetic_acid.g.L.,Acetic acid,M04,acid,Wild flora,compound,0.9876916299559472,0.9828193832599118,0.995,high,2,ok
+acidity,3,ethyl.phenylacetate,Ethyl phenylacetate,M04,ester,Yeast,compound,0.6393568281938325,0.8955947136563877,0.255,low,3,ok
+bitternes,1,ethyl_octanoate,Ethyl octanoate,M03,ester,Yeast,compound,0.9956211453744492,0.9960352422907488,0.995,high,1,ok
+bitternes,2,ethyl_decanoate,Ethyl decanoate,M07,ester,Yeast,compound,0.940519823788546,0.977533039647577,0.885,high,2,ok
+bitternes,3,MeSH,Methanethiol,M03,sulfur,Yeast,compound,0.8534977973568282,0.9691629955947136,0.68,medium,3,ok
+sweetness,1,octyl_acetate,Octyl acetate,M06,ester,Yeast,compound,0.835612334801762,0.8726872246696034,0.78,high,1,ok
+sweetness,2,ethyl_decanoate,Ethyl decanoate,M07,ester,Yeast,compound,0.8186960352422907,0.8444933920704846,0.78,high,2,ok
+sweetness,3,ethyl_octanoate,Ethyl octanoate,M03,ester,Yeast,compound,0.6794713656387665,0.7991189427312776,0.5,medium,3,ok
+X4vg,1,X4VG,4-vinylguaiacol,M05,phenol,Yeast,compound,0.9973568281938324,0.9955947136563876,1.0,high,1,ok
+X4vg,2,ethyl_isovalerate,Ethyl 3-methylbutyrate,M04,ester,Others,compound,0.8545418502202643,0.9109030837004404,0.77,high,2,ok
+X4vg,3,DES,Diethyl sulfide,M03,sulfur,Yeast,compound,0.673237885462555,0.8053964757709251,0.475,medium,3,ok
+diacetyl,1,octyl_acetate,Octyl acetate,M06,ester,Yeast,compound,0.8623083700440528,0.967180616740088,0.705,high,1,ok
+diacetyl,2,ethyl_octanoate,Ethyl octanoate,M03,ester,Yeast,compound,0.7877048458149779,0.8928414096916298,0.63,medium,2,ok
+diacetyl,3,furfural,Furfural,M06,aldehyde,Malt,compound,0.753180616740088,0.87863436123348,0.565,medium,3,ok
+dms,1,SO2.mg.L.,Sulfur dioxide,M03,sulfur,Yeast,compound,0.8774449339207049,0.9290748898678414,0.8,high,1,ok
+dms,2,diethyl.succinate,Diethyl succinate,M06,ester,Yeast,compound,0.6428105726872246,0.8480176211453745,0.335,low,2,ok
+dms,3,phenethyl_alcohol,Phenethyl alcohol,M03,alcohol,Yeast,compound,0.5831365638766519,0.8118942731277532,0.24,low,3,ok
+metallic,1,ethyl_isovalerate,Ethyl 3-methylbutyrate,M04,ester,Others,compound,0.8201497797356829,0.8469162995594715,0.78,high,1,ok
+metallic,2,isopentyl_acetate,Isoamyl acetate,M03,ester,Yeast,compound,0.7507841409691629,0.8779735682819383,0.56,medium,2,ok
+metallic,3,phenethyl_acetate,Phenethyl acetate,M03,ester,Yeast,compound,0.6894052863436123,0.8490088105726872,0.45,medium,3,ok
+stale_hops,1,ethyl_2.methyl_butyrate,Ethyl 2-methylbutyrate,M04,ester,Others,compound,0.7858061674008812,0.9363436123348018,0.56,medium,1,exploratory
+stale_hops,2,gamma.eudesmol,Gamma-eudesmol,M06,alcohol,Spices,compound,0.761488986784141,0.8958149779735683,0.56,medium,2,exploratory
+stale_hops,3,X.E..ortho.methoxy.cinnamaldehyde,E-ortho-methoxy cinnamaldehyde,M02,aldehyde,Spices,compound,0.6864140969162995,0.8473568281938325,0.445,medium,3,exploratory
+t2n,1,geraniol,Geraniol,M05,alcohol,Hops,compound,0.8327753303964758,0.8546255506607929,0.8,high,1,ok
+t2n,2,glycerol,Glycerol,M03,alcohol,Yeast,compound,0.6656475770925111,0.8160792951541851,0.44,medium,2,ok
+t2n,3,dimethoxy..E..citral,Dimethoxy-E-citral,M01,aldehyde,Hops,compound,0.6347929515418502,0.8513215859030837,0.31,low,3,ok
+orange,1,ethyl..E..linalool,Ethyl linalool,M05,alcohol,Hops,compound,0.8905110132158591,0.9041850220264318,0.87,high,1,exploratory
+orange,2,X1.alpha.terpineol,Alpha-terpineol,M05,alcohol,Hops,compound,0.8690484581497797,0.8784140969162996,0.855,high,2,exploratory
+orange,3,linalool,Linalool,M05,alcohol,Hops,compound,0.8585462555066079,0.9475770925110132,0.725,high,3,exploratory
+coriander,1,linalool,Linalool,M05,alcohol,Hops,compound,0.943612334801762,0.9726872246696034,0.9,high,1,exploratory
+coriander,2,X1.alpha.terpineol,Alpha-terpineol,M05,alcohol,Hops,compound,0.8753392070484581,0.9488986784140968,0.765,high,2,exploratory
+coriander,3,ethyl..E..linalool,Ethyl linalool,M05,alcohol,Hops,compound,0.7227753303964757,0.9046255506607928,0.45,medium,3,exploratory
+clove,1,linalool,Linalool,M05,alcohol,Hops,compound,0.9095859030837004,0.9526431718061674,0.845,high,1,exploratory
+clove,2,eucalyptol,Eucalyptol,M05,alcohol,Hops,compound,0.8429779735682819,0.8916299559471365,0.77,high,2,exploratory
+clove,3,limonene,Limonene,M05,terpene,Hops,compound,0.8013744493392071,0.8922907488986785,0.665,medium,3,exploratory
+lactic,1,lactic_acid.mg.L.,Lactic acid,M04,acid,Wild flora,compound,0.999603524229075,0.9993392070484582,1.0,high,1,ok
+lactic,2,acetic_acid.g.L.,Acetic acid,M04,acid,Wild flora,compound,0.9566255506607928,0.9577092511013215,0.955,high,2,ok
+lactic,3,ethyl_isovalerate,Ethyl 3-methylbutyrate,M04,ester,Others,compound,0.7637092511013217,0.9295154185022028,0.515,medium,3,ok
+acetic,1,lactic_acid.mg.L.,Lactic acid,M04,acid,Wild flora,compound,0.9960352422907488,0.9933920704845816,1.0,high,1,ok
+acetic,2,acetic_acid.g.L.,Acetic acid,M04,acid,Wild flora,compound,0.9900704845814976,0.9867841409691628,0.995,high,2,ok
+acetic,3,ethyl_isovalerate,Ethyl 3-methylbutyrate,M04,ester,Others,compound,0.7427753303964757,0.904625550660793,0.5,medium,3,ok
+barnyard,1,gamma.eudesmol,Gamma-eudesmol,M06,alcohol,Spices,compound,0.7860176211453744,0.8966960352422907,0.62,medium,1,exploratory
+barnyard,2,ethyl_2.methyl_butyrate,Ethyl 2-methylbutyrate,M04,ester,Others,compound,0.7417444933920705,0.9229074889867842,0.47,medium,2,exploratory
+barnyard,3,X1.10.di.epi.cubenol,Epicubenol,M02,alcohol,Hops,compound,0.6907488986784142,0.884581497797357,0.4,medium,3,exploratory
+alcohol,1,ethyl_octanoate,Ethyl octanoate,M03,ester,Yeast,compound,0.96463436123348,0.9810572687224668,0.94,high,1,ok
+alcohol,2,acetaldehyde,Acetaldehyde,M03,aldehyde,Yeast,compound,0.953955947136564,0.9832599118942732,0.91,high,2,ok
+alcohol,3,ethyl_hexanoate,Ethyl hexanoate,M03,ester,Yeast,compound,0.8973127753303966,0.9788546255506608,0.775,high,3,ok
+aftertaste,1,ethyl_isovalerate,Ethyl 3-methylbutyrate,M04,ester,Others,compound,0.907806167400881,0.9863436123348016,0.79,high,1,ok
+aftertaste,2,ethyl_octanoate,Ethyl octanoate,M03,ester,Yeast,compound,0.9040881057268724,0.9834801762114538,0.785,high,2,ok
+aftertaste,3,glycerol,Glycerol,M03,alcohol,Yeast,compound,0.8310484581497797,0.9784140969162995,0.61,medium,3,ok
+body,1,ethyl_hexanoate,Ethyl hexanoate,M03,ester,Yeast,compound,0.9038766519823788,0.9731277533039646,0.8,high,1,ok
+body,2,acetaldehyde,Acetaldehyde,M03,aldehyde,Yeast,compound,0.7934008810572688,0.9623348017621146,0.54,medium,2,ok
+body,3,glycerol,Glycerol,M03,alcohol,Yeast,compound,0.7834185022026432,0.9590308370044052,0.52,medium,3,ok
+co2,1,ethyl_octanoate,Ethyl octanoate,M03,ester,Yeast,compound,0.9940352422907488,0.9933920704845816,0.995,high,1,ok
+co2,2,ethyl_hexanoate,Ethyl hexanoate,M03,ester,Yeast,compound,0.9477092511013216,0.9795154185022026,0.9,high,2,ok
+co2,3,DMS,Dimethyl sulfide,M03,sulfur,Malt,compound,0.6023392070484581,0.8238986784140969,0.27,low,3,ok
+overall,1,ethyl_acetate,Ethyl acetate,M03,ester,Yeast,compound,0.9730132158590308,0.985022026431718,0.955,high,1,ok
+overall,2,DMS,Dimethyl sulfide,M03,sulfur,Malt,compound,0.7330176211453745,0.8716960352422907,0.525,medium,2,ok
+overall,3,ethyl_octanoate,Ethyl octanoate,M03,ester,Yeast,compound,0.7091850220264317,0.8653083700440529,0.475,medium,3,ok

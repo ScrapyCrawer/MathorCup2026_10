@@ -1,6 +1,6 @@
 # Q2 表目录
 
-本目录的表由 `src/q2/01_preprocess.ipynb`、`02_graph.ipynb` 和 `03_importance.ipynb` 生成，统一 UTF-8 with BOM，便于 Excel 直接打开。
+本目录的表由 `src/q2/01_preprocess.ipynb`、`02_graph.ipynb`、`03_importance.ipynb` 和 `04_stability.ipynb` 生成，统一 UTF-8 with BOM，便于 Excel 直接打开。
 
 | 编号 | 文件 | 内容 | 关键列 | 结论/用途 | 来源 |
 |---|---|---|---|---|---|
@@ -21,6 +21,14 @@
 | 表 15 | `t15_top10_preliminary.csv` | 六通道融合后的初步 Top-10 | dimension、rank、feature、node、score、module、chemical_class、origin、feature_type、gate | 只在 216 个单体化合物中提名；最终 Top-3 在 `04_stability.ipynb` 产生 | `03_importance.ipynb` |
 | 表 16 | `t16_top_physicochemical.csv` | 理化指标的融合 Top-5 | dimension、rank、feature、node、score、module、chemical_class、origin、feature_type、gate | 辅助解释：pH、色度、苦度、CO₂、糖度等；不进入主 Top-3 | `03_importance.ipynb` |
 | 表 17 | `t17_enet_params.csv` | ElasticNet 每维超参数 | dimension、alpha、l1_ratio、n_nonzero | 非零系数中位数 39；`F_esters_flower` 全零，该维按探索性处理 | `03_importance.ipynb` |
+
+| 表 18 | `t18_final_top3.csv` | 最终 Top-3（50 维 × 3） | dimension、rank、feature、node、module、chemical_class、origin、feature_type、final_score、fused_score、boot_freq、stability、raw_rank、gate | 主结果；final_score=0.6×融合+0.4×bootstrap 频率；稳定性高 72/中 58/低 20 | `04_stability.ipynb` |
+| 表 19 | `t19_bootstrap_frequency.csv` | 每个化合物、每个维度的 Top-3 入选频率 | 216 行 × 50 列（+feature 列） | 200 次 bootstrap 的频率；每维频率和为 3 | `04_stability.ipynb` |
+| 表 20 | `t20_method_jaccard.csv` | 六通道两两 Top-3 Jaccard 汇总 | channel_a、channel_b、mean_jaccard、n_dim | 0.08–0.39；单通道 Top-3 不稳，必须融合 | `04_stability.ipynb` |
+| 表 21 | `t21_method_jaccard_by_dim.csv` | 六通道两两 Top-3 Jaccard 逐维值 | channel_a、channel_b、dimension、jaccard | 750 行；用于看哪些维度方法分歧最大 | `04_stability.ipynb` |
+| 表 22 | `t22_rule_sensitivity.csv` | 三种 Top-3 规则的逐维 Jaccard | dimension、rule_a、rule_b、jaccard | 0.6/0.4 vs 纯频率 0.950；vs 纯融合 0.850；纯融合 vs 纯频率 0.814 | `04_stability.ipynb` |
+| 表 23 | `t23_stability_summary.csv` | 每维 Top-3 的平均频率与高/中/低计数 | dimension、mean_freq、n_high、n_medium、n_low、gate | `F_esters_ethac` 0.933、`alcohol` 0.875 最稳；`F_esters_flower` 0.430、`dms` 0.458 最弱 | `04_stability.ipynb` |
+| 表 24 | `t24_defect_check.csv` | 已知“化合物—缺陷维度”对应关系核查 | dimension、compound、rho_label、in_top3、top3_rank、final_rank、boot_freq | 只有 `X4vg` 命中 4-vinylguaiacol；`dms`/`diacetyl`/`t2n`/`stale_hops` 未命中，05 要标注化学证据不足 | `04_stability.ipynb` |
 
 ## 口径提醒
 

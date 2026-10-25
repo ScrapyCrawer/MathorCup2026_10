@@ -1,6 +1,6 @@
 # Q2 图目录
 
-本目录的图由 `src/q2/02_graph.ipynb` 和 `src/q2/03_importance.ipynb` 生成，300 dpi PNG + SVG；标题统一放在图下方，使用名词短语。
+本目录的图由 `src/q2/02_graph.ipynb`、`03_importance.ipynb` 和 `04_stability.ipynb` 生成，300 dpi PNG + SVG；标题统一放在图下方，使用名词短语。
 
 | 编号 | 文件 | 图题 | 内容 | 结论 | 来源 |
 |---|---|---|---|---|---|
@@ -13,6 +13,10 @@
 | 图 7 | `f07_global_importance_heatmap.png` | 跨维度共识最高的 20 个化合物 | 50 个感官维度 × 跨通道共识最高的 20 个化合物；值为六通道加权百分位 | 乙醇、乙酸乙酯、乙酸异戊酯、里那醇、香叶醇等在多维上靠前；用于看“通用”关键化合物，不替代逐维 Top-3 | `03_importance.ipynb` 第 6 节 |
 | 图 8 | `f08_channel_agreement.png` | 六条重要性通道的一致性 | 6×6 平均 Spearman 热图；对角为 1 | XGB-gain 与 XGB-SHAP 为 0.70；线性/稀疏/先验/单变量之间 0.06–0.31，说明单通道不稳，融合是必要的 | `03_importance.ipynb` 第 6 节 |
 | 图 9 | `f09_predictability.png` | 50 个感官维度的可信度 | Q1 PLS2 的逐维 Spearman；蓝色 `ok`，红色 `exploratory`；虚线 0.2 | alcohol、bitternes、body 最高；coriander、clove、A_esters_flower 等 9 维证据较弱 | `03_importance.ipynb` 第 6 节 |
+
+| 图 10 | `f10_method_jaccard_top3.png` | 六条通道 Top-3 集合一致性 | 6×6 平均 Top-3 Jaccard 热图 | 两两 0.08–0.39；单通道 Top-3 分歧大，融合+稳定性是必要的 | `04_stability.ipynb` 第 6 节 |
+| 图 11 | `f11_rule_sensitivity.png` | 三种 Top-3 规则的敏感性 | 0.6/0.4、纯融合、纯频率三套规则的 Top-3 Jaccard | 0.6/0.4 vs 纯频率 0.95、vs 纯融合 0.85、纯融合 vs 纯频率 0.81；主结果接近频率优先 | `04_stability.ipynb` 第 6 节 |
+| 图 12 | `f12_stability_summary.png` | 50 个感官维度的 Top-3 稳定性 | 每维最终 Top-3 的平均 bootstrap 频率；蓝≥0.7、橙 0.4–0.7、红<0.4 | `F_esters_ethac`、`alcohol`、`bitternes` 最稳；`dms`、`F_esters_flower` 最弱 | `04_stability.ipynb` 第 6 节 |
 
 ## 读图提醒
 
