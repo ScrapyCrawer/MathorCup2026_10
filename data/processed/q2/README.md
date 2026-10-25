@@ -1,6 +1,6 @@
 # Q2 中间数据说明
 
-本目录是 `src/q2/01_preprocess.ipynb` 和 `src/q2/02_graph.ipynb` 的完整中间结果；论文/交付用的表在 `output/q2/table/`，两边的同名文件内容一致。
+本目录是 `src/q2/01_preprocess.ipynb`、`02_graph.ipynb`、`03_importance.ipynb` 的完整中间结果；论文/交付用的表在 `output/q2/table/`，两边的同名文件内容一致。
 
 | 文件 | 行×列 | 说明 |
 |---|---|---|
@@ -17,6 +17,20 @@
 | `graph_null_modularity.csv` | 100×1 | 度保持随机图的零分布 Q |
 | `knn_sensitivity.csv` | 4×6 | k=6/8/10/12 的边数、平均度、模块度、模块数、ARI |
 | `graph_summary.json` | — | 图分析关键指标、Top 枢纽、Top 模块-感官对、k 敏感性 |
+| `importance_xgb_gain.csv` | 231×50 | XGBoost gain 重要度 |
+| `importance_xgb_shap.csv` | 231×50 | XGBoost TreeSHAP 平均绝对贡献 |
+| `importance_pls2.csv` | 231×50 | PLS2（k=10）系数绝对值 |
+| `importance_enet.csv` | 231×50 | ElasticNetCV 系数绝对值 |
+| `importance_prior6.csv` | 231×50 | 6.csv 44×50 交叉相关映射后的先验矩阵 |
+| `importance_univariate.csv` | 231×50 | 单变量 Spearman 绝对值（4 个缺失指示为 0） |
+| `importance_scores.csv` | 231×50 | 六通道加权百分位融合分数 |
+| `importance_consensus.csv` | 231×50 | 六通道加权百分位（与 scores 同口径，供热图） |
+| `importance_top5_channels.csv` | 1500×10 | 每通道、每维 Top-5 |
+| `top10_preliminary.csv` | 500×10 | 216 个单体化合物的初步 Top-10 |
+| `top_physicochemical.csv` | 250×10 | 11 个理化指标的融合 Top-5（辅助表） |
+| `dim_predictability.csv` | 50×7 | Q1 PLS2 分维指标 + ok/exploratory 门槛 |
+| `channel_agreement.csv` | 15×4 | 六通道两两平均 Spearman / Jaccard |
+| `enet_params.csv` | 50×4 | 每维 ElasticNet 的 alpha、l1_ratio、非零数 |
 
 ## 口径
 

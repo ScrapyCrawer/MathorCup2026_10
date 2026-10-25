@@ -1,6 +1,6 @@
 # Q2 图目录
 
-本目录的图由 `src/q2/02_graph.ipynb` 生成，300 dpi PNG + SVG；标题统一放在图下方，使用名词短语。
+本目录的图由 `src/q2/02_graph.ipynb` 和 `src/q2/03_importance.ipynb` 生成，300 dpi PNG + SVG；标题统一放在图下方，使用名词短语。
 
 | 编号 | 文件 | 图题 | 内容 | 结论 | 来源 |
 |---|---|---|---|---|---|
@@ -10,9 +10,14 @@
 | 图 4 | `f04_module_origin.png` | 模块的化合物来源构成 | 每个模块的节点按 8.xlsx `origin_paper` 来源堆叠 | M01/M02/M05 以 Hops 为主；M03/M07 以 Yeast 为主；M06 以 Malt 为主；M04 为 Yeast/Hops/Wild flora 混合 | `02_graph.ipynb` 第 4 节 |
 | 图 5 | `f05_knn_sensitivity.png` | 共表达图邻居数敏感性 | k=6/8/10/12 下的模块度 Q 与模块数；左图 Q，右图模块数 | k=6/8/10 都得到 9 个模块，相对 k=8 的 ARI 为 0.74/1.00/0.72；k=12 降为 8 个模块，ARI 0.64；模块结构对 k 不敏感 | `02_graph.ipynb` 第 5 节 |
 | 图 6 | `f06_hub_nodes.png` | 共表达网络枢纽化合物 | 加权度前 15 的节点，括号内为模块编号 | 枢纽以酯类（Isopentyl hexanoate、Pentyl octanoate）、酒花萜醇（Epicubenol、Nerol oxide）和 Ethyl phenylacetate 为主，集中在 M07/M02/M04 | `02_graph.ipynb` 第 6 节 |
+| 图 7 | `f07_global_importance_heatmap.png` | 跨维度共识最高的 20 个化合物 | 50 个感官维度 × 跨通道共识最高的 20 个化合物；值为六通道加权百分位 | 乙醇、乙酸乙酯、乙酸异戊酯、里那醇、香叶醇等在多维上靠前；用于看“通用”关键化合物，不替代逐维 Top-3 | `03_importance.ipynb` 第 6 节 |
+| 图 8 | `f08_channel_agreement.png` | 六条重要性通道的一致性 | 6×6 平均 Spearman 热图；对角为 1 | XGB-gain 与 XGB-SHAP 为 0.70；线性/稀疏/先验/单变量之间 0.06–0.31，说明单通道不稳，融合是必要的 | `03_importance.ipynb` 第 6 节 |
+| 图 9 | `f09_predictability.png` | 50 个感官维度的可信度 | Q1 PLS2 的逐维 Spearman；蓝色 `ok`，红色 `exploratory`；虚线 0.2 | alcohol、bitternes、body 最高；coriander、clove、A_esters_flower 等 9 维证据较弱 | `03_importance.ipynb` 第 6 节 |
 
 ## 读图提醒
 
 - 图 1 的颜色只表示模块，不表示化学类别；化学类别见图 4 和 `t05_graph_modules.csv`。
-- 图 3 的相关是“模块 eigengene 与感官维度”的相关，不是单个化合物与感官维度的相关；单化合物证据在下一步 `03_importance.ipynb`。
+- 图 3 的相关是“模块 eigengene 与感官维度”的相关，不是单个化合物与感官维度的相关；单化合物证据见 `03_importance.ipynb` 的 `t14`/`t15`。
 - 图 5 的 ARI 是相对 k=8 基准划分的调整兰德指数；k=8 时 ARI=1 是定义使然。
+- 图 7 的共识百分位是“通道内排名”的平均，不是原始系数；不同通道的绝对尺度不可直接比较。
+- 图 9 的 `exploratory` 不是“没有结果”，而是“Q1 预测能力弱，Top-3 只能作探索性结论”。

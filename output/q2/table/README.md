@@ -1,6 +1,6 @@
 # Q2 表目录
 
-本目录的表由 `src/q2/01_preprocess.ipynb` 和 `src/q2/02_graph.ipynb` 生成，统一 UTF-8 with BOM，便于 Excel 直接打开。
+本目录的表由 `src/q2/01_preprocess.ipynb`、`02_graph.ipynb` 和 `03_importance.ipynb` 生成，统一 UTF-8 with BOM，便于 Excel 直接打开。
 
 | 编号 | 文件 | 内容 | 关键列 | 结论/用途 | 来源 |
 |---|---|---|---|---|---|
@@ -15,6 +15,12 @@
 | 表 9 | `t09_graph_null_modularity.csv` | 度保持随机图的零分布 | null_Q | 100 个零分布 Q；观测 Q=0.635，零分布 0.255±0.005，z=70.4，经验 p=0.0099 | `02_graph.ipynb` |
 | 表 10 | `t10_knn_sensitivity.csv` | kNN 邻居数敏感性 | k、n_edges、avg_degree、modularity、n_modules、ari_vs_base | k=6/8/10/12；模块数 9/9/9/8，ARI 0.74/1.00/0.72/0.64 | `02_graph.ipynb` |
 | 表 11 | `t11_graph_summary.csv` | 图分析关键指标单行汇总 | k、n_nodes、n_edges、avg_degree、n_components、n_isolates、modularity、n_modules、null_mean、null_sd、null_p | 写论文和汇报时直接引用 | `02_graph.ipynb` |
+| 表 12 | `t12_dim_predictability.csv` | 50 维的 Q1 PLS2 可信度与门槛 | dimension、set、family、r2、spearman、qwk、gate | 41 维 ok、9 维 exploratory；exploratory 的 Top-3 要标注证据较弱 | `03_importance.ipynb` |
+| 表 13 | `t13_channel_agreement.csv` | 六条重要性通道两两一致性 | channel_a、channel_b、mean_spearman、mean_jaccard | XGB-gain 与 SHAP 平均 Spearman 0.70；其余 0.06–0.31，说明需要融合 | `03_importance.ipynb` |
+| 表 14 | `t14_importance_top5_channels.csv` | 每个通道、每个维度的 Top-5 | channel、dimension、rank、feature、value、node、module、chemical_class、origin、feature_type | 用于检查单通道是否只靠理化指标；含 11 个理化指标 | `03_importance.ipynb` |
+| 表 15 | `t15_top10_preliminary.csv` | 六通道融合后的初步 Top-10 | dimension、rank、feature、node、score、module、chemical_class、origin、feature_type、gate | 只在 216 个单体化合物中提名；最终 Top-3 在 `04_stability.ipynb` 产生 | `03_importance.ipynb` |
+| 表 16 | `t16_top_physicochemical.csv` | 理化指标的融合 Top-5 | dimension、rank、feature、node、score、module、chemical_class、origin、feature_type、gate | 辅助解释：pH、色度、苦度、CO₂、糖度等；不进入主 Top-3 | `03_importance.ipynb` |
+| 表 17 | `t17_enet_params.csv` | ElasticNet 每维超参数 | dimension、alpha、l1_ratio、n_nonzero | 非零系数中位数 39；`F_esters_flower` 全零，该维按探索性处理 | `03_importance.ipynb` |
 
 ## 口径提醒
 

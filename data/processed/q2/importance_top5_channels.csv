@@ -1,0 +1,1501 @@
+﻿channel,channel_key,dimension,rank,feature,value,node,module,chemical_class,origin,feature_type
+XGB-gain,xgb_gain,A_malt_all,1,protein.g.L.,0.02874511107802391,Protein,M06,physicochemical,Others,physicochemical
+XGB-gain,xgb_gain,A_malt_all,2,neryl.formate,0.02698056399822235,Neryl formate,M04,ester,Hops,compound
+XGB-gain,xgb_gain,A_malt_all,3,color.EBC.,0.02599157765507698,Color,M06,physicochemical,Malt,physicochemical
+XGB-gain,xgb_gain,A_malt_all,4,bitterness,0.02283530868589878,Iso-alpha acids,M02,physicochemical,Hops,physicochemical
+XGB-gain,xgb_gain,A_malt_all,5,kcalperc,0.021515637636184692,Caloric value,M03,physicochemical,Others,physicochemical
+XGB-gain,xgb_gain,A_malt_grain,1,linalool,0.014506850391626358,Linalool,M05,alcohol,Hops,compound
+XGB-gain,xgb_gain,A_malt_grain,2,cumin.aldehyde,0.013349155895411968,Cumin aldehyde,M09,aldehyde,Spices,compound
+XGB-gain,xgb_gain,A_malt_grain,3,beta.phellandrene,0.012344441376626492,Beta-phellandrene,M05,terpene,Hops,compound
+XGB-gain,xgb_gain,A_malt_grain,4,X4.methyl.1.pentanol,0.011596194468438625,4-methyl-1-pentanol,M09,alcohol,Yeast,compound
+XGB-gain,xgb_gain,A_malt_grain,5,manool,0.011030948720872402,Manool,M01,alcohol,Spices,compound
+XGB-gain,xgb_gain,A_malt_bread,1,X3.methyl.2.hexanol,0.021237291395664215,3-methyl-2-hexanol,M09,alcohol,Yeast,compound
+XGB-gain,xgb_gain,A_malt_bread,2,acetaldehyde,0.0198105089366436,Acetaldehyde,M03,aldehyde,Yeast,compound
+XGB-gain,xgb_gain,A_malt_bread,3,glycerol,0.0185142382979393,Glycerol,M03,alcohol,Yeast,compound
+XGB-gain,xgb_gain,A_malt_bread,4,alpha.phellandrene,0.017094334587454796,α-phellandrene,M05,terpene,Hops,compound
+XGB-gain,xgb_gain,A_malt_bread,5,ethanol..v.v.,0.014400392770767212,Ethanol,M03,physicochemical,Yeast,physicochemical
+XGB-gain,xgb_gain,A_malt_cara,1,protein.g.L.,0.026849791407585144,Protein,M06,physicochemical,Others,physicochemical
+XGB-gain,xgb_gain,A_malt_cara,2,color.EBC.,0.026419470086693764,Color,M06,physicochemical,Malt,physicochemical
+XGB-gain,xgb_gain,A_malt_cara,3,ethyl.phenylacetate,0.023975128307938576,Ethyl phenylacetate,M04,ester,Yeast,compound
+XGB-gain,xgb_gain,A_malt_cara,4,isobutyl_acetate,0.02094985544681549,Isobutyl acetate,M03,ester,Yeast,compound
+XGB-gain,xgb_gain,A_malt_cara,5,isopentyl_acetate,0.02094147726893425,Isoamyl acetate,M03,ester,Yeast,compound
+XGB-gain,xgb_gain,A_malt_burn,1,X.E..alpha.ionone,0.024453168734908104,E-α-ionone,M04,ketone,Hops,compound
+XGB-gain,xgb_gain,A_malt_burn,2,X4.ethyl.guaiacol,0.023273685947060585,4-ethyl-guaiacol,M04,phenol,Wild flora,compound
+XGB-gain,xgb_gain,A_malt_burn,3,pH,0.021326478570699692,pH,M02,physicochemical,Others,physicochemical
+XGB-gain,xgb_gain,A_malt_burn,4,X4.ethyl.phenol,0.02096620202064514,4-ethyl-phenol,M04,phenol,Wild flora,compound
+XGB-gain,xgb_gain,A_malt_burn,5,color.EBC.,0.018982941284775734,Color,M06,physicochemical,Malt,physicochemical
+XGB-gain,xgb_gain,A_hops_all,1,ethyl_octanoate,0.041555166244506836,Ethyl octanoate,M03,ester,Yeast,compound
+XGB-gain,xgb_gain,A_hops_all,2,nerol.oxide,0.03672254458069801,Nerol oxide,M02,alcohol,Hops,compound
+XGB-gain,xgb_gain,A_hops_all,3,cis.dihydro.beta.terpineol,0.02998112142086029,Cis-dihydro-β-terpineol,M02,alcohol,Hops,compound
+XGB-gain,xgb_gain,A_hops_all,4,linalool,0.02149820514023304,Linalool,M05,alcohol,Hops,compound
+XGB-gain,xgb_gain,A_hops_all,5,DMS,0.019211582839488983,Dimethyl sulfide,M03,sulfur,Malt,compound
+XGB-gain,xgb_gain,A_hops_citrus,1,X2.undecanol,0.035281579941511154,2-undecanol,M02,alcohol,Hops,compound
+XGB-gain,xgb_gain,A_hops_citrus,2,cis.dihydro.beta.terpineol,0.024306299164891243,Cis-dihydro-β-terpineol,M02,alcohol,Hops,compound
+XGB-gain,xgb_gain,A_hops_citrus,3,citronellol,0.019324610009789467,Citronellol,M05,alcohol,Hops,compound
+XGB-gain,xgb_gain,A_hops_citrus,4,linalool,0.017045656219124794,Linalool,M05,alcohol,Hops,compound
+XGB-gain,xgb_gain,A_hops_citrus,5,nerol.oxide,0.01405823789536953,Nerol oxide,M02,alcohol,Hops,compound
+XGB-gain,xgb_gain,A_hops_tropical,1,X2E.6Z.farnesal,0.01994769647717476,"E,Z-farnesal",M01,aldehyde,Hops,compound
+XGB-gain,xgb_gain,A_hops_tropical,2,isopentyl.butanoate,0.01866341009736061,Isopentyl butanoate,M02,ester,Yeast,compound
+XGB-gain,xgb_gain,A_hops_tropical,3,ethyl.hexadecanoate,0.018431544303894043,Ethyl hexadecanoate,M07,ester,Yeast,compound
+XGB-gain,xgb_gain,A_hops_tropical,4,methyl.geranate,0.017209134995937347,Methyl geranate,M02,ester,Hops,compound
+XGB-gain,xgb_gain,A_hops_tropical,5,X2.undecanone,0.01654726080596447,2-undecanone,M02,ketone,Hops,compound
+XGB-gain,xgb_gain,A_hops_noble,1,isopentyl.hexanoate,0.04409000277519226,Isopentyl hexanoate,M07,ester,Yeast,compound
+XGB-gain,xgb_gain,A_hops_noble,2,ethyl_octanoate,0.03524482250213623,Ethyl octanoate,M03,ester,Yeast,compound
+XGB-gain,xgb_gain,A_hops_noble,3,bitterness,0.029268166050314903,Iso-alpha acids,M02,physicochemical,Hops,physicochemical
+XGB-gain,xgb_gain,A_hops_noble,4,ethyl_decanoate,0.02846444956958294,Ethyl decanoate,M07,ester,Yeast,compound
+XGB-gain,xgb_gain,A_hops_noble,5,methyl.geranate,0.022324755787849426,Methyl geranate,M02,ester,Hops,compound
+XGB-gain,xgb_gain,A_hops_woody,1,isobutyl.hexanoate,0.022741027176380157,Isobutyl hexanoate,M07,ester,Yeast,compound
+XGB-gain,xgb_gain,A_hops_woody,2,alloaromadendrene.epoxide,0.022076480090618134,Allo-aromadendrene epoxide,M02,terpene,Hops,compound
+XGB-gain,xgb_gain,A_hops_woody,3,trans.dihydro.alpha.terpinyl.acetate,0.01931925117969513,Trans-dihydro-α-terpinyl acetate,M07,ester,Hops,compound
+XGB-gain,xgb_gain,A_hops_woody,4,tau.muurolol,0.01667081192135811,Tau-muurolol,M02,alcohol,Hops,compound
+XGB-gain,xgb_gain,A_hops_woody,5,ethanol..v.v.,0.015966620296239853,Ethanol,M03,physicochemical,Yeast,physicochemical
+XGB-gain,xgb_gain,A_esters_all,1,n.hexanol,0.023568540811538696,N-hexanol,M03,alcohol,Yeast,compound
+XGB-gain,xgb_gain,A_esters_all,2,kcalperc,0.02024398185312748,Caloric value,M03,physicochemical,Others,physicochemical
+XGB-gain,xgb_gain,A_esters_all,3,lactic_acid.mg.L.,0.018642859533429146,Lactic acid,M04,acid,Wild flora,compound
+XGB-gain,xgb_gain,A_esters_all,4,dihydroisocaryophyllene.epoxide,0.013904021121561527,Tobacarol,M01,alcohol,Hops,compound
+XGB-gain,xgb_gain,A_esters_all,5,bitterness,0.012899886816740036,Iso-alpha acids,M02,physicochemical,Hops,physicochemical
+XGB-gain,xgb_gain,A_esters_ethac,1,isopentyl.hexanoate,0.025875631719827652,Isopentyl hexanoate,M07,ester,Yeast,compound
+XGB-gain,xgb_gain,A_esters_ethac,2,isoamyl_alcohol,0.021587064489722252,Isoamyl alcohol,M03,alcohol,Yeast,compound
+XGB-gain,xgb_gain,A_esters_ethac,3,kcalperc,0.019265752285718918,Caloric value,M03,physicochemical,Others,physicochemical
+XGB-gain,xgb_gain,A_esters_ethac,4,X4VG,0.015355926938354969,4-vinylguaiacol,M05,phenol,Yeast,compound
+XGB-gain,xgb_gain,A_esters_ethac,5,glycerol,0.015126196667551994,Glycerol,M03,alcohol,Yeast,compound
+XGB-gain,xgb_gain,A_esters_isoaa,1,n.hexanol,0.014123724773526192,N-hexanol,M03,alcohol,Yeast,compound
+XGB-gain,xgb_gain,A_esters_isoaa,2,isoamyl_alcohol,0.013298694975674152,Isoamyl alcohol,M03,alcohol,Yeast,compound
+XGB-gain,xgb_gain,A_esters_isoaa,3,X1.10.di.epi.cubenol,0.013171103782951832,Epicubenol,M02,alcohol,Hops,compound
+XGB-gain,xgb_gain,A_esters_isoaa,4,isopentyl_acetate,0.011659772135317326,Isoamyl acetate,M03,ester,Yeast,compound
+XGB-gain,xgb_gain,A_esters_isoaa,5,spathulenol,0.011170968413352966,Spathulenol,M01,alcohol,Spices,compound
+XGB-gain,xgb_gain,A_esters_flower,1,X.E..beta.ionone,0.01419500820338726,E-β-ionone,M02,ketone,Hops,compound
+XGB-gain,xgb_gain,A_esters_flower,2,bitterness,0.013595303520560265,Iso-alpha acids,M02,physicochemical,Hops,physicochemical
+XGB-gain,xgb_gain,A_esters_flower,3,terpinen.4.ol,0.012816283851861954,Terpinen-4-ol,M05,alcohol,Spices,compound
+XGB-gain,xgb_gain,A_esters_flower,4,X2.phenyl.ethyl.butyrate,0.01171565055847168,2-phenyl ethyl butyrate,M07,ester,Yeast,compound
+XGB-gain,xgb_gain,A_esters_flower,5,ethyl_hexanoate,0.011259426362812519,Ethyl hexanoate,M03,ester,Yeast,compound
+XGB-gain,xgb_gain,A_esters_fruity,1,X2.undecanol,0.04466503858566284,2-undecanol,M02,alcohol,Hops,compound
+XGB-gain,xgb_gain,A_esters_fruity,2,trans.dihydro.alpha.terpinyl.acetate,0.03010118007659912,Trans-dihydro-α-terpinyl acetate,M07,ester,Hops,compound
+XGB-gain,xgb_gain,A_esters_fruity,3,iron,0.017626436427235603,Iron,M04,physicochemical,Others,physicochemical
+XGB-gain,xgb_gain,A_esters_fruity,4,X.E..beta.ionone,0.016799287870526314,E-β-ionone,M02,ketone,Hops,compound
+XGB-gain,xgb_gain,A_esters_fruity,5,bitterness,0.014442097395658493,Iso-alpha acids,M02,physicochemical,Hops,physicochemical
+XGB-gain,xgb_gain,F_malt_all,1,color.EBC.,0.034442465752363205,Color,M06,physicochemical,Malt,physicochemical
+XGB-gain,xgb_gain,F_malt_all,2,acetaldehyde,0.033043984323740005,Acetaldehyde,M03,aldehyde,Yeast,compound
+XGB-gain,xgb_gain,F_malt_all,3,kcalperc,0.029817361384630203,Caloric value,M03,physicochemical,Others,physicochemical
+XGB-gain,xgb_gain,F_malt_all,4,pH,0.027271009981632233,pH,M02,physicochemical,Others,physicochemical
+XGB-gain,xgb_gain,F_malt_all,5,ethanol..v.v.,0.027217498049139977,Ethanol,M03,physicochemical,Yeast,physicochemical
+XGB-gain,xgb_gain,F_malt_grain,1,ethanol..v.v.,0.013186551630496979,Ethanol,M03,physicochemical,Yeast,physicochemical
+XGB-gain,xgb_gain,F_malt_grain,2,ethyl..E..linalool,0.013080894015729427,Ethyl linalool,M05,alcohol,Hops,compound
+XGB-gain,xgb_gain,F_malt_grain,3,isoborneol,0.012158569879829884,Isoborneol,M05,alcohol,Others,compound
+XGB-gain,xgb_gain,F_malt_grain,4,hexyl.acetate,0.0120230196043849,Hexyl acetate,M04,ester,Yeast,compound
+XGB-gain,xgb_gain,F_malt_grain,5,n.nonanol,0.011585632339119911,N-nonanol,M09,alcohol,Yeast,compound
+XGB-gain,xgb_gain,F_malt_bread,1,kcalperc,0.019128168001770973,Caloric value,M03,physicochemical,Others,physicochemical
+XGB-gain,xgb_gain,F_malt_bread,2,alpha.phellandrene,0.016592850908637047,α-phellandrene,M05,terpene,Hops,compound
+XGB-gain,xgb_gain,F_malt_bread,3,ethyl.butyrate,0.016385937109589577,Ethyl butyrate,M03,ester,Yeast,compound
+XGB-gain,xgb_gain,F_malt_bread,4,acetaldehyde,0.01575101725757122,Acetaldehyde,M03,aldehyde,Yeast,compound
+XGB-gain,xgb_gain,F_malt_bread,5,ethanol..v.v.,0.015384497120976448,Ethanol,M03,physicochemical,Yeast,physicochemical
+XGB-gain,xgb_gain,F_malt_cara,1,protein.g.L.,0.028508197516202927,Protein,M06,physicochemical,Others,physicochemical
+XGB-gain,xgb_gain,F_malt_cara,2,neryl.formate,0.022908125072717667,Neryl formate,M04,ester,Hops,compound
+XGB-gain,xgb_gain,F_malt_cara,3,kcalperc,0.022892260923981667,Caloric value,M03,physicochemical,Others,physicochemical
+XGB-gain,xgb_gain,F_malt_cara,4,color.EBC.,0.021524038165807724,Color,M06,physicochemical,Malt,physicochemical
+XGB-gain,xgb_gain,F_malt_cara,5,methylpyrazine,0.019603539258241653,Methylpyrazine,M06,pyrazine,Malt,compound
+XGB-gain,xgb_gain,F_malt_burn,1,pH,0.02899470552802086,pH,M02,physicochemical,Others,physicochemical
+XGB-gain,xgb_gain,F_malt_burn,2,ethyl.lactate,0.02577134221792221,Ethyl lactate,M09,ester,Others,compound
+XGB-gain,xgb_gain,F_malt_burn,3,MeSH,0.022988921031355858,Methanethiol,M03,sulfur,Yeast,compound
+XGB-gain,xgb_gain,F_malt_burn,4,color.EBC.,0.022031236439943314,Color,M06,physicochemical,Malt,physicochemical
+XGB-gain,xgb_gain,F_malt_burn,5,prenyl.isobutyrate,0.020784443244338036,Prenyl isobutyrate,M04,ester,Yeast,compound
+XGB-gain,xgb_gain,F_hops_all,1,bitterness,0.06382668018341064,Iso-alpha acids,M02,physicochemical,Hops,physicochemical
+XGB-gain,xgb_gain,F_hops_all,2,cis.dihydro.beta.terpineol,0.041331395506858826,Cis-dihydro-β-terpineol,M02,alcohol,Hops,compound
+XGB-gain,xgb_gain,F_hops_all,3,ethyl_octanoate,0.03670034185051918,Ethyl octanoate,M03,ester,Yeast,compound
+XGB-gain,xgb_gain,F_hops_all,4,ethyl_decanoate,0.0337773859500885,Ethyl decanoate,M07,ester,Yeast,compound
+XGB-gain,xgb_gain,F_hops_all,5,ethanol..v.v.,0.029781408607959747,Ethanol,M03,physicochemical,Yeast,physicochemical
+XGB-gain,xgb_gain,F_hops_citrus,1,isopentyl.butanoate,0.020269693806767464,Isopentyl butanoate,M02,ester,Yeast,compound
+XGB-gain,xgb_gain,F_hops_citrus,2,cis.dihydro.beta.terpineol,0.019367218017578125,Cis-dihydro-β-terpineol,M02,alcohol,Hops,compound
+XGB-gain,xgb_gain,F_hops_citrus,3,X2.undecanol,0.018838657066226006,2-undecanol,M02,alcohol,Hops,compound
+XGB-gain,xgb_gain,F_hops_citrus,4,protein.g.L.,0.018250729888677597,Protein,M06,physicochemical,Others,physicochemical
+XGB-gain,xgb_gain,F_hops_citrus,5,methyl.geranate,0.017226796597242355,Methyl geranate,M02,ester,Hops,compound
+XGB-gain,xgb_gain,F_hops_tropical,1,vinyl.caprylate,0.02120770700275898,Vinyl caprylate,M06,ester,Yeast,compound
+XGB-gain,xgb_gain,F_hops_tropical,2,isopentyl.butanoate,0.0204608216881752,Isopentyl butanoate,M02,ester,Yeast,compound
+XGB-gain,xgb_gain,F_hops_tropical,3,cis.dihydro.beta.terpineol,0.019526751711964607,Cis-dihydro-β-terpineol,M02,alcohol,Hops,compound
+XGB-gain,xgb_gain,F_hops_tropical,4,nerol.oxide,0.016045713797211647,Nerol oxide,M02,alcohol,Hops,compound
+XGB-gain,xgb_gain,F_hops_tropical,5,geraniol,0.01273333840072155,Geraniol,M05,alcohol,Hops,compound
+XGB-gain,xgb_gain,F_hops_noble,1,bitterness,0.04000312462449074,Iso-alpha acids,M02,physicochemical,Hops,physicochemical
+XGB-gain,xgb_gain,F_hops_noble,2,X2.3.butanedione,0.0314752534031868,Diacetyl,M08,ketone,Yeast,compound
+XGB-gain,xgb_gain,F_hops_noble,3,ethyl_octanoate,0.029701758176088333,Ethyl octanoate,M03,ester,Yeast,compound
+XGB-gain,xgb_gain,F_hops_noble,4,cis.dihydro.beta.terpineol,0.029240481555461884,Cis-dihydro-β-terpineol,M02,alcohol,Hops,compound
+XGB-gain,xgb_gain,F_hops_noble,5,X.E..2.nonenal,0.021805906668305397,E-2-nonenal,M08,aldehyde,Others,compound
+XGB-gain,xgb_gain,F_hops_woody,1,bitterness,0.019956860691308975,Iso-alpha acids,M02,physicochemical,Hops,physicochemical
+XGB-gain,xgb_gain,F_hops_woody,2,X.E..2.nonenal,0.018375983461737633,E-2-nonenal,M08,aldehyde,Others,compound
+XGB-gain,xgb_gain,F_hops_woody,3,iron,0.014857929199934006,Iron,M04,physicochemical,Others,physicochemical
+XGB-gain,xgb_gain,F_hops_woody,4,ethyl.hexadecanoate,0.014313939958810806,Ethyl hexadecanoate,M07,ester,Yeast,compound
+XGB-gain,xgb_gain,F_hops_woody,5,tau.muurolol,0.013964914716780186,Tau-muurolol,M02,alcohol,Hops,compound
+XGB-gain,xgb_gain,F_esters_all,1,kcalperc,0.03928302228450775,Caloric value,M03,physicochemical,Others,physicochemical
+XGB-gain,xgb_gain,F_esters_all,2,ethanol..v.v.,0.02508436143398285,Ethanol,M03,physicochemical,Yeast,physicochemical
+XGB-gain,xgb_gain,F_esters_all,3,protein.g.L.,0.02123965509235859,Protein,M06,physicochemical,Others,physicochemical
+XGB-gain,xgb_gain,F_esters_all,4,ethyl.phenylacetate,0.016864605247974396,Ethyl phenylacetate,M04,ester,Yeast,compound
+XGB-gain,xgb_gain,F_esters_all,5,n.hexanol,0.014699273742735386,N-hexanol,M03,alcohol,Yeast,compound
+XGB-gain,xgb_gain,F_esters_ethac,1,glycerol,0.028098061680793762,Glycerol,M03,alcohol,Yeast,compound
+XGB-gain,xgb_gain,F_esters_ethac,2,kcalperc,0.024198591709136963,Caloric value,M03,physicochemical,Others,physicochemical
+XGB-gain,xgb_gain,F_esters_ethac,3,ethanol..v.v.,0.022377481684088707,Ethanol,M03,physicochemical,Yeast,physicochemical
+XGB-gain,xgb_gain,F_esters_ethac,4,isopentyl.hexanoate,0.02227797359228134,Isopentyl hexanoate,M07,ester,Yeast,compound
+XGB-gain,xgb_gain,F_esters_ethac,5,ethyl_acetate,0.0165009293705225,Ethyl acetate,M03,ester,Yeast,compound
+XGB-gain,xgb_gain,F_esters_isoaa,1,caryophyllene.oxide,0.02108648605644703,Caryophyllene oxide,M02,terpene,Hops,compound
+XGB-gain,xgb_gain,F_esters_isoaa,2,ethyl_isovalerate,0.019028643146157265,Ethyl 3-methylbutyrate,M04,ester,Others,compound
+XGB-gain,xgb_gain,F_esters_isoaa,3,isoamyl_alcohol,0.015461289323866367,Isoamyl alcohol,M03,alcohol,Yeast,compound
+XGB-gain,xgb_gain,F_esters_isoaa,4,cis.linalool.oxide,0.015134721994400024,Cis-linalool oxide,M05,alcohol,Hops,compound
+XGB-gain,xgb_gain,F_esters_isoaa,5,X.Z..beta.farnesene,0.014548472128808498,Z-β-farnesene,M07,terpene,Hops,compound
+XGB-gain,xgb_gain,F_esters_flower,1,X1.10.di.epi.cubenol,0.016320813447237015,Epicubenol,M02,alcohol,Hops,compound
+XGB-gain,xgb_gain,F_esters_flower,2,X2.undecanone,0.016313543543219566,2-undecanone,M02,ketone,Hops,compound
+XGB-gain,xgb_gain,F_esters_flower,3,perillyl.acetate,0.015900693833827972,Perillyl acetate,M04,ester,Spices,compound
+XGB-gain,xgb_gain,F_esters_flower,4,X2Z.6Z.farnesol,0.014921984635293484,"Z,Z-farnesol",M01,alcohol,Hops,compound
+XGB-gain,xgb_gain,F_esters_flower,5,beta.phellandrene,0.013975298032164574,Beta-phellandrene,M05,terpene,Hops,compound
+XGB-gain,xgb_gain,F_esters_fruity,1,bitterness,0.02695348486304283,Iso-alpha acids,M02,physicochemical,Hops,physicochemical
+XGB-gain,xgb_gain,F_esters_fruity,2,X.E..beta.farnesene,0.0163605697453022,E-β-farnesene,M01,terpene,Hops,compound
+XGB-gain,xgb_gain,F_esters_fruity,3,protein.g.L.,0.01474097277969122,Protein,M06,physicochemical,Others,physicochemical
+XGB-gain,xgb_gain,F_esters_fruity,4,color.EBC.,0.014097602106630802,Color,M06,physicochemical,Malt,physicochemical
+XGB-gain,xgb_gain,F_esters_fruity,5,GFS,0.01340512651950121,Sugars,M06,physicochemical,Malt,physicochemical
+XGB-gain,xgb_gain,acidity,1,ethyl.phenylacetate,0.09720342606306076,Ethyl phenylacetate,M04,ester,Yeast,compound
+XGB-gain,xgb_gain,acidity,2,X4.ethyl.guaiacol,0.07805939763784409,4-ethyl-guaiacol,M04,phenol,Wild flora,compound
+XGB-gain,xgb_gain,acidity,3,lactic_acid.mg.L.,0.0750042200088501,Lactic acid,M04,acid,Wild flora,compound
+XGB-gain,xgb_gain,acidity,4,prenyl.isobutyrate,0.06646078824996948,Prenyl isobutyrate,M04,ester,Yeast,compound
+XGB-gain,xgb_gain,acidity,5,X4.ethyl.phenol,0.0373598076403141,4-ethyl-phenol,M04,phenol,Wild flora,compound
+XGB-gain,xgb_gain,bitternes,1,ethyl_octanoate,0.0547235868871212,Ethyl octanoate,M03,ester,Yeast,compound
+XGB-gain,xgb_gain,bitternes,2,MeSH,0.042221326380968094,Methanethiol,M03,sulfur,Yeast,compound
+XGB-gain,xgb_gain,bitternes,3,bitterness,0.04192731902003288,Iso-alpha acids,M02,physicochemical,Hops,physicochemical
+XGB-gain,xgb_gain,bitternes,4,X.E..2.nonenal,0.03377491980791092,E-2-nonenal,M08,aldehyde,Others,compound
+XGB-gain,xgb_gain,bitternes,5,ethanol..v.v.,0.03289606049656868,Ethanol,M03,physicochemical,Yeast,physicochemical
+XGB-gain,xgb_gain,sweetness,1,caryophyllene.oxide,0.04754893109202385,Caryophyllene oxide,M02,terpene,Hops,compound
+XGB-gain,xgb_gain,sweetness,2,GFS,0.028431888669729233,Sugars,M06,physicochemical,Malt,physicochemical
+XGB-gain,xgb_gain,sweetness,3,ethyl_decanoate,0.025161398574709892,Ethyl decanoate,M07,ester,Yeast,compound
+XGB-gain,xgb_gain,sweetness,4,ethyl.tetradecanoate,0.02207823470234871,Ethyl tetradecanoate,M07,ester,Yeast,compound
+XGB-gain,xgb_gain,sweetness,5,ortho.cresol,0.02116040326654911,O-cresol,M09,phenol,Yeast,compound
+XGB-gain,xgb_gain,X4vg,1,delta.terpinyl.acetate,0.022630546241998672,Terpiryl acetate,M05,ester,Hops,compound
+XGB-gain,xgb_gain,X4vg,2,X4VG,0.018265003338456154,4-vinylguaiacol,M05,phenol,Yeast,compound
+XGB-gain,xgb_gain,X4vg,3,ethyl_isovalerate,0.016159003600478172,Ethyl 3-methylbutyrate,M04,ester,Others,compound
+XGB-gain,xgb_gain,X4vg,4,ethyl..E..cinnamate,0.015972808003425598,Ethyl cinnamate,M09,ester,Others,compound
+XGB-gain,xgb_gain,X4vg,5,nerol,0.015637880191206932,Nerol,M05,alcohol,Hops,compound
+XGB-gain,xgb_gain,diacetyl,1,ethyl_decanoate,0.022094033658504486,Ethyl decanoate,M07,ester,Yeast,compound
+XGB-gain,xgb_gain,diacetyl,2,ethyl_octanoate,0.020899813622236252,Ethyl octanoate,M03,ester,Yeast,compound
+XGB-gain,xgb_gain,diacetyl,3,eugenol,0.01410236768424511,Eugenol,M08,phenol,Spices,compound
+XGB-gain,xgb_gain,diacetyl,4,beta.phellandrene,0.013909358531236649,Beta-phellandrene,M05,terpene,Hops,compound
+XGB-gain,xgb_gain,diacetyl,5,octyl_acetate,0.012772543355822563,Octyl acetate,M06,ester,Yeast,compound
+XGB-gain,xgb_gain,dms,1,color.EBC.,0.016364457085728645,Color,M06,physicochemical,Malt,physicochemical
+XGB-gain,xgb_gain,dms,2,X.E..beta.farnesene,0.015741176903247833,E-β-farnesene,M01,terpene,Hops,compound
+XGB-gain,xgb_gain,dms,3,manool.oxide,0.015488642267882824,Manool oxide,M01,alcohol,Spices,compound
+XGB-gain,xgb_gain,dms,4,X3.furanmethanol,0.015420742332935333,3-furanmethanol,M09,alcohol,Malt,compound
+XGB-gain,xgb_gain,dms,5,X3.methylthio.propanol,0.015361178666353226,Methionol,M01,alcohol,Others,compound
+XGB-gain,xgb_gain,metallic,1,X.E..beta.ionone,0.020461073145270348,E-β-ionone,M02,ketone,Hops,compound
+XGB-gain,xgb_gain,metallic,2,ethyl_isovalerate,0.018589098006486893,Ethyl 3-methylbutyrate,M04,ester,Others,compound
+XGB-gain,xgb_gain,metallic,3,perillyl.acetate,0.015526898205280304,Perillyl acetate,M04,ester,Spices,compound
+XGB-gain,xgb_gain,metallic,4,ethyl.benzoate,0.01517199445515871,Ethyl benzoate,M04,ester,Yeast,compound
+XGB-gain,xgb_gain,metallic,5,ethyl_decanoate,0.013254770077764988,Ethyl decanoate,M07,ester,Yeast,compound
+XGB-gain,xgb_gain,stale_hops,1,X.Z..dihydro.apofarnesal,0.018707264214754105,Z-dihydro-apofarnesal,M04,aldehyde,Hops,compound
+XGB-gain,xgb_gain,stale_hops,2,gamma.eudesmol,0.01817026175558567,Gamma-eudesmol,M06,alcohol,Spices,compound
+XGB-gain,xgb_gain,stale_hops,3,alloaromadendrene.epoxide,0.017568314447999,Allo-aromadendrene epoxide,M02,terpene,Hops,compound
+XGB-gain,xgb_gain,stale_hops,4,ethyl.hex..3E..enoate,0.016632812097668648,Ethyl 3-hexanoate,M04,ester,Yeast,compound
+XGB-gain,xgb_gain,stale_hops,5,X.E..beta.ionone,0.013885841704905033,E-β-ionone,M02,ketone,Hops,compound
+XGB-gain,xgb_gain,t2n,1,geraniol,0.01823960803449154,Geraniol,M05,alcohol,Hops,compound
+XGB-gain,xgb_gain,t2n,2,acetaldehyde,0.014998660422861576,Acetaldehyde,M03,aldehyde,Yeast,compound
+XGB-gain,xgb_gain,t2n,3,glycerol,0.013514627702534199,Glycerol,M03,alcohol,Yeast,compound
+XGB-gain,xgb_gain,t2n,4,kcalperc,0.012976391240954399,Caloric value,M03,physicochemical,Others,physicochemical
+XGB-gain,xgb_gain,t2n,5,eucalyptol,0.012738064862787724,Eucalyptol,M05,alcohol,Hops,compound
+XGB-gain,xgb_gain,orange,1,ethyl..E..linalool,0.03198111057281494,Ethyl linalool,M05,alcohol,Hops,compound
+XGB-gain,xgb_gain,orange,2,limonene,0.026847299188375473,Limonene,M05,terpene,Hops,compound
+XGB-gain,xgb_gain,orange,3,terpinen.4.ol,0.021511774510145187,Terpinen-4-ol,M05,alcohol,Spices,compound
+XGB-gain,xgb_gain,orange,4,cadalene,0.018087998032569885,Cadalene,M01,terpene,Hops,compound
+XGB-gain,xgb_gain,orange,5,eucalyptol,0.017474353313446045,Eucalyptol,M05,alcohol,Hops,compound
+XGB-gain,xgb_gain,coriander,1,alpha.phellandrene,0.03732471913099289,α-phellandrene,M05,terpene,Hops,compound
+XGB-gain,xgb_gain,coriander,2,terpinolene,0.03662726283073425,Terpinolene,M05,terpene,Spices,compound
+XGB-gain,xgb_gain,coriander,3,ethyl..E..linalool,0.028547706082463264,Ethyl linalool,M05,alcohol,Hops,compound
+XGB-gain,xgb_gain,coriander,4,camphor,0.02479865960776806,Camphor,M05,ketone,Spices,compound
+XGB-gain,xgb_gain,coriander,5,terpinen.4.ol,0.018798308447003365,Terpinen-4-ol,M05,alcohol,Spices,compound
+XGB-gain,xgb_gain,clove,1,limonene,0.027519583702087402,Limonene,M05,terpene,Hops,compound
+XGB-gain,xgb_gain,clove,2,camphor,0.023298069834709167,Camphor,M05,ketone,Spices,compound
+XGB-gain,xgb_gain,clove,3,vanillin,0.019160058349370956,Vanillin,M04,phenol,Others,compound
+XGB-gain,xgb_gain,clove,4,eucalyptol,0.01907426491379738,Eucalyptol,M05,alcohol,Hops,compound
+XGB-gain,xgb_gain,clove,5,terpinen.4.ol,0.017921630293130875,Terpinen-4-ol,M05,alcohol,Spices,compound
+XGB-gain,xgb_gain,lactic,1,lactic_acid.mg.L.,0.08055822551250458,Lactic acid,M04,acid,Wild flora,compound
+XGB-gain,xgb_gain,lactic,2,humulene.epoxide.II,0.07819010317325592,Humulene epoxide II,M02,terpene,Hops,compound
+XGB-gain,xgb_gain,lactic,3,perillyl.acetate,0.06416286528110504,Perillyl acetate,M04,ester,Spices,compound
+XGB-gain,xgb_gain,lactic,4,X1.10.di.epi.cubenol,0.03955184668302536,Epicubenol,M02,alcohol,Hops,compound
+XGB-gain,xgb_gain,lactic,5,pH,0.036755915731191635,pH,M02,physicochemical,Others,physicochemical
+XGB-gain,xgb_gain,acetic,1,lactic_acid.mg.L.,0.07554309815168381,Lactic acid,M04,acid,Wild flora,compound
+XGB-gain,xgb_gain,acetic,2,ethyl.phenylacetate,0.06616217643022537,Ethyl phenylacetate,M04,ester,Yeast,compound
+XGB-gain,xgb_gain,acetic,3,alpha.muurolol,0.03505651652812958,α-muurolol,M02,alcohol,Hops,compound
+XGB-gain,xgb_gain,acetic,4,X4.ethyl.phenol,0.03222757577896118,4-ethyl-phenol,M04,phenol,Wild flora,compound
+XGB-gain,xgb_gain,acetic,5,prenyl.isobutyrate,0.03070218116044998,Prenyl isobutyrate,M04,ester,Yeast,compound
+XGB-gain,xgb_gain,barnyard,1,alloaromadendrene.epoxide,0.017151696607470512,Allo-aromadendrene epoxide,M02,terpene,Hops,compound
+XGB-gain,xgb_gain,barnyard,2,X.Z..dihydro.apofarnesal,0.01708049140870571,Z-dihydro-apofarnesal,M04,aldehyde,Hops,compound
+XGB-gain,xgb_gain,barnyard,3,gamma.eudesmol,0.015697620809078217,Gamma-eudesmol,M06,alcohol,Spices,compound
+XGB-gain,xgb_gain,barnyard,4,X2.undecanol,0.015156452544033527,2-undecanol,M02,alcohol,Hops,compound
+XGB-gain,xgb_gain,barnyard,5,ethyl.hydrocinnamate,0.013315047137439251,Ethyl hydrocinnamate,M06,ester,Spices,compound
+XGB-gain,xgb_gain,alcohol,1,ethyl_hexanoate,0.10713326185941696,Ethyl hexanoate,M03,ester,Yeast,compound
+XGB-gain,xgb_gain,alcohol,2,ethanol..v.v.,0.057273004204034805,Ethanol,M03,physicochemical,Yeast,physicochemical
+XGB-gain,xgb_gain,alcohol,3,ethyl_decanoate,0.03734105825424194,Ethyl decanoate,M07,ester,Yeast,compound
+XGB-gain,xgb_gain,alcohol,4,kcalperc,0.0369989387691021,Caloric value,M03,physicochemical,Others,physicochemical
+XGB-gain,xgb_gain,alcohol,5,ethyl_octanoate,0.03141549229621887,Ethyl octanoate,M03,ester,Yeast,compound
+XGB-gain,xgb_gain,aftertaste,1,ethyl_octanoate,0.044617895036935806,Ethyl octanoate,M03,ester,Yeast,compound
+XGB-gain,xgb_gain,aftertaste,2,glycerol,0.04278362914919853,Glycerol,M03,alcohol,Yeast,compound
+XGB-gain,xgb_gain,aftertaste,3,ethanol..v.v.,0.03435544669628143,Ethanol,M03,physicochemical,Yeast,physicochemical
+XGB-gain,xgb_gain,aftertaste,4,ethyl_decanoate,0.022668253630399704,Ethyl decanoate,M07,ester,Yeast,compound
+XGB-gain,xgb_gain,aftertaste,5,ethyl_isovalerate,0.02243858389556408,Ethyl 3-methylbutyrate,M04,ester,Others,compound
+XGB-gain,xgb_gain,body,1,ethanol..v.v.,0.06378345191478729,Ethanol,M03,physicochemical,Yeast,physicochemical
+XGB-gain,xgb_gain,body,2,ethyl_hexanoate,0.04831715673208237,Ethyl hexanoate,M03,ester,Yeast,compound
+XGB-gain,xgb_gain,body,3,ethyl_acetate,0.0327775664627552,Ethyl acetate,M03,ester,Yeast,compound
+XGB-gain,xgb_gain,body,4,kcalperc,0.03215159475803375,Caloric value,M03,physicochemical,Others,physicochemical
+XGB-gain,xgb_gain,body,5,x.methyl.1.octanol,0.022065063938498497,X-methyl-1-octanol,M09,alcohol,Yeast,compound
+XGB-gain,xgb_gain,co2,1,ethyl_octanoate,0.049595676362514496,Ethyl octanoate,M03,ester,Yeast,compound
+XGB-gain,xgb_gain,co2,2,ethanol..v.v.,0.03604063391685486,Ethanol,M03,physicochemical,Yeast,physicochemical
+XGB-gain,xgb_gain,co2,3,X3.furanmethanol,0.02769305370748043,3-furanmethanol,M09,alcohol,Malt,compound
+XGB-gain,xgb_gain,co2,4,ethyl_hexanoate,0.02510891668498516,Ethyl hexanoate,M03,ester,Yeast,compound
+XGB-gain,xgb_gain,co2,5,ortho.cresol,0.023204242810606956,O-cresol,M09,phenol,Yeast,compound
+XGB-gain,xgb_gain,overall,1,ethanol..v.v.,0.03401172161102295,Ethanol,M03,physicochemical,Yeast,physicochemical
+XGB-gain,xgb_gain,overall,2,kcalperc,0.03387623280286789,Caloric value,M03,physicochemical,Others,physicochemical
+XGB-gain,xgb_gain,overall,3,ethyl_octanoate,0.0253957137465477,Ethyl octanoate,M03,ester,Yeast,compound
+XGB-gain,xgb_gain,overall,4,isopentyl.hexanoate,0.024267902597784996,Isopentyl hexanoate,M07,ester,Yeast,compound
+XGB-gain,xgb_gain,overall,5,ethyl_acetate,0.017761988565325737,Ethyl acetate,M03,ester,Yeast,compound
+XGB-SHAP,xgb_shap,A_malt_all,1,color.EBC.,0.15149162709712982,Color,M06,physicochemical,Malt,physicochemical
+XGB-SHAP,xgb_shap,A_malt_all,2,protein.g.L.,0.07569455355405807,Protein,M06,physicochemical,Others,physicochemical
+XGB-SHAP,xgb_shap,A_malt_all,3,kcalperc,0.04110691696405411,Caloric value,M03,physicochemical,Others,physicochemical
+XGB-SHAP,xgb_shap,A_malt_all,4,methylpyrazine,0.04059893637895584,Methylpyrazine,M06,pyrazine,Malt,compound
+XGB-SHAP,xgb_shap,A_malt_all,5,octyl_acetate,0.03750254586338997,Octyl acetate,M06,ester,Yeast,compound
+XGB-SHAP,xgb_shap,A_malt_grain,1,terpinen.4.ol,0.03864767402410507,Terpinen-4-ol,M05,alcohol,Spices,compound
+XGB-SHAP,xgb_shap,A_malt_grain,2,Z.nerolidol,0.030673742294311523,Z-nerolidol,M04,alcohol,Hops,compound
+XGB-SHAP,xgb_shap,A_malt_grain,3,X4.ethyl.phenol,0.029577815905213356,4-ethyl-phenol,M04,phenol,Wild flora,compound
+XGB-SHAP,xgb_shap,A_malt_grain,4,ethyl.hex..3E..enoate,0.025712057948112488,Ethyl 3-hexanoate,M04,ester,Yeast,compound
+XGB-SHAP,xgb_shap,A_malt_grain,5,X3Z.hexenol,0.025441477075219154,Cis-3-hexenol,M03,alcohol,Hops,compound
+XGB-SHAP,xgb_shap,A_malt_bread,1,ethyl.hexadecanoate,0.034832946956157684,Ethyl hexadecanoate,M07,ester,Yeast,compound
+XGB-SHAP,xgb_shap,A_malt_bread,2,color.EBC.,0.03444385528564453,Color,M06,physicochemical,Malt,physicochemical
+XGB-SHAP,xgb_shap,A_malt_bread,3,X2.acetylpyrrole,0.03377624228596687,2-acetylpyrrole,M06,other,Malt,compound
+XGB-SHAP,xgb_shap,A_malt_bread,4,beta.cyclohomocitral,0.031987521797418594,β-cyclohomocitral,M01,aldehyde,Hops,compound
+XGB-SHAP,xgb_shap,A_malt_bread,5,ethyl.tiglate,0.031207963824272156,Ethyl tiglate,M01,ester,Yeast,compound
+XGB-SHAP,xgb_shap,A_malt_cara,1,color.EBC.,0.114565908908844,Color,M06,physicochemical,Malt,physicochemical
+XGB-SHAP,xgb_shap,A_malt_cara,2,GFS,0.09098488092422485,Sugars,M06,physicochemical,Malt,physicochemical
+XGB-SHAP,xgb_shap,A_malt_cara,3,protein.g.L.,0.08064127713441849,Protein,M06,physicochemical,Others,physicochemical
+XGB-SHAP,xgb_shap,A_malt_cara,4,acetic_acid.g.L.,0.03829757869243622,Acetic acid,M04,acid,Wild flora,compound
+XGB-SHAP,xgb_shap,A_malt_cara,5,octyl_acetate,0.03634003922343254,Octyl acetate,M06,ester,Yeast,compound
+XGB-SHAP,xgb_shap,A_malt_burn,1,color.EBC.,0.1006222665309906,Color,M06,physicochemical,Malt,physicochemical
+XGB-SHAP,xgb_shap,A_malt_burn,2,protein.g.L.,0.06901058554649353,Protein,M06,physicochemical,Others,physicochemical
+XGB-SHAP,xgb_shap,A_malt_burn,3,pH,0.051809437572956085,pH,M02,physicochemical,Others,physicochemical
+XGB-SHAP,xgb_shap,A_malt_burn,4,manool,0.03683222085237503,Manool,M01,alcohol,Spices,compound
+XGB-SHAP,xgb_shap,A_malt_burn,5,bitterness,0.03427644446492195,Iso-alpha acids,M02,physicochemical,Hops,physicochemical
+XGB-SHAP,xgb_shap,A_hops_all,1,DMS,0.07503357529640198,Dimethyl sulfide,M03,sulfur,Malt,compound
+XGB-SHAP,xgb_shap,A_hops_all,2,ethyl_octanoate,0.0699312835931778,Ethyl octanoate,M03,ester,Yeast,compound
+XGB-SHAP,xgb_shap,A_hops_all,3,linalool,0.062191251665353775,Linalool,M05,alcohol,Hops,compound
+XGB-SHAP,xgb_shap,A_hops_all,4,X2.3.dihydro.farnesol,0.038153275847435,"2,3-dihydro-farnesol",M01,alcohol,Hops,compound
+XGB-SHAP,xgb_shap,A_hops_all,5,lactic_acid.mg.L.,0.03813543543219566,Lactic acid,M04,acid,Wild flora,compound
+XGB-SHAP,xgb_shap,A_hops_citrus,1,protein.g.L.,0.05288301408290863,Protein,M06,physicochemical,Others,physicochemical
+XGB-SHAP,xgb_shap,A_hops_citrus,2,CO2.PSI.,0.04433901235461235,Carbon dioxide,M02,physicochemical,Others,physicochemical
+XGB-SHAP,xgb_shap,A_hops_citrus,3,citronellol,0.03487011417746544,Citronellol,M05,alcohol,Hops,compound
+XGB-SHAP,xgb_shap,A_hops_citrus,4,X.E..dihydro.apofarnesal,0.030868953093886375,E-dihydro-apofarnesal,M02,aldehyde,Hops,compound
+XGB-SHAP,xgb_shap,A_hops_citrus,5,linalool,0.019257038831710815,Linalool,M05,alcohol,Hops,compound
+XGB-SHAP,xgb_shap,A_hops_tropical,1,DMS,0.06205151230096817,Dimethyl sulfide,M03,sulfur,Malt,compound
+XGB-SHAP,xgb_shap,A_hops_tropical,2,isopentyl.butanoate,0.047967322170734406,Isopentyl butanoate,M02,ester,Yeast,compound
+XGB-SHAP,xgb_shap,A_hops_tropical,3,n.hexanol,0.039833538234233856,N-hexanol,M03,alcohol,Yeast,compound
+XGB-SHAP,xgb_shap,A_hops_tropical,4,nerol.oxide,0.03350332751870155,Nerol oxide,M02,alcohol,Hops,compound
+XGB-SHAP,xgb_shap,A_hops_tropical,5,ammonia.mg.L.,0.03203651309013367,Ammonia,M04,other,Malt,compound
+XGB-SHAP,xgb_shap,A_hops_noble,1,ethyl_octanoate,0.07557924091815948,Ethyl octanoate,M03,ester,Yeast,compound
+XGB-SHAP,xgb_shap,A_hops_noble,2,DMS,0.03878501430153847,Dimethyl sulfide,M03,sulfur,Malt,compound
+XGB-SHAP,xgb_shap,A_hops_noble,3,X9.epi..E..caryophyllene,0.0287643913179636,9-epi-E-caryophyllene,M01,terpene,Hops,compound
+XGB-SHAP,xgb_shap,A_hops_noble,4,X3.methyl.2.hexanol,0.02793525904417038,3-methyl-2-hexanol,M09,alcohol,Yeast,compound
+XGB-SHAP,xgb_shap,A_hops_noble,5,ethyl_decanoate,0.02730342373251915,Ethyl decanoate,M07,ester,Yeast,compound
+XGB-SHAP,xgb_shap,A_hops_woody,1,alloaromadendrene.epoxide,0.03876270726323128,Allo-aromadendrene epoxide,M02,terpene,Hops,compound
+XGB-SHAP,xgb_shap,A_hops_woody,2,neo.allo.ocimene,0.028417686000466347,Neo-allo-ocimene,M08,terpene,Hops,compound
+XGB-SHAP,xgb_shap,A_hops_woody,3,tau.muurolol,0.025684265419840813,Tau-muurolol,M02,alcohol,Hops,compound
+XGB-SHAP,xgb_shap,A_hops_woody,4,car.3.en.2.one,0.025562888011336327,Car-3-en-2-one,M01,ketone,Hops,compound
+XGB-SHAP,xgb_shap,A_hops_woody,5,dehydroxy.cis.linalool.oxide,0.023403827100992203,Dehydroxy-cis-linalool oxide,M02,alcohol,Hops,compound
+XGB-SHAP,xgb_shap,A_esters_all,1,n.hexanol,0.10419417917728424,N-hexanol,M03,alcohol,Yeast,compound
+XGB-SHAP,xgb_shap,A_esters_all,2,protein.g.L.,0.05252081900835037,Protein,M06,physicochemical,Others,physicochemical
+XGB-SHAP,xgb_shap,A_esters_all,3,lactic_acid.mg.L.,0.05103567987680435,Lactic acid,M04,acid,Wild flora,compound
+XGB-SHAP,xgb_shap,A_esters_all,4,acetaldehyde,0.04421905055642128,Acetaldehyde,M03,aldehyde,Yeast,compound
+XGB-SHAP,xgb_shap,A_esters_all,5,phenethyl_alcohol,0.0401582233607769,Phenethyl alcohol,M03,alcohol,Yeast,compound
+XGB-SHAP,xgb_shap,A_esters_ethac,1,ethyl_acetate,0.03317829221487045,Ethyl acetate,M03,ester,Yeast,compound
+XGB-SHAP,xgb_shap,A_esters_ethac,2,phenethyl_alcohol,0.03281617537140846,Phenethyl alcohol,M03,alcohol,Yeast,compound
+XGB-SHAP,xgb_shap,A_esters_ethac,3,ethyl.octadecanoate,0.03149164468050003,Ethyl octadecanoate,M07,ester,Yeast,compound
+XGB-SHAP,xgb_shap,A_esters_ethac,4,ethyl.furoate,0.03083615005016327,Ethyl furoate,M06,ester,Malt,compound
+XGB-SHAP,xgb_shap,A_esters_ethac,5,kcalperc,0.027878934517502785,Caloric value,M03,physicochemical,Others,physicochemical
+XGB-SHAP,xgb_shap,A_esters_isoaa,1,n.hexanol,0.08862363547086716,N-hexanol,M03,alcohol,Yeast,compound
+XGB-SHAP,xgb_shap,A_esters_isoaa,2,isopentyl_acetate,0.053154684603214264,Isoamyl acetate,M03,ester,Yeast,compound
+XGB-SHAP,xgb_shap,A_esters_isoaa,3,tau.cadinol,0.043086715042591095,Tau-cadinol,M02,alcohol,Hops,compound
+XGB-SHAP,xgb_shap,A_esters_isoaa,4,lactic_acid.mg.L.,0.03502563014626503,Lactic acid,M04,acid,Wild flora,compound
+XGB-SHAP,xgb_shap,A_esters_isoaa,5,ethyl.hexadecanoate,0.02766641229391098,Ethyl hexadecanoate,M07,ester,Yeast,compound
+XGB-SHAP,xgb_shap,A_esters_flower,1,n.hexanol,0.028946654871106148,N-hexanol,M03,alcohol,Yeast,compound
+XGB-SHAP,xgb_shap,A_esters_flower,2,X14.hydroxy.alpha.humulene,0.028360268101096153,14-hydroxy-α-humulene,M01,terpene,Hops,compound
+XGB-SHAP,xgb_shap,A_esters_flower,3,terpinolene,0.025004444643855095,Terpinolene,M05,terpene,Spices,compound
+XGB-SHAP,xgb_shap,A_esters_flower,4,beta.phellandrene,0.024822982028126717,Beta-phellandrene,M05,terpene,Hops,compound
+XGB-SHAP,xgb_shap,A_esters_flower,5,phenylacetaldehyde,0.022868232801556587,Phenylacetaldehyde,M06,aldehyde,Others,compound
+XGB-SHAP,xgb_shap,A_esters_fruity,1,beta.phellandrene,0.09279078245162964,Beta-phellandrene,M05,terpene,Hops,compound
+XGB-SHAP,xgb_shap,A_esters_fruity,2,X1.10.di.epi.cubenol,0.024994049221277237,Epicubenol,M02,alcohol,Hops,compound
+XGB-SHAP,xgb_shap,A_esters_fruity,3,X2.phenyl.ethyl.butyrate,0.02406361512839794,2-phenyl ethyl butyrate,M07,ester,Yeast,compound
+XGB-SHAP,xgb_shap,A_esters_fruity,4,ethyl.5.methylhexanoate,0.02367202192544937,Ethyl 5-methylhexanoate,M04,ester,Yeast,compound
+XGB-SHAP,xgb_shap,A_esters_fruity,5,iron,0.02310028299689293,Iron,M04,physicochemical,Others,physicochemical
+XGB-SHAP,xgb_shap,F_malt_all,1,color.EBC.,0.13490504026412964,Color,M06,physicochemical,Malt,physicochemical
+XGB-SHAP,xgb_shap,F_malt_all,2,acetaldehyde,0.05738724768161774,Acetaldehyde,M03,aldehyde,Yeast,compound
+XGB-SHAP,xgb_shap,F_malt_all,3,pH,0.05416644737124443,pH,M02,physicochemical,Others,physicochemical
+XGB-SHAP,xgb_shap,F_malt_all,4,kcalperc,0.05273137986660004,Caloric value,M03,physicochemical,Others,physicochemical
+XGB-SHAP,xgb_shap,F_malt_all,5,methylpyrazine,0.04498986527323723,Methylpyrazine,M06,pyrazine,Malt,compound
+XGB-SHAP,xgb_shap,F_malt_grain,1,n.heptanol,0.02835230343043804,N-heptanol,M09,alcohol,Yeast,compound
+XGB-SHAP,xgb_shap,F_malt_grain,2,isoborneol,0.02631867304444313,Isoborneol,M05,alcohol,Others,compound
+XGB-SHAP,xgb_shap,F_malt_grain,3,octyl_acetate,0.022786444053053856,Octyl acetate,M06,ester,Yeast,compound
+XGB-SHAP,xgb_shap,F_malt_grain,4,propyl.acetate,0.021599989384412766,N-propyl acetate,M08,ester,Yeast,compound
+XGB-SHAP,xgb_shap,F_malt_grain,5,terpinen.4.ol.acetate,0.020047105848789215,Terpinen-4-ol acetate,M05,ester,Hops,compound
+XGB-SHAP,xgb_shap,F_malt_bread,1,glycerol,0.07030396163463593,Glycerol,M03,alcohol,Yeast,compound
+XGB-SHAP,xgb_shap,F_malt_bread,2,X2.acetylpyrrole,0.04612518101930618,2-acetylpyrrole,M06,other,Malt,compound
+XGB-SHAP,xgb_shap,F_malt_bread,3,CO2.PSI.,0.027800416573882103,Carbon dioxide,M02,physicochemical,Others,physicochemical
+XGB-SHAP,xgb_shap,F_malt_bread,4,pH,0.027595115825533867,pH,M02,physicochemical,Others,physicochemical
+XGB-SHAP,xgb_shap,F_malt_bread,5,MeSH,0.02351294830441475,Methanethiol,M03,sulfur,Yeast,compound
+XGB-SHAP,xgb_shap,F_malt_cara,1,color.EBC.,0.07836081087589264,Color,M06,physicochemical,Malt,physicochemical
+XGB-SHAP,xgb_shap,F_malt_cara,2,acetaldehyde,0.05968816578388214,Acetaldehyde,M03,aldehyde,Yeast,compound
+XGB-SHAP,xgb_shap,F_malt_cara,3,GFS,0.057027705013751984,Sugars,M06,physicochemical,Malt,physicochemical
+XGB-SHAP,xgb_shap,F_malt_cara,4,kcalperc,0.04785684123635292,Caloric value,M03,physicochemical,Others,physicochemical
+XGB-SHAP,xgb_shap,F_malt_cara,5,protein.g.L.,0.044219691306352615,Protein,M06,physicochemical,Others,physicochemical
+XGB-SHAP,xgb_shap,F_malt_burn,1,color.EBC.,0.09136662632226944,Color,M06,physicochemical,Malt,physicochemical
+XGB-SHAP,xgb_shap,F_malt_burn,2,protein.g.L.,0.06790312379598618,Protein,M06,physicochemical,Others,physicochemical
+XGB-SHAP,xgb_shap,F_malt_burn,3,pH,0.06568007916212082,pH,M02,physicochemical,Others,physicochemical
+XGB-SHAP,xgb_shap,F_malt_burn,4,bitterness,0.04843113571405411,Iso-alpha acids,M02,physicochemical,Hops,physicochemical
+XGB-SHAP,xgb_shap,F_malt_burn,5,methylpyrazine,0.04191999137401581,Methylpyrazine,M06,pyrazine,Malt,compound
+XGB-SHAP,xgb_shap,F_hops_all,1,bitterness,0.10684370994567871,Iso-alpha acids,M02,physicochemical,Hops,physicochemical
+XGB-SHAP,xgb_shap,F_hops_all,2,ethyl_octanoate,0.08404558897018433,Ethyl octanoate,M03,ester,Yeast,compound
+XGB-SHAP,xgb_shap,F_hops_all,3,ethanol..v.v.,0.05107675865292549,Ethanol,M03,physicochemical,Yeast,physicochemical
+XGB-SHAP,xgb_shap,F_hops_all,4,DMS,0.05059683322906494,Dimethyl sulfide,M03,sulfur,Malt,compound
+XGB-SHAP,xgb_shap,F_hops_all,5,linalool,0.03902019187808037,Linalool,M05,alcohol,Hops,compound
+XGB-SHAP,xgb_shap,F_hops_citrus,1,protein.g.L.,0.037314627319574356,Protein,M06,physicochemical,Others,physicochemical
+XGB-SHAP,xgb_shap,F_hops_citrus,2,alpha.terpinyl.isobutanoate,0.035196464508771896,α-terpinyl isobutanoate,M01,ester,Hops,compound
+XGB-SHAP,xgb_shap,F_hops_citrus,3,ethyl.furoate,0.030947770923376083,Ethyl furoate,M06,ester,Malt,compound
+XGB-SHAP,xgb_shap,F_hops_citrus,4,kcalperc,0.03025783784687519,Caloric value,M03,physicochemical,Others,physicochemical
+XGB-SHAP,xgb_shap,F_hops_citrus,5,nerol.oxide,0.02745657227933407,Nerol oxide,M02,alcohol,Hops,compound
+XGB-SHAP,xgb_shap,F_hops_tropical,1,n.hexanol,0.03969812020659447,N-hexanol,M03,alcohol,Yeast,compound
+XGB-SHAP,xgb_shap,F_hops_tropical,2,hexyl.acetate,0.03554706275463104,Hexyl acetate,M04,ester,Yeast,compound
+XGB-SHAP,xgb_shap,F_hops_tropical,3,DMS,0.03545261546969414,Dimethyl sulfide,M03,sulfur,Malt,compound
+XGB-SHAP,xgb_shap,F_hops_tropical,4,X.E..beta.damascenone,0.03529644012451172,E-β-damascenone,M06,ketone,Hops,compound
+XGB-SHAP,xgb_shap,F_hops_tropical,5,betaglucan.mg.L.,0.023833854123950005,Betaglucan,M03,physicochemical,Malt,physicochemical
+XGB-SHAP,xgb_shap,F_hops_noble,1,ethyl_octanoate,0.0851486325263977,Ethyl octanoate,M03,ester,Yeast,compound
+XGB-SHAP,xgb_shap,F_hops_noble,2,bitterness,0.08255419135093689,Iso-alpha acids,M02,physicochemical,Hops,physicochemical
+XGB-SHAP,xgb_shap,F_hops_noble,3,iron,0.06745072454214096,Iron,M04,physicochemical,Others,physicochemical
+XGB-SHAP,xgb_shap,F_hops_noble,4,glycerol,0.05300309509038925,Glycerol,M03,alcohol,Yeast,compound
+XGB-SHAP,xgb_shap,F_hops_noble,5,car.3.en.2.one,0.036445919424295425,Car-3-en-2-one,M01,ketone,Hops,compound
+XGB-SHAP,xgb_shap,F_hops_woody,1,isobutanol,0.04654398933053017,Isobutanol,M03,alcohol,Yeast,compound
+XGB-SHAP,xgb_shap,F_hops_woody,2,bitterness,0.044333841651678085,Iso-alpha acids,M02,physicochemical,Hops,physicochemical
+XGB-SHAP,xgb_shap,F_hops_woody,3,tau.muurolol,0.03591759875416756,Tau-muurolol,M02,alcohol,Hops,compound
+XGB-SHAP,xgb_shap,F_hops_woody,4,X.E..2.nonenal,0.026898005977272987,E-2-nonenal,M08,aldehyde,Others,compound
+XGB-SHAP,xgb_shap,F_hops_woody,5,X2.furanmethanol,0.02631673589348793,Furfuryl alcohol,M09,alcohol,Others,compound
+XGB-SHAP,xgb_shap,F_esters_all,1,protein.g.L.,0.07462391257286072,Protein,M06,physicochemical,Others,physicochemical
+XGB-SHAP,xgb_shap,F_esters_all,2,n.hexanol,0.06784173846244812,N-hexanol,M03,alcohol,Yeast,compound
+XGB-SHAP,xgb_shap,F_esters_all,3,kcalperc,0.06039125472307205,Caloric value,M03,physicochemical,Others,physicochemical
+XGB-SHAP,xgb_shap,F_esters_all,4,acetaldehyde,0.042268771678209305,Acetaldehyde,M03,aldehyde,Yeast,compound
+XGB-SHAP,xgb_shap,F_esters_all,5,phenethyl_alcohol,0.042096998542547226,Phenethyl alcohol,M03,alcohol,Yeast,compound
+XGB-SHAP,xgb_shap,F_esters_ethac,1,ethyl_acetate,0.05383817106485367,Ethyl acetate,M03,ester,Yeast,compound
+XGB-SHAP,xgb_shap,F_esters_ethac,2,glycerol,0.04800797253847122,Glycerol,M03,alcohol,Yeast,compound
+XGB-SHAP,xgb_shap,F_esters_ethac,3,Z.Z.geranyl.linalool,0.042807068675756454,"Z,Z-geranyl linalool",M07,alcohol,Hops,compound
+XGB-SHAP,xgb_shap,F_esters_ethac,4,acetaldehyde,0.039573267102241516,Acetaldehyde,M03,aldehyde,Yeast,compound
+XGB-SHAP,xgb_shap,F_esters_ethac,5,n.nonanol,0.034765634685754776,N-nonanol,M09,alcohol,Yeast,compound
+XGB-SHAP,xgb_shap,F_esters_isoaa,1,protein.g.L.,0.03923024609684944,Protein,M06,physicochemical,Others,physicochemical
+XGB-SHAP,xgb_shap,F_esters_isoaa,2,unfermentables,0.03344452753663063,Unfermentables,M03,physicochemical,Malt,physicochemical
+XGB-SHAP,xgb_shap,F_esters_isoaa,3,n.hexanol,0.03012007288634777,N-hexanol,M03,alcohol,Yeast,compound
+XGB-SHAP,xgb_shap,F_esters_isoaa,4,isopentyl_acetate,0.028603829443454742,Isoamyl acetate,M03,ester,Yeast,compound
+XGB-SHAP,xgb_shap,F_esters_isoaa,5,phenethyl_alcohol,0.02632555365562439,Phenethyl alcohol,M03,alcohol,Yeast,compound
+XGB-SHAP,xgb_shap,F_esters_flower,1,terpinolene,0.04127965494990349,Terpinolene,M05,terpene,Spices,compound
+XGB-SHAP,xgb_shap,F_esters_flower,2,X2.methyltetrahydrofuran.3.one,0.03608904406428337,2-methyltetrahydrofuran-3-one,M03,ketone,Malt,compound
+XGB-SHAP,xgb_shap,F_esters_flower,3,DES,0.033433470875024796,Diethyl sulfide,M03,sulfur,Yeast,compound
+XGB-SHAP,xgb_shap,F_esters_flower,4,beta.phellandrene,0.028552066534757614,Beta-phellandrene,M05,terpene,Hops,compound
+XGB-SHAP,xgb_shap,F_esters_flower,5,eucalyptol,0.027584858238697052,Eucalyptol,M05,alcohol,Hops,compound
+XGB-SHAP,xgb_shap,F_esters_fruity,1,beta.phellandrene,0.04545096680521965,Beta-phellandrene,M05,terpene,Hops,compound
+XGB-SHAP,xgb_shap,F_esters_fruity,2,acetic_acid.g.L.,0.041930172592401505,Acetic acid,M04,acid,Wild flora,compound
+XGB-SHAP,xgb_shap,F_esters_fruity,3,protein.g.L.,0.035946425050497055,Protein,M06,physicochemical,Others,physicochemical
+XGB-SHAP,xgb_shap,F_esters_fruity,4,MeSH,0.031157774850726128,Methanethiol,M03,sulfur,Yeast,compound
+XGB-SHAP,xgb_shap,F_esters_fruity,5,beta.cyclohomocitral,0.02951391227543354,β-cyclohomocitral,M01,aldehyde,Hops,compound
+XGB-SHAP,xgb_shap,acidity,1,lactic_acid.mg.L.,0.17877134680747986,Lactic acid,M04,acid,Wild flora,compound
+XGB-SHAP,xgb_shap,acidity,2,ethyl.phenylacetate,0.09002979844808578,Ethyl phenylacetate,M04,ester,Yeast,compound
+XGB-SHAP,xgb_shap,acidity,3,pH,0.06648457050323486,pH,M02,physicochemical,Others,physicochemical
+XGB-SHAP,xgb_shap,acidity,4,acetic_acid.g.L.,0.06596145778894424,Acetic acid,M04,acid,Wild flora,compound
+XGB-SHAP,xgb_shap,acidity,5,vanillin,0.042810551822185516,Vanillin,M04,phenol,Others,compound
+XGB-SHAP,xgb_shap,bitternes,1,bitterness,0.18861623108386993,Iso-alpha acids,M02,physicochemical,Hops,physicochemical
+XGB-SHAP,xgb_shap,bitternes,2,ethyl_octanoate,0.0958036407828331,Ethyl octanoate,M03,ester,Yeast,compound
+XGB-SHAP,xgb_shap,bitternes,3,iron,0.05396890267729759,Iron,M04,physicochemical,Others,physicochemical
+XGB-SHAP,xgb_shap,bitternes,4,ethyl_decanoate,0.04141857475042343,Ethyl decanoate,M07,ester,Yeast,compound
+XGB-SHAP,xgb_shap,bitternes,5,ethanol..v.v.,0.04103909060359001,Ethanol,M03,physicochemical,Yeast,physicochemical
+XGB-SHAP,xgb_shap,sweetness,1,GFS,0.14326433837413788,Sugars,M06,physicochemical,Malt,physicochemical
+XGB-SHAP,xgb_shap,sweetness,2,unfermentables,0.07595157623291016,Unfermentables,M03,physicochemical,Malt,physicochemical
+XGB-SHAP,xgb_shap,sweetness,3,ethyl_decanoate,0.07401353120803833,Ethyl decanoate,M07,ester,Yeast,compound
+XGB-SHAP,xgb_shap,sweetness,4,iron,0.044796258211135864,Iron,M04,physicochemical,Others,physicochemical
+XGB-SHAP,xgb_shap,sweetness,5,protein.g.L.,0.038262151181697845,Protein,M06,physicochemical,Others,physicochemical
+XGB-SHAP,xgb_shap,X4vg,1,delta.terpinyl.acetate,0.14609692990779877,Terpiryl acetate,M05,ester,Hops,compound
+XGB-SHAP,xgb_shap,X4vg,2,X4VG,0.11998658627271652,4-vinylguaiacol,M05,phenol,Yeast,compound
+XGB-SHAP,xgb_shap,X4vg,3,isoamyl.lactate,0.030192438513040543,Isoamyl lactate,M04,ester,Wild flora,compound
+XGB-SHAP,xgb_shap,X4vg,4,prenyl.isobutyrate,0.02974286861717701,Prenyl isobutyrate,M04,ester,Yeast,compound
+XGB-SHAP,xgb_shap,X4vg,5,dodecanal,0.026738358661532402,Dodecanal,M01,aldehyde,Spices,compound
+XGB-SHAP,xgb_shap,diacetyl,1,eugenol,0.11001651734113693,Eugenol,M08,phenol,Spices,compound
+XGB-SHAP,xgb_shap,diacetyl,2,ethyl_octanoate,0.039493195712566376,Ethyl octanoate,M03,ester,Yeast,compound
+XGB-SHAP,xgb_shap,diacetyl,3,pentyl.octanoate,0.029875699430704117,Pentyl octanoate,M07,ester,Yeast,compound
+XGB-SHAP,xgb_shap,diacetyl,4,lactic_acid.mg.L.,0.028711795806884766,Lactic acid,M04,acid,Wild flora,compound
+XGB-SHAP,xgb_shap,diacetyl,5,heptyl.acetate,0.028704162687063217,Heptyl acetate,M01,ester,Yeast,compound
+XGB-SHAP,xgb_shap,dms,1,E.nerolidol,0.052823759615421295,E-nerolidol,M01,alcohol,Hops,compound
+XGB-SHAP,xgb_shap,dms,2,protein.g.L.,0.04750174283981323,Protein,M06,physicochemical,Others,physicochemical
+XGB-SHAP,xgb_shap,dms,3,unfermentables,0.044001057744026184,Unfermentables,M03,physicochemical,Malt,physicochemical
+XGB-SHAP,xgb_shap,dms,4,color.EBC.,0.03598076105117798,Color,M06,physicochemical,Malt,physicochemical
+XGB-SHAP,xgb_shap,dms,5,isomaltol,0.03346826881170273,Isomaltol,M04,alcohol,Malt,compound
+XGB-SHAP,xgb_shap,metallic,1,iron,0.07531128078699112,Iron,M04,physicochemical,Others,physicochemical
+XGB-SHAP,xgb_shap,metallic,2,alpha.calacorene,0.06020338460803032,α-calacorene,M02,terpene,Hops,compound
+XGB-SHAP,xgb_shap,metallic,3,Z.Z.geranyl.linalool,0.043042056262493134,"Z,Z-geranyl linalool",M07,alcohol,Hops,compound
+XGB-SHAP,xgb_shap,metallic,4,ethyl..9..decenoate,0.038807835429906845,Ethyl 9-decenoate,M07,ester,Yeast,compound
+XGB-SHAP,xgb_shap,metallic,5,ethyl_isovalerate,0.03278798609972,Ethyl 3-methylbutyrate,M04,ester,Others,compound
+XGB-SHAP,xgb_shap,stale_hops,1,alloaromadendrene.epoxide,0.06454657763242722,Allo-aromadendrene epoxide,M02,terpene,Hops,compound
+XGB-SHAP,xgb_shap,stale_hops,2,linalool.isovalerate,0.04058844968676567,Linalool isovalerate,M09,ester,Hops,compound
+XGB-SHAP,xgb_shap,stale_hops,3,GFS,0.03212288022041321,Sugars,M06,physicochemical,Malt,physicochemical
+XGB-SHAP,xgb_shap,stale_hops,4,X2.undecanol,0.027265498414635658,2-undecanol,M02,alcohol,Hops,compound
+XGB-SHAP,xgb_shap,stale_hops,5,gamma.eudesmol,0.025212813168764114,Gamma-eudesmol,M06,alcohol,Spices,compound
+XGB-SHAP,xgb_shap,t2n,1,vinyl.caprylate,0.029545331373810768,Vinyl caprylate,M06,ester,Yeast,compound
+XGB-SHAP,xgb_shap,t2n,2,geraniol,0.02811194583773613,Geraniol,M05,alcohol,Hops,compound
+XGB-SHAP,xgb_shap,t2n,3,H2S,0.022907590493559837,Hydrogen sulfide,M03,sulfur,Yeast,compound
+XGB-SHAP,xgb_shap,t2n,4,glycerol,0.021203359588980675,Glycerol,M03,alcohol,Yeast,compound
+XGB-SHAP,xgb_shap,t2n,5,Z.nerolidol,0.018975725397467613,Z-nerolidol,M04,alcohol,Hops,compound
+XGB-SHAP,xgb_shap,orange,1,ethyl..E..linalool,0.06575553119182587,Ethyl linalool,M05,alcohol,Hops,compound
+XGB-SHAP,xgb_shap,orange,2,terpinen.4.ol,0.059837523847818375,Terpinen-4-ol,M05,alcohol,Spices,compound
+XGB-SHAP,xgb_shap,orange,3,linalool,0.04541276395320892,Linalool,M05,alcohol,Hops,compound
+XGB-SHAP,xgb_shap,orange,4,geraniol,0.037841226905584335,Geraniol,M05,alcohol,Hops,compound
+XGB-SHAP,xgb_shap,orange,5,DMS,0.030970769003033638,Dimethyl sulfide,M03,sulfur,Malt,compound
+XGB-SHAP,xgb_shap,coriander,1,ethyl..E..linalool,0.043535348027944565,Ethyl linalool,M05,alcohol,Hops,compound
+XGB-SHAP,xgb_shap,coriander,2,camphor,0.042751751840114594,Camphor,M05,ketone,Spices,compound
+XGB-SHAP,xgb_shap,coriander,3,SO2.mg.L.,0.029036298394203186,Sulfur dioxide,M03,sulfur,Yeast,compound
+XGB-SHAP,xgb_shap,coriander,4,geraniol,0.0228183064609766,Geraniol,M05,alcohol,Hops,compound
+XGB-SHAP,xgb_shap,coriander,5,X2.acetylfuran,0.019014030694961548,2-acetylfuran,M06,other,Malt,compound
+XGB-SHAP,xgb_shap,clove,1,eucalyptol,0.050748247653245926,Eucalyptol,M05,alcohol,Hops,compound
+XGB-SHAP,xgb_shap,clove,2,cis.beta.terpineol,0.03271179646253586,Cis-β-terpineol,M08,alcohol,Hops,compound
+XGB-SHAP,xgb_shap,clove,3,linalool,0.027064470574259758,Linalool,M05,alcohol,Hops,compound
+XGB-SHAP,xgb_shap,clove,4,camphor,0.025490283966064453,Camphor,M05,ketone,Spices,compound
+XGB-SHAP,xgb_shap,clove,5,terpinen.4.ol.acetate,0.024054614827036858,Terpinen-4-ol acetate,M05,ester,Hops,compound
+XGB-SHAP,xgb_shap,lactic,1,lactic_acid.mg.L.,0.13551479578018188,Lactic acid,M04,acid,Wild flora,compound
+XGB-SHAP,xgb_shap,lactic,2,pH,0.12754040956497192,pH,M02,physicochemical,Others,physicochemical
+XGB-SHAP,xgb_shap,lactic,3,ethyl.phenylacetate,0.05793476477265358,Ethyl phenylacetate,M04,ester,Yeast,compound
+XGB-SHAP,xgb_shap,lactic,4,prenyl.isobutyrate,0.04041287675499916,Prenyl isobutyrate,M04,ester,Yeast,compound
+XGB-SHAP,xgb_shap,lactic,5,X.E..alpha.ionone,0.02643289417028427,E-α-ionone,M04,ketone,Hops,compound
+XGB-SHAP,xgb_shap,acetic,1,lactic_acid.mg.L.,0.13900241255760193,Lactic acid,M04,acid,Wild flora,compound
+XGB-SHAP,xgb_shap,acetic,2,acetic_acid.g.L.,0.08058492094278336,Acetic acid,M04,acid,Wild flora,compound
+XGB-SHAP,xgb_shap,acetic,3,pH,0.07534491270780563,pH,M02,physicochemical,Others,physicochemical
+XGB-SHAP,xgb_shap,acetic,4,ethyl.phenylacetate,0.0622449591755867,Ethyl phenylacetate,M04,ester,Yeast,compound
+XGB-SHAP,xgb_shap,acetic,5,ethyl_isovalerate,0.030190985649824142,Ethyl 3-methylbutyrate,M04,ester,Others,compound
+XGB-SHAP,xgb_shap,barnyard,1,alloaromadendrene.epoxide,0.06101296469569206,Allo-aromadendrene epoxide,M02,terpene,Hops,compound
+XGB-SHAP,xgb_shap,barnyard,2,linalool.isovalerate,0.05215217545628548,Linalool isovalerate,M09,ester,Hops,compound
+XGB-SHAP,xgb_shap,barnyard,3,GFS,0.031629208475351334,Sugars,M06,physicochemical,Malt,physicochemical
+XGB-SHAP,xgb_shap,barnyard,4,gamma.eudesmol,0.03041367419064045,Gamma-eudesmol,M06,alcohol,Spices,compound
+XGB-SHAP,xgb_shap,barnyard,5,X2.undecanol,0.024566320702433586,2-undecanol,M02,alcohol,Hops,compound
+XGB-SHAP,xgb_shap,alcohol,1,ethanol..v.v.,0.20976302027702332,Ethanol,M03,physicochemical,Yeast,physicochemical
+XGB-SHAP,xgb_shap,alcohol,2,kcalperc,0.09409642219543457,Caloric value,M03,physicochemical,Others,physicochemical
+XGB-SHAP,xgb_shap,alcohol,3,CO2.PSI.,0.05783857777714729,Carbon dioxide,M02,physicochemical,Others,physicochemical
+XGB-SHAP,xgb_shap,alcohol,4,ethyl_octanoate,0.05456005036830902,Ethyl octanoate,M03,ester,Yeast,compound
+XGB-SHAP,xgb_shap,alcohol,5,acetaldehyde,0.03550190106034279,Acetaldehyde,M03,aldehyde,Yeast,compound
+XGB-SHAP,xgb_shap,aftertaste,1,bitterness,0.11115429550409317,Iso-alpha acids,M02,physicochemical,Hops,physicochemical
+XGB-SHAP,xgb_shap,aftertaste,2,ethyl_isovalerate,0.07082471996545792,Ethyl 3-methylbutyrate,M04,ester,Others,compound
+XGB-SHAP,xgb_shap,aftertaste,3,ethanol..v.v.,0.05860274285078049,Ethanol,M03,physicochemical,Yeast,physicochemical
+XGB-SHAP,xgb_shap,aftertaste,4,ethyl_octanoate,0.047335051000118256,Ethyl octanoate,M03,ester,Yeast,compound
+XGB-SHAP,xgb_shap,aftertaste,5,ethyl_decanoate,0.04284286871552467,Ethyl decanoate,M07,ester,Yeast,compound
+XGB-SHAP,xgb_shap,body,1,ethanol..v.v.,0.1239342987537384,Ethanol,M03,physicochemical,Yeast,physicochemical
+XGB-SHAP,xgb_shap,body,2,kcalperc,0.06992064416408539,Caloric value,M03,physicochemical,Others,physicochemical
+XGB-SHAP,xgb_shap,body,3,isobutanol,0.04686673730611801,Isobutanol,M03,alcohol,Yeast,compound
+XGB-SHAP,xgb_shap,body,4,propylene.glycol,0.04001616686582565,Propylene glycol,M07,alcohol,Others,compound
+XGB-SHAP,xgb_shap,body,5,color.EBC.,0.03336584195494652,Color,M06,physicochemical,Malt,physicochemical
+XGB-SHAP,xgb_shap,co2,1,CO2.PSI.,0.10367508232593536,Carbon dioxide,M02,physicochemical,Others,physicochemical
+XGB-SHAP,xgb_shap,co2,2,ethyl_octanoate,0.07543087005615234,Ethyl octanoate,M03,ester,Yeast,compound
+XGB-SHAP,xgb_shap,co2,3,ethyl_hexanoate,0.049458157271146774,Ethyl hexanoate,M03,ester,Yeast,compound
+XGB-SHAP,xgb_shap,co2,4,nerol,0.04467020928859711,Nerol,M05,alcohol,Hops,compound
+XGB-SHAP,xgb_shap,co2,5,ethanol..v.v.,0.03999711200594902,Ethanol,M03,physicochemical,Yeast,physicochemical
+XGB-SHAP,xgb_shap,overall,1,unfermentables,0.05069838464260101,Unfermentables,M03,physicochemical,Malt,physicochemical
+XGB-SHAP,xgb_shap,overall,2,cis.linalool.oxide,0.05029814690351486,Cis-linalool oxide,M05,alcohol,Hops,compound
+XGB-SHAP,xgb_shap,overall,3,ethyl_acetate,0.040413953363895416,Ethyl acetate,M03,ester,Yeast,compound
+XGB-SHAP,xgb_shap,overall,4,pH,0.03490893170237541,pH,M02,physicochemical,Others,physicochemical
+XGB-SHAP,xgb_shap,overall,5,DMS,0.029835078865289688,Dimethyl sulfide,M03,sulfur,Malt,compound
+PLS2,pls2,A_malt_all,1,color.EBC.,0.09230347946110064,Color,M06,physicochemical,Malt,physicochemical
+PLS2,pls2,A_malt_all,2,pH,0.0691242164250788,pH,M02,physicochemical,Others,physicochemical
+PLS2,pls2,A_malt_all,3,X2.acetylfuran,0.06401878388889995,2-acetylfuran,M06,other,Malt,compound
+PLS2,pls2,A_malt_all,4,protein.g.L.,0.06251737547062707,Protein,M06,physicochemical,Others,physicochemical
+PLS2,pls2,A_malt_all,5,methylpyrazine,0.05992407241581522,Methylpyrazine,M06,pyrazine,Malt,compound
+PLS2,pls2,A_malt_grain,1,X.E..beta.ionone,0.02278780206110824,E-β-ionone,M02,ketone,Hops,compound
+PLS2,pls2,A_malt_grain,2,valencene,0.019693776508090923,Valencene,M08,terpene,Spices,compound
+PLS2,pls2,A_malt_grain,3,DMS,0.01907862579938415,Dimethyl sulfide,M03,sulfur,Malt,compound
+PLS2,pls2,A_malt_grain,4,X5.methylfurfural,0.018257872863632608,5-methylfurfural,M06,aldehyde,Malt,compound
+PLS2,pls2,A_malt_grain,5,GFS,0.01741069389312508,Sugars,M06,physicochemical,Malt,physicochemical
+PLS2,pls2,A_malt_bread,1,color.EBC.,0.029142998043137754,Color,M06,physicochemical,Malt,physicochemical
+PLS2,pls2,A_malt_bread,2,X.E..beta.ionone,0.023238359670879474,E-β-ionone,M02,ketone,Hops,compound
+PLS2,pls2,A_malt_bread,3,protein.g.L.,0.022735568691906897,Protein,M06,physicochemical,Others,physicochemical
+PLS2,pls2,A_malt_bread,4,kcalperc,0.02172776847969056,Caloric value,M03,physicochemical,Others,physicochemical
+PLS2,pls2,A_malt_bread,5,X5.methylfurfural,0.02156062454632133,5-methylfurfural,M06,aldehyde,Malt,compound
+PLS2,pls2,A_malt_cara,1,color.EBC.,0.0681727597251192,Color,M06,physicochemical,Malt,physicochemical
+PLS2,pls2,A_malt_cara,2,protein.g.L.,0.054058799097181996,Protein,M06,physicochemical,Others,physicochemical
+PLS2,pls2,A_malt_cara,3,pH,0.04776994808750844,pH,M02,physicochemical,Others,physicochemical
+PLS2,pls2,A_malt_cara,4,X2.acetylfuran,0.0430529479046438,2-acetylfuran,M06,other,Malt,compound
+PLS2,pls2,A_malt_cara,5,methylpyrazine,0.03874635360522841,Methylpyrazine,M06,pyrazine,Malt,compound
+PLS2,pls2,A_malt_burn,1,color.EBC.,0.07734762357384138,Color,M06,physicochemical,Malt,physicochemical
+PLS2,pls2,A_malt_burn,2,pH,0.07273433902134616,pH,M02,physicochemical,Others,physicochemical
+PLS2,pls2,A_malt_burn,3,X2.acetylfuran,0.05674864840059472,2-acetylfuran,M06,other,Malt,compound
+PLS2,pls2,A_malt_burn,4,methylpyrazine,0.05227459026703048,Methylpyrazine,M06,pyrazine,Malt,compound
+PLS2,pls2,A_malt_burn,5,protein.g.L.,0.04526372927730532,Protein,M06,physicochemical,Others,physicochemical
+PLS2,pls2,A_hops_all,1,X2.acetylfuran,0.030870757421555997,2-acetylfuran,M06,other,Malt,compound
+PLS2,pls2,A_hops_all,2,hexyl.acetate,0.030214286481633542,Hexyl acetate,M04,ester,Yeast,compound
+PLS2,pls2,A_hops_all,3,ethyl_isovalerate,0.028715157871270314,Ethyl 3-methylbutyrate,M04,ester,Others,compound
+PLS2,pls2,A_hops_all,4,X14.hydroxy.alpha.humulene,0.027486317911240902,14-hydroxy-α-humulene,M01,terpene,Hops,compound
+PLS2,pls2,A_hops_all,5,geraniol,0.02725085562236453,Geraniol,M05,alcohol,Hops,compound
+PLS2,pls2,A_hops_citrus,1,color.EBC.,0.02110328357934707,Color,M06,physicochemical,Malt,physicochemical
+PLS2,pls2,A_hops_citrus,2,X2.acetylfuran,0.019057040000932307,2-acetylfuran,M06,other,Malt,compound
+PLS2,pls2,A_hops_citrus,3,terpinolene,0.01673528762666746,Terpinolene,M05,terpene,Spices,compound
+PLS2,pls2,A_hops_citrus,4,linalool,0.016351116767885674,Linalool,M05,alcohol,Hops,compound
+PLS2,pls2,A_hops_citrus,5,hexyl.acetate,0.01613479558127644,Hexyl acetate,M04,ester,Yeast,compound
+PLS2,pls2,A_hops_tropical,1,beta.phellandrene,0.034630659479935016,Beta-phellandrene,M05,terpene,Hops,compound
+PLS2,pls2,A_hops_tropical,2,X2.furanmethanol,0.029863244150701185,Furfuryl alcohol,M09,alcohol,Others,compound
+PLS2,pls2,A_hops_tropical,3,hexyl.acetate,0.029436602836852975,Hexyl acetate,M04,ester,Yeast,compound
+PLS2,pls2,A_hops_tropical,4,X14.hydroxy.alpha.humulene,0.028998110013434945,14-hydroxy-α-humulene,M01,terpene,Hops,compound
+PLS2,pls2,A_hops_tropical,5,ethyl_isovalerate,0.026594100017780925,Ethyl 3-methylbutyrate,M04,ester,Others,compound
+PLS2,pls2,A_hops_noble,1,phenethyl_acetate,0.018761303856192443,Phenethyl acetate,M03,ester,Yeast,compound
+PLS2,pls2,A_hops_noble,2,ethyl_isovalerate,0.018297299230115447,Ethyl 3-methylbutyrate,M04,ester,Others,compound
+PLS2,pls2,A_hops_noble,3,iron,0.018231807320889623,Iron,M04,physicochemical,Others,physicochemical
+PLS2,pls2,A_hops_noble,4,X2.acetylfuran,0.01684029814867037,2-acetylfuran,M06,other,Malt,compound
+PLS2,pls2,A_hops_noble,5,X2.butyloctanoate,0.016820574015470442,2-butyl octanoate,M07,ester,Yeast,compound
+PLS2,pls2,A_hops_woody,1,pH,0.012415875275914881,pH,M02,physicochemical,Others,physicochemical
+PLS2,pls2,A_hops_woody,2,ethyl_decanoate,0.01092542061155972,Ethyl decanoate,M07,ester,Yeast,compound
+PLS2,pls2,A_hops_woody,3,color.EBC.,0.009759760894877682,Color,M06,physicochemical,Malt,physicochemical
+PLS2,pls2,A_hops_woody,4,X2.ethyl.3.methylpyrazine,0.009748354081388876,2-ethyl-3-methylpyrazine,M04,pyrazine,Malt,compound
+PLS2,pls2,A_hops_woody,5,X2.furanmethanol,0.009381332128095618,Furfuryl alcohol,M09,alcohol,Others,compound
+PLS2,pls2,A_esters_all,1,kcalperc,0.05555290730848998,Caloric value,M03,physicochemical,Others,physicochemical
+PLS2,pls2,A_esters_all,2,acetaldehyde,0.05120849071607432,Acetaldehyde,M03,aldehyde,Yeast,compound
+PLS2,pls2,A_esters_all,3,X2.furanmethanol,0.04456090228234288,Furfuryl alcohol,M09,alcohol,Others,compound
+PLS2,pls2,A_esters_all,4,ethyl_isovalerate,0.043170993349968,Ethyl 3-methylbutyrate,M04,ester,Others,compound
+PLS2,pls2,A_esters_all,5,X14.hydroxy.alpha.humulene,0.04258725200971736,14-hydroxy-α-humulene,M01,terpene,Hops,compound
+PLS2,pls2,A_esters_ethac,1,kcalperc,0.0251436823036287,Caloric value,M03,physicochemical,Others,physicochemical
+PLS2,pls2,A_esters_ethac,2,acetaldehyde,0.022023973431786265,Acetaldehyde,M03,aldehyde,Yeast,compound
+PLS2,pls2,A_esters_ethac,3,ethyl_isovalerate,0.01833446149334377,Ethyl 3-methylbutyrate,M04,ester,Others,compound
+PLS2,pls2,A_esters_ethac,4,unfermentables,0.015810958511483893,Unfermentables,M03,physicochemical,Malt,physicochemical
+PLS2,pls2,A_esters_ethac,5,X1.10.di.epi.cubenol,0.015728088405751302,Epicubenol,M02,alcohol,Hops,compound
+PLS2,pls2,A_esters_isoaa,1,X2.furanmethanol,0.0353328602272279,Furfuryl alcohol,M09,alcohol,Others,compound
+PLS2,pls2,A_esters_isoaa,2,n.hexanol,0.03360129762882135,N-hexanol,M03,alcohol,Yeast,compound
+PLS2,pls2,A_esters_isoaa,3,X.E..beta.ionone,0.032275269402680176,E-β-ionone,M02,ketone,Hops,compound
+PLS2,pls2,A_esters_isoaa,4,X14.hydroxy.alpha.humulene,0.032216058130354,14-hydroxy-α-humulene,M01,terpene,Hops,compound
+PLS2,pls2,A_esters_isoaa,5,acetaldehyde,0.031950948325879844,Acetaldehyde,M03,aldehyde,Yeast,compound
+PLS2,pls2,A_esters_flower,1,beta.phellandrene,0.023081425954857245,Beta-phellandrene,M05,terpene,Hops,compound
+PLS2,pls2,A_esters_flower,2,kcalperc,0.021257339071926618,Caloric value,M03,physicochemical,Others,physicochemical
+PLS2,pls2,A_esters_flower,3,X2.furanmethanol,0.02030585087368179,Furfuryl alcohol,M09,alcohol,Others,compound
+PLS2,pls2,A_esters_flower,4,GFS,0.019183786664042062,Sugars,M06,physicochemical,Malt,physicochemical
+PLS2,pls2,A_esters_flower,5,acetaldehyde,0.019053490414236363,Acetaldehyde,M03,aldehyde,Yeast,compound
+PLS2,pls2,A_esters_fruity,1,beta.phellandrene,0.03500690598300224,Beta-phellandrene,M05,terpene,Hops,compound
+PLS2,pls2,A_esters_fruity,2,pH,0.02900607309479516,pH,M02,physicochemical,Others,physicochemical
+PLS2,pls2,A_esters_fruity,3,kcalperc,0.02801901481273616,Caloric value,M03,physicochemical,Others,physicochemical
+PLS2,pls2,A_esters_fruity,4,ethyl_isovalerate,0.02746085522540094,Ethyl 3-methylbutyrate,M04,ester,Others,compound
+PLS2,pls2,A_esters_fruity,5,X2.furanmethanol,0.027112667880534402,Furfuryl alcohol,M09,alcohol,Others,compound
+PLS2,pls2,F_malt_all,1,color.EBC.,0.08296774556069307,Color,M06,physicochemical,Malt,physicochemical
+PLS2,pls2,F_malt_all,2,pH,0.06889414456115532,pH,M02,physicochemical,Others,physicochemical
+PLS2,pls2,F_malt_all,3,X2.acetylfuran,0.05588195034821036,2-acetylfuran,M06,other,Malt,compound
+PLS2,pls2,F_malt_all,4,protein.g.L.,0.05335342825701481,Protein,M06,physicochemical,Others,physicochemical
+PLS2,pls2,F_malt_all,5,methylpyrazine,0.05331600015950478,Methylpyrazine,M06,pyrazine,Malt,compound
+PLS2,pls2,F_malt_grain,1,X.E..beta.ionone,0.01959356007443266,E-β-ionone,M02,ketone,Hops,compound
+PLS2,pls2,F_malt_grain,2,valencene,0.016552754256327223,Valencene,M08,terpene,Spices,compound
+PLS2,pls2,F_malt_grain,3,tau.cadinol,0.013614876489002812,Tau-cadinol,M02,alcohol,Hops,compound
+PLS2,pls2,F_malt_grain,4,X2.ethyl.1.hexanol,0.01232669380866448,2-ethyl-1-hexanol,M09,alcohol,Yeast,compound
+PLS2,pls2,F_malt_grain,5,X2.methyl.1.butanol,0.012156647521092337,2-methyl-1-butanol,M08,alcohol,Yeast,compound
+PLS2,pls2,F_malt_bread,1,color.EBC.,0.02540194466768854,Color,M06,physicochemical,Malt,physicochemical
+PLS2,pls2,F_malt_bread,2,X.E..beta.ionone,0.021686561486833924,E-β-ionone,M02,ketone,Hops,compound
+PLS2,pls2,F_malt_bread,3,kcalperc,0.019661469188794564,Caloric value,M03,physicochemical,Others,physicochemical
+PLS2,pls2,F_malt_bread,4,methylpyrazine,0.01845668450186829,Methylpyrazine,M06,pyrazine,Malt,compound
+PLS2,pls2,F_malt_bread,5,X5.methylfurfural,0.018451651801662392,5-methylfurfural,M06,aldehyde,Malt,compound
+PLS2,pls2,F_malt_cara,1,color.EBC.,0.052579742834213,Color,M06,physicochemical,Malt,physicochemical
+PLS2,pls2,F_malt_cara,2,protein.g.L.,0.04711756368493606,Protein,M06,physicochemical,Others,physicochemical
+PLS2,pls2,F_malt_cara,3,kcalperc,0.037111010668418445,Caloric value,M03,physicochemical,Others,physicochemical
+PLS2,pls2,F_malt_cara,4,pH,0.03557757128415855,pH,M02,physicochemical,Others,physicochemical
+PLS2,pls2,F_malt_cara,5,GFS,0.03243532091647092,Sugars,M06,physicochemical,Malt,physicochemical
+PLS2,pls2,F_malt_burn,1,color.EBC.,0.07923522769361423,Color,M06,physicochemical,Malt,physicochemical
+PLS2,pls2,F_malt_burn,2,pH,0.07592123974708656,pH,M02,physicochemical,Others,physicochemical
+PLS2,pls2,F_malt_burn,3,X2.acetylfuran,0.05524841013652474,2-acetylfuran,M06,other,Malt,compound
+PLS2,pls2,F_malt_burn,4,methylpyrazine,0.05233313065606966,Methylpyrazine,M06,pyrazine,Malt,compound
+PLS2,pls2,F_malt_burn,5,protein.g.L.,0.04657999316530847,Protein,M06,physicochemical,Others,physicochemical
+PLS2,pls2,F_hops_all,1,ethyl_isovalerate,0.03968254745356255,Ethyl 3-methylbutyrate,M04,ester,Others,compound
+PLS2,pls2,F_hops_all,2,kcalperc,0.03808252953525011,Caloric value,M03,physicochemical,Others,physicochemical
+PLS2,pls2,F_hops_all,3,X14.hydroxy.alpha.humulene,0.03427113980013165,14-hydroxy-α-humulene,M01,terpene,Hops,compound
+PLS2,pls2,F_hops_all,4,acetaldehyde,0.03186170394313264,Acetaldehyde,M03,aldehyde,Yeast,compound
+PLS2,pls2,F_hops_all,5,geraniol,0.03151486898935658,Geraniol,M05,alcohol,Hops,compound
+PLS2,pls2,F_hops_citrus,1,color.EBC.,0.029934492183922162,Color,M06,physicochemical,Malt,physicochemical
+PLS2,pls2,F_hops_citrus,2,X2.acetylfuran,0.025655185582890424,2-acetylfuran,M06,other,Malt,compound
+PLS2,pls2,F_hops_citrus,3,hexyl.acetate,0.02028011315865586,Hexyl acetate,M04,ester,Yeast,compound
+PLS2,pls2,F_hops_citrus,4,pH,0.019822911629250338,pH,M02,physicochemical,Others,physicochemical
+PLS2,pls2,F_hops_citrus,5,methylpyrazine,0.018065358351008032,Methylpyrazine,M06,pyrazine,Malt,compound
+PLS2,pls2,F_hops_tropical,1,beta.phellandrene,0.033667187477596616,Beta-phellandrene,M05,terpene,Hops,compound
+PLS2,pls2,F_hops_tropical,2,X2.furanmethanol,0.031851784370536484,Furfuryl alcohol,M09,alcohol,Others,compound
+PLS2,pls2,F_hops_tropical,3,hexyl.acetate,0.03061467777583086,Hexyl acetate,M04,ester,Yeast,compound
+PLS2,pls2,F_hops_tropical,4,X14.hydroxy.alpha.humulene,0.02872201083449815,14-hydroxy-α-humulene,M01,terpene,Hops,compound
+PLS2,pls2,F_hops_tropical,5,DMS,0.02561998767619768,Dimethyl sulfide,M03,sulfur,Malt,compound
+PLS2,pls2,F_hops_noble,1,ethyl_isovalerate,0.026457309366819153,Ethyl 3-methylbutyrate,M04,ester,Others,compound
+PLS2,pls2,F_hops_noble,2,iron,0.023180846992367433,Iron,M04,physicochemical,Others,physicochemical
+PLS2,pls2,F_hops_noble,3,phenethyl_acetate,0.022198640566057973,Phenethyl acetate,M03,ester,Yeast,compound
+PLS2,pls2,F_hops_noble,4,X14.hydroxy.alpha.humulene,0.02164970854367134,14-hydroxy-α-humulene,M01,terpene,Hops,compound
+PLS2,pls2,F_hops_noble,5,kcalperc,0.021587211940331124,Caloric value,M03,physicochemical,Others,physicochemical
+PLS2,pls2,F_hops_woody,1,pH,0.021159623520412743,pH,M02,physicochemical,Others,physicochemical
+PLS2,pls2,F_hops_woody,2,bitterness,0.01678434864588158,Iso-alpha acids,M02,physicochemical,Hops,physicochemical
+PLS2,pls2,F_hops_woody,3,color.EBC.,0.01634426172509243,Color,M06,physicochemical,Malt,physicochemical
+PLS2,pls2,F_hops_woody,4,tau.cadinol,0.01538003188910064,Tau-cadinol,M02,alcohol,Hops,compound
+PLS2,pls2,F_hops_woody,5,cis.dihydro.beta.terpineol,0.01369694509175581,Cis-dihydro-β-terpineol,M02,alcohol,Hops,compound
+PLS2,pls2,F_esters_all,1,kcalperc,0.06920509564082948,Caloric value,M03,physicochemical,Others,physicochemical
+PLS2,pls2,F_esters_all,2,acetaldehyde,0.060566651513193924,Acetaldehyde,M03,aldehyde,Yeast,compound
+PLS2,pls2,F_esters_all,3,GFS,0.05650570540929407,Sugars,M06,physicochemical,Malt,physicochemical
+PLS2,pls2,F_esters_all,4,X2.furanmethanol,0.05364039683458355,Furfuryl alcohol,M09,alcohol,Others,compound
+PLS2,pls2,F_esters_all,5,X1.10.di.epi.cubenol,0.05340086407439567,Epicubenol,M02,alcohol,Hops,compound
+PLS2,pls2,F_esters_ethac,1,kcalperc,0.030920331639780557,Caloric value,M03,physicochemical,Others,physicochemical
+PLS2,pls2,F_esters_ethac,2,acetaldehyde,0.026061192874592874,Acetaldehyde,M03,aldehyde,Yeast,compound
+PLS2,pls2,F_esters_ethac,3,X1.10.di.epi.cubenol,0.02150364361380369,Epicubenol,M02,alcohol,Hops,compound
+PLS2,pls2,F_esters_ethac,4,ethyl_isovalerate,0.021335825762652083,Ethyl 3-methylbutyrate,M04,ester,Others,compound
+PLS2,pls2,F_esters_ethac,5,unfermentables,0.020253451201543038,Unfermentables,M03,physicochemical,Malt,physicochemical
+PLS2,pls2,F_esters_isoaa,1,X2.furanmethanol,0.04513956303727702,Furfuryl alcohol,M09,alcohol,Others,compound
+PLS2,pls2,F_esters_isoaa,2,kcalperc,0.04380090917081415,Caloric value,M03,physicochemical,Others,physicochemical
+PLS2,pls2,F_esters_isoaa,3,GFS,0.043593837912607965,Sugars,M06,physicochemical,Malt,physicochemical
+PLS2,pls2,F_esters_isoaa,4,acetaldehyde,0.0408499447088687,Acetaldehyde,M03,aldehyde,Yeast,compound
+PLS2,pls2,F_esters_isoaa,5,X14.hydroxy.alpha.humulene,0.035220339892796215,14-hydroxy-α-humulene,M01,terpene,Hops,compound
+PLS2,pls2,F_esters_flower,1,X2.furanmethanol,0.019682761677166986,Furfuryl alcohol,M09,alcohol,Others,compound
+PLS2,pls2,F_esters_flower,2,GFS,0.019357627448834656,Sugars,M06,physicochemical,Malt,physicochemical
+PLS2,pls2,F_esters_flower,3,beta.phellandrene,0.019135700475687994,Beta-phellandrene,M05,terpene,Hops,compound
+PLS2,pls2,F_esters_flower,4,kcalperc,0.01889993681656922,Caloric value,M03,physicochemical,Others,physicochemical
+PLS2,pls2,F_esters_flower,5,X1.10.di.epi.cubenol,0.016959952808311377,Epicubenol,M02,alcohol,Hops,compound
+PLS2,pls2,F_esters_fruity,1,kcalperc,0.036847852925953606,Caloric value,M03,physicochemical,Others,physicochemical
+PLS2,pls2,F_esters_fruity,2,beta.phellandrene,0.03496014012076527,Beta-phellandrene,M05,terpene,Hops,compound
+PLS2,pls2,F_esters_fruity,3,GFS,0.03455936791521539,Sugars,M06,physicochemical,Malt,physicochemical
+PLS2,pls2,F_esters_fruity,4,X2.furanmethanol,0.03379167713065285,Furfuryl alcohol,M09,alcohol,Others,compound
+PLS2,pls2,F_esters_fruity,5,X1.10.di.epi.cubenol,0.03356053575840887,Epicubenol,M02,alcohol,Hops,compound
+PLS2,pls2,acidity,1,pH,0.06496637678593488,pH,M02,physicochemical,Others,physicochemical
+PLS2,pls2,acidity,2,lactic_acid.mg.L.,0.05929382005057238,Lactic acid,M04,acid,Wild flora,compound
+PLS2,pls2,acidity,3,acetic_acid.g.L.,0.04763244080961746,Acetic acid,M04,acid,Wild flora,compound
+PLS2,pls2,acidity,4,bitterness,0.04646976398926541,Iso-alpha acids,M02,physicochemical,Hops,physicochemical
+PLS2,pls2,acidity,5,ethyl.phenylacetate,0.03940360583042364,Ethyl phenylacetate,M04,ester,Yeast,compound
+PLS2,pls2,bitternes,1,iron,0.031162735422244597,Iron,M04,physicochemical,Others,physicochemical
+PLS2,pls2,bitternes,2,bitterness,0.03067378702573833,Iso-alpha acids,M02,physicochemical,Hops,physicochemical
+PLS2,pls2,bitternes,3,cis.dihydro.beta.terpineol,0.030013191172416766,Cis-dihydro-β-terpineol,M02,alcohol,Hops,compound
+PLS2,pls2,bitternes,4,ethyl_octanoate,0.02624963968657379,Ethyl octanoate,M03,ester,Yeast,compound
+PLS2,pls2,bitternes,5,ethyl_decanoate,0.025238182889148766,Ethyl decanoate,M07,ester,Yeast,compound
+PLS2,pls2,sweetness,1,GFS,0.05226745176144048,Sugars,M06,physicochemical,Malt,physicochemical
+PLS2,pls2,sweetness,2,protein.g.L.,0.0516787636485982,Protein,M06,physicochemical,Others,physicochemical
+PLS2,pls2,sweetness,3,kcalperc,0.03955246244366268,Caloric value,M03,physicochemical,Others,physicochemical
+PLS2,pls2,sweetness,4,X2.furanmethanol,0.03841807873789219,Furfuryl alcohol,M09,alcohol,Others,compound
+PLS2,pls2,sweetness,5,ethyl_decanoate,0.034898006259210176,Ethyl decanoate,M07,ester,Yeast,compound
+PLS2,pls2,X4vg,1,protein.g.L.,0.023897464136559667,Protein,M06,physicochemical,Others,physicochemical
+PLS2,pls2,X4vg,2,x.methyl.1.octanol,0.023894426118493586,X-methyl-1-octanol,M09,alcohol,Yeast,compound
+PLS2,pls2,X4vg,3,X.E..beta.ionone,0.023294810135149134,E-β-ionone,M02,ketone,Hops,compound
+PLS2,pls2,X4vg,4,tau.cadinol,0.02247781939830283,Tau-cadinol,M02,alcohol,Hops,compound
+PLS2,pls2,X4vg,5,X4VG,0.02086593611125364,4-vinylguaiacol,M05,phenol,Yeast,compound
+PLS2,pls2,diacetyl,1,beta.phellandrene,0.012926391332679346,Beta-phellandrene,M05,terpene,Hops,compound
+PLS2,pls2,diacetyl,2,X2.acetylfuran,0.012712719498713292,2-acetylfuran,M06,other,Malt,compound
+PLS2,pls2,diacetyl,3,color.EBC.,0.0126839005253312,Color,M06,physicochemical,Malt,physicochemical
+PLS2,pls2,diacetyl,4,furfural,0.011837272226025168,Furfural,M06,aldehyde,Malt,compound
+PLS2,pls2,diacetyl,5,DMS,0.011720998136175694,Dimethyl sulfide,M03,sulfur,Malt,compound
+PLS2,pls2,dms,1,protein.g.L.,0.03451758599140732,Protein,M06,physicochemical,Others,physicochemical
+PLS2,pls2,dms,2,kcalperc,0.029807665098823093,Caloric value,M03,physicochemical,Others,physicochemical
+PLS2,pls2,dms,3,GFS,0.027185912265167735,Sugars,M06,physicochemical,Malt,physicochemical
+PLS2,pls2,dms,4,ethyl_isovalerate,0.023720266185112537,Ethyl 3-methylbutyrate,M04,ester,Others,compound
+PLS2,pls2,dms,5,acetaldehyde,0.023570640665662886,Acetaldehyde,M03,aldehyde,Yeast,compound
+PLS2,pls2,metallic,1,ethyl_isovalerate,0.016786317340412985,Ethyl 3-methylbutyrate,M04,ester,Others,compound
+PLS2,pls2,metallic,2,protein.g.L.,0.016041234496562695,Protein,M06,physicochemical,Others,physicochemical
+PLS2,pls2,metallic,3,neryl.formate,0.01362484062775171,Neryl formate,M04,ester,Hops,compound
+PLS2,pls2,metallic,4,x.methyl.1.octanol,0.01278864271125432,X-methyl-1-octanol,M09,alcohol,Yeast,compound
+PLS2,pls2,metallic,5,X2.furanmethanol,0.01185113483250086,Furfuryl alcohol,M09,alcohol,Others,compound
+PLS2,pls2,stale_hops,1,GFS,0.0195202108720954,Sugars,M06,physicochemical,Malt,physicochemical
+PLS2,pls2,stale_hops,2,X2.furanmethanol,0.01948644756225703,Furfuryl alcohol,M09,alcohol,Others,compound
+PLS2,pls2,stale_hops,3,X1.10.di.epi.cubenol,0.017230882800803933,Epicubenol,M02,alcohol,Hops,compound
+PLS2,pls2,stale_hops,4,X2E.6Z.farnesal,0.0171494083714886,"E,Z-farnesal",M01,aldehyde,Hops,compound
+PLS2,pls2,stale_hops,5,unfermentables,0.015252068430994137,Unfermentables,M03,physicochemical,Malt,physicochemical
+PLS2,pls2,t2n,1,kcalperc,0.022211337938398308,Caloric value,M03,physicochemical,Others,physicochemical
+PLS2,pls2,t2n,2,ethyl_isovalerate,0.020014571834140495,Ethyl 3-methylbutyrate,M04,ester,Others,compound
+PLS2,pls2,t2n,3,geraniol,0.017781662353418395,Geraniol,M05,alcohol,Hops,compound
+PLS2,pls2,t2n,4,acetaldehyde,0.017072459770605647,Acetaldehyde,M03,aldehyde,Yeast,compound
+PLS2,pls2,t2n,5,beta.phellandrene,0.016323185742828976,Beta-phellandrene,M05,terpene,Hops,compound
+PLS2,pls2,orange,1,limonene,0.04558444059340978,Limonene,M05,terpene,Hops,compound
+PLS2,pls2,orange,2,linalool,0.04544404869101158,Linalool,M05,alcohol,Hops,compound
+PLS2,pls2,orange,3,ethyl..E..linalool,0.0393715730859299,Ethyl linalool,M05,alcohol,Hops,compound
+PLS2,pls2,orange,4,X1.alpha.terpineol,0.03437730744370043,Alpha-terpineol,M05,alcohol,Hops,compound
+PLS2,pls2,orange,5,x.methyl.1.octanol,0.033953624668923356,X-methyl-1-octanol,M09,alcohol,Yeast,compound
+PLS2,pls2,coriander,1,limonene,0.030925400606340404,Limonene,M05,terpene,Hops,compound
+PLS2,pls2,coriander,2,x.methyl.1.octanol,0.025575976438899473,X-methyl-1-octanol,M09,alcohol,Yeast,compound
+PLS2,pls2,coriander,3,linalool,0.025082289928267304,Linalool,M05,alcohol,Hops,compound
+PLS2,pls2,coriander,4,ethyl..E..linalool,0.024061387934862635,Ethyl linalool,M05,alcohol,Hops,compound
+PLS2,pls2,coriander,5,X1.alpha.terpineol,0.021676636798446055,Alpha-terpineol,M05,alcohol,Hops,compound
+PLS2,pls2,clove,1,limonene,0.03162294991527694,Limonene,M05,terpene,Hops,compound
+PLS2,pls2,clove,2,linalool,0.02938153518358393,Linalool,M05,alcohol,Hops,compound
+PLS2,pls2,clove,3,geraniol,0.02429851418066415,Geraniol,M05,alcohol,Hops,compound
+PLS2,pls2,clove,4,ethyl..E..linalool,0.024138620222043588,Ethyl linalool,M05,alcohol,Hops,compound
+PLS2,pls2,clove,5,X.E..beta.ionone,0.023665047467030756,E-β-ionone,M02,ketone,Hops,compound
+PLS2,pls2,lactic,1,pH,0.05357397446582167,pH,M02,physicochemical,Others,physicochemical
+PLS2,pls2,lactic,2,lactic_acid.mg.L.,0.047124569953981586,Lactic acid,M04,acid,Wild flora,compound
+PLS2,pls2,lactic,3,bitterness,0.03916594341617424,Iso-alpha acids,M02,physicochemical,Hops,physicochemical
+PLS2,pls2,lactic,4,acetic_acid.g.L.,0.03788818495074568,Acetic acid,M04,acid,Wild flora,compound
+PLS2,pls2,lactic,5,ethyl.phenylacetate,0.030678392817221792,Ethyl phenylacetate,M04,ester,Yeast,compound
+PLS2,pls2,acetic,1,pH,0.05189137560818091,pH,M02,physicochemical,Others,physicochemical
+PLS2,pls2,acetic,2,lactic_acid.mg.L.,0.048887316848792065,Lactic acid,M04,acid,Wild flora,compound
+PLS2,pls2,acetic,3,acetic_acid.g.L.,0.04039457511202731,Acetic acid,M04,acid,Wild flora,compound
+PLS2,pls2,acetic,4,bitterness,0.0376511416367263,Iso-alpha acids,M02,physicochemical,Hops,physicochemical
+PLS2,pls2,acetic,5,ethyl.phenylacetate,0.032062653709649926,Ethyl phenylacetate,M04,ester,Yeast,compound
+PLS2,pls2,barnyard,1,GFS,0.02172603727240084,Sugars,M06,physicochemical,Malt,physicochemical
+PLS2,pls2,barnyard,2,X2.furanmethanol,0.020337084125787042,Furfuryl alcohol,M09,alcohol,Others,compound
+PLS2,pls2,barnyard,3,X1.10.di.epi.cubenol,0.017949760284156385,Epicubenol,M02,alcohol,Hops,compound
+PLS2,pls2,barnyard,4,X2E.6Z.farnesal,0.017619268325049606,"E,Z-farnesal",M01,aldehyde,Hops,compound
+PLS2,pls2,barnyard,5,kcalperc,0.016254073127209907,Caloric value,M03,physicochemical,Others,physicochemical
+PLS2,pls2,alcohol,1,kcalperc,0.05784655396901605,Caloric value,M03,physicochemical,Others,physicochemical
+PLS2,pls2,alcohol,2,acetaldehyde,0.04746190344788663,Acetaldehyde,M03,aldehyde,Yeast,compound
+PLS2,pls2,alcohol,3,X3.methyl.2.hexanol,0.03545637122523749,3-methyl-2-hexanol,M09,alcohol,Yeast,compound
+PLS2,pls2,alcohol,4,glycerol,0.03172824720912442,Glycerol,M03,alcohol,Yeast,compound
+PLS2,pls2,alcohol,5,ethyl_acetate,0.031724932439041904,Ethyl acetate,M03,ester,Yeast,compound
+PLS2,pls2,aftertaste,1,ethyl_isovalerate,0.03211351284195003,Ethyl 3-methylbutyrate,M04,ester,Others,compound
+PLS2,pls2,aftertaste,2,kcalperc,0.031051184264655377,Caloric value,M03,physicochemical,Others,physicochemical
+PLS2,pls2,aftertaste,3,protein.g.L.,0.02640109640067681,Protein,M06,physicochemical,Others,physicochemical
+PLS2,pls2,aftertaste,4,color.EBC.,0.025804809768333544,Color,M06,physicochemical,Malt,physicochemical
+PLS2,pls2,aftertaste,5,acetaldehyde,0.025197961069543817,Acetaldehyde,M03,aldehyde,Yeast,compound
+PLS2,pls2,body,1,kcalperc,0.04322494961979302,Caloric value,M03,physicochemical,Others,physicochemical
+PLS2,pls2,body,2,color.EBC.,0.03744452333637171,Color,M06,physicochemical,Malt,physicochemical
+PLS2,pls2,body,3,acetaldehyde,0.0334313270215563,Acetaldehyde,M03,aldehyde,Yeast,compound
+PLS2,pls2,body,4,protein.g.L.,0.03293508494700527,Protein,M06,physicochemical,Others,physicochemical
+PLS2,pls2,body,5,phenethyl_alcohol,0.025356516179978323,Phenethyl alcohol,M03,alcohol,Yeast,compound
+PLS2,pls2,co2,1,kcalperc,0.0291965107362575,Caloric value,M03,physicochemical,Others,physicochemical
+PLS2,pls2,co2,2,acetaldehyde,0.02330458020638126,Acetaldehyde,M03,aldehyde,Yeast,compound
+PLS2,pls2,co2,3,ethyl_isovalerate,0.022249390119877234,Ethyl 3-methylbutyrate,M04,ester,Others,compound
+PLS2,pls2,co2,4,geraniol,0.0220724880226979,Geraniol,M05,alcohol,Hops,compound
+PLS2,pls2,co2,5,isopentyl.hexanoate,0.021793505053085537,Isopentyl hexanoate,M07,ester,Yeast,compound
+PLS2,pls2,overall,1,kcalperc,0.024630120028664854,Caloric value,M03,physicochemical,Others,physicochemical
+PLS2,pls2,overall,2,acetaldehyde,0.022589612986524774,Acetaldehyde,M03,aldehyde,Yeast,compound
+PLS2,pls2,overall,3,ethyl_isovalerate,0.022377298498820475,Ethyl 3-methylbutyrate,M04,ester,Others,compound
+PLS2,pls2,overall,4,pH,0.02190741560625037,pH,M02,physicochemical,Others,physicochemical
+PLS2,pls2,overall,5,X14.hydroxy.alpha.humulene,0.020339657960128595,14-hydroxy-α-humulene,M01,terpene,Hops,compound
+ElasticNet,enet,A_malt_all,1,color.EBC.,0.1713129207517055,Color,M06,physicochemical,Malt,physicochemical
+ElasticNet,enet,A_malt_all,2,pH,0.14115744526610396,pH,M02,physicochemical,Others,physicochemical
+ElasticNet,enet,A_malt_all,3,furfural,0.0950935626189122,Furfural,M06,aldehyde,Malt,compound
+ElasticNet,enet,A_malt_all,4,X2.acetylfuran,0.0851783235140135,2-acetylfuran,M06,other,Malt,compound
+ElasticNet,enet,A_malt_all,5,protein.g.L.,0.048213412461609,Protein,M06,physicochemical,Others,physicochemical
+ElasticNet,enet,A_malt_grain,1,Z.nerolidol,0.04392301357993506,Z-nerolidol,M04,alcohol,Hops,compound
+ElasticNet,enet,A_malt_grain,2,X3.methyl.2.butenal,0.0356834380478519,3-methyl-2-butenal,M08,aldehyde,Internal standard solution,compound
+ElasticNet,enet,A_malt_grain,3,X5.methylfurfural,0.021422555434769057,5-methylfurfural,M06,aldehyde,Malt,compound
+ElasticNet,enet,A_malt_grain,4,furfural,0.020941865703206032,Furfural,M06,aldehyde,Malt,compound
+ElasticNet,enet,A_malt_grain,5,gamma.nonalactone,0.02079188566147757,Gamma-nonalactone,M06,lactone,Yeast,compound
+ElasticNet,enet,A_malt_bread,1,color.EBC.,0.05961088195443328,Color,M06,physicochemical,Malt,physicochemical
+ElasticNet,enet,A_malt_bread,2,benzaldehyde,0.040873075227022555,Benzaldehyde,M08,aldehyde,Yeast,compound
+ElasticNet,enet,A_malt_bread,3,ethyl.tiglate,0.030352866695652996,Ethyl tiglate,M01,ester,Yeast,compound
+ElasticNet,enet,A_malt_bread,4,CO2.PSI.,0.028401387215650768,Carbon dioxide,M02,physicochemical,Others,physicochemical
+ElasticNet,enet,A_malt_bread,5,kcalperc,0.023691072228031913,Caloric value,M03,physicochemical,Others,physicochemical
+ElasticNet,enet,A_malt_cara,1,color.EBC.,0.14094486280679383,Color,M06,physicochemical,Malt,physicochemical
+ElasticNet,enet,A_malt_cara,2,GFS,0.0701787288831873,Sugars,M06,physicochemical,Malt,physicochemical
+ElasticNet,enet,A_malt_cara,3,furfural,0.055455559453134275,Furfural,M06,aldehyde,Malt,compound
+ElasticNet,enet,A_malt_cara,4,pH,0.04374648090458684,pH,M02,physicochemical,Others,physicochemical
+ElasticNet,enet,A_malt_cara,5,X2.acetylfuran,0.03925468026386113,2-acetylfuran,M06,other,Malt,compound
+ElasticNet,enet,A_malt_burn,1,pH,0.13755776186941518,pH,M02,physicochemical,Others,physicochemical
+ElasticNet,enet,A_malt_burn,2,color.EBC.,0.11513589524646095,Color,M06,physicochemical,Malt,physicochemical
+ElasticNet,enet,A_malt_burn,3,protein.g.L.,0.056662712707988255,Protein,M06,physicochemical,Others,physicochemical
+ElasticNet,enet,A_malt_burn,4,methylpyrazine,0.04459232505810493,Methylpyrazine,M06,pyrazine,Malt,compound
+ElasticNet,enet,A_malt_burn,5,y.methyl.1.octanol,0.027714049019429532,Y-methyl-1-octanol,M02,alcohol,Yeast,compound
+ElasticNet,enet,A_hops_all,1,ethyl_isovalerate,0.05560359969335255,Ethyl 3-methylbutyrate,M04,ester,Others,compound
+ElasticNet,enet,A_hops_all,2,X.E..2.nonenal,0.04526882782999209,E-2-nonenal,M08,aldehyde,Others,compound
+ElasticNet,enet,A_hops_all,3,linalool,0.041223943346302465,Linalool,M05,alcohol,Hops,compound
+ElasticNet,enet,A_hops_all,4,X3Z.hexenol,0.040863465741199714,Cis-3-hexenol,M03,alcohol,Hops,compound
+ElasticNet,enet,A_hops_all,5,X6.methyl.5.hepten.2.one,0.036109188540434704,Methyl heptenone,M02,ketone,Yeast,compound
+ElasticNet,enet,A_hops_citrus,1,citronellol,0.04994243385532994,Citronellol,M05,alcohol,Hops,compound
+ElasticNet,enet,A_hops_citrus,2,trans.dihydro.alpha.terpinyl.acetate,0.03657587064979309,Trans-dihydro-α-terpinyl acetate,M07,ester,Hops,compound
+ElasticNet,enet,A_hops_citrus,3,X6.methyl.5.hepten.2.one,0.02793378147491446,Methyl heptenone,M02,ketone,Yeast,compound
+ElasticNet,enet,A_hops_citrus,4,terpinolene,0.023404943442876,Terpinolene,M05,terpene,Spices,compound
+ElasticNet,enet,A_hops_citrus,5,X.E.E..2.4.decadienal,0.02314817130145291,"E,E-2,4-decadienal",M08,aldehyde,Others,compound
+ElasticNet,enet,A_hops_tropical,1,DMS,0.05495696352884774,Dimethyl sulfide,M03,sulfur,Malt,compound
+ElasticNet,enet,A_hops_tropical,2,hexyl.acetate,0.04704567516043331,Hexyl acetate,M04,ester,Yeast,compound
+ElasticNet,enet,A_hops_tropical,3,beta.phellandrene,0.04635435265287772,Beta-phellandrene,M05,terpene,Hops,compound
+ElasticNet,enet,A_hops_tropical,4,ethyl_isovalerate,0.04090140609253485,Ethyl 3-methylbutyrate,M04,ester,Others,compound
+ElasticNet,enet,A_hops_tropical,5,CO2.PSI.,0.03843261937055021,Carbon dioxide,M02,physicochemical,Others,physicochemical
+ElasticNet,enet,A_hops_noble,1,ethyl_octanoate,0.04730784952549438,Ethyl octanoate,M03,ester,Yeast,compound
+ElasticNet,enet,A_hops_noble,2,ethyl_decanoate,0.037529164798737094,Ethyl decanoate,M07,ester,Yeast,compound
+ElasticNet,enet,A_hops_noble,3,ethyl.hex..2E..enoate,0.03598821789500178,Ethyl 2-hexenoate,M02,ester,Yeast,compound
+ElasticNet,enet,A_hops_noble,4,phenethyl_alcohol,0.030246149075977627,Phenethyl alcohol,M03,alcohol,Yeast,compound
+ElasticNet,enet,A_hops_noble,5,X3.methylbutanal,0.02836863989585749,3-methylbutanal,M08,aldehyde,Malt,compound
+ElasticNet,enet,A_hops_woody,1,ethyl_2.methyl_butyrate,0.0388014687543211,Ethyl 2-methylbutyrate,M04,ester,Others,compound
+ElasticNet,enet,A_hops_woody,2,X.E..ortho.methoxy.cinnamaldehyde,0.025551732427402395,E-ortho-methoxy cinnamaldehyde,M02,aldehyde,Spices,compound
+ElasticNet,enet,A_hops_woody,3,cadalene,0.022217830868157398,Cadalene,M01,terpene,Hops,compound
+ElasticNet,enet,A_hops_woody,4,alpha.calacorene,0.020399340874914806,α-calacorene,M02,terpene,Hops,compound
+ElasticNet,enet,A_hops_woody,5,X2Z.6Z.farnesol,0.01922440152237874,"Z,Z-farnesol",M01,alcohol,Hops,compound
+ElasticNet,enet,A_esters_all,1,n.hexanol,0.06662460417383392,N-hexanol,M03,alcohol,Yeast,compound
+ElasticNet,enet,A_esters_all,2,acetaldehyde,0.06376640415754346,Acetaldehyde,M03,aldehyde,Yeast,compound
+ElasticNet,enet,A_esters_all,3,protein.g.L.,0.038660756937295676,Protein,M06,physicochemical,Others,physicochemical
+ElasticNet,enet,A_esters_all,4,kcalperc,0.035367634954745576,Caloric value,M03,physicochemical,Others,physicochemical
+ElasticNet,enet,A_esters_all,5,X.E..beta.ionone,0.03370658265235763,E-β-ionone,M02,ketone,Hops,compound
+ElasticNet,enet,A_esters_ethac,1,acetaldehyde,0.044021767136024965,Acetaldehyde,M03,aldehyde,Yeast,compound
+ElasticNet,enet,A_esters_ethac,2,ethyl_acetate,0.035663053760759324,Ethyl acetate,M03,ester,Yeast,compound
+ElasticNet,enet,A_esters_ethac,3,kcalperc,0.028928034443536983,Caloric value,M03,physicochemical,Others,physicochemical
+ElasticNet,enet,A_esters_ethac,4,X2E.6Z.farnesal,0.025330288764650766,"E,Z-farnesal",M01,aldehyde,Hops,compound
+ElasticNet,enet,A_esters_ethac,5,pentyl.octanoate,0.021910984692150207,Pentyl octanoate,M07,ester,Yeast,compound
+ElasticNet,enet,A_esters_isoaa,1,n.hexanol,0.06513526911359581,N-hexanol,M03,alcohol,Yeast,compound
+ElasticNet,enet,A_esters_isoaa,2,X.E..beta.ionone,0.03607281885149535,E-β-ionone,M02,ketone,Hops,compound
+ElasticNet,enet,A_esters_isoaa,3,isopentyl_acetate,0.03296844696426144,Isoamyl acetate,M03,ester,Yeast,compound
+ElasticNet,enet,A_esters_isoaa,4,isoamyl_alcohol,0.019913356031666732,Isoamyl alcohol,M03,alcohol,Yeast,compound
+ElasticNet,enet,A_esters_isoaa,5,acetaldehyde,0.019760421182687025,Acetaldehyde,M03,aldehyde,Yeast,compound
+ElasticNet,enet,A_esters_flower,1,X.E..alpha.ionone,0.03157184349691147,E-α-ionone,M04,ketone,Hops,compound
+ElasticNet,enet,A_esters_flower,2,beta.phellandrene,0.02521600230663031,Beta-phellandrene,M05,terpene,Hops,compound
+ElasticNet,enet,A_esters_flower,3,X.E..beta.ionone,0.01964985751051121,E-β-ionone,M02,ketone,Hops,compound
+ElasticNet,enet,A_esters_flower,4,kcalperc,0.015324746429753762,Caloric value,M03,physicochemical,Others,physicochemical
+ElasticNet,enet,A_esters_flower,5,terpinolene,0.009598725810464928,Terpinolene,M05,terpene,Spices,compound
+ElasticNet,enet,A_esters_fruity,1,beta.phellandrene,0.05996204162822875,Beta-phellandrene,M05,terpene,Hops,compound
+ElasticNet,enet,A_esters_fruity,2,eugenol,0.03289985522545046,Eugenol,M08,phenol,Spices,compound
+ElasticNet,enet,A_esters_fruity,3,protein.g.L.,0.018647438400467432,Protein,M06,physicochemical,Others,physicochemical
+ElasticNet,enet,A_esters_fruity,4,X.E..beta.ionone,0.009140014205604393,E-β-ionone,M02,ketone,Hops,compound
+ElasticNet,enet,A_esters_fruity,5,neryl.formate,0.007480596026941848,Neryl formate,M04,ester,Hops,compound
+ElasticNet,enet,F_malt_all,1,pH,0.14563587874823772,pH,M02,physicochemical,Others,physicochemical
+ElasticNet,enet,F_malt_all,2,color.EBC.,0.12882079890045905,Color,M06,physicochemical,Malt,physicochemical
+ElasticNet,enet,F_malt_all,3,kcalperc,0.09834589169772609,Caloric value,M03,physicochemical,Others,physicochemical
+ElasticNet,enet,F_malt_all,4,acetaldehyde,0.0889192245948064,Acetaldehyde,M03,aldehyde,Yeast,compound
+ElasticNet,enet,F_malt_all,5,X2.acetylfuran,0.08149486862437226,2-acetylfuran,M06,other,Malt,compound
+ElasticNet,enet,F_malt_grain,1,octyl_acetate,0.008170562073759128,Octyl acetate,M06,ester,Yeast,compound
+ElasticNet,enet,F_malt_grain,2,X3.methyl.2.butenal,0.0075330867253546666,3-methyl-2-butenal,M08,aldehyde,Internal standard solution,compound
+ElasticNet,enet,F_malt_grain,3,Z.nerolidol,0.003554114756453044,Z-nerolidol,M04,alcohol,Hops,compound
+ElasticNet,enet,F_malt_grain,4,acetaldehyde,0.0012814251157500535,Acetaldehyde,M03,aldehyde,Yeast,compound
+ElasticNet,enet,F_malt_grain,5,CS2,-0.0,Carbon disulfide,M06,sulfur,Yeast,compound
+ElasticNet,enet,F_malt_bread,1,color.EBC.,0.038289838032310924,Color,M06,physicochemical,Malt,physicochemical
+ElasticNet,enet,F_malt_bread,2,caryophylla.4.12..8.13..dien.5.alpha.ol,0.035202528753987404,"Caryophylla-4,8-dien-5-ol",M02,terpene,Hops,compound
+ElasticNet,enet,F_malt_bread,3,CO2.PSI.,0.029718753667560376,Carbon dioxide,M02,physicochemical,Others,physicochemical
+ElasticNet,enet,F_malt_bread,4,acetaldehyde,0.026601837846454222,Acetaldehyde,M03,aldehyde,Yeast,compound
+ElasticNet,enet,F_malt_bread,5,glycerol,0.02396240579310469,Glycerol,M03,alcohol,Yeast,compound
+ElasticNet,enet,F_malt_cara,1,color.EBC.,0.11747439640408111,Color,M06,physicochemical,Malt,physicochemical
+ElasticNet,enet,F_malt_cara,2,GFS,0.07798354856760677,Sugars,M06,physicochemical,Malt,physicochemical
+ElasticNet,enet,F_malt_cara,3,pH,0.06732559773166652,pH,M02,physicochemical,Others,physicochemical
+ElasticNet,enet,F_malt_cara,4,kcalperc,0.0557994844508561,Caloric value,M03,physicochemical,Others,physicochemical
+ElasticNet,enet,F_malt_cara,5,acetaldehyde,0.053909666670362684,Acetaldehyde,M03,aldehyde,Yeast,compound
+ElasticNet,enet,F_malt_burn,1,pH,0.1306072885518789,pH,M02,physicochemical,Others,physicochemical
+ElasticNet,enet,F_malt_burn,2,color.EBC.,0.08503383454621492,Color,M06,physicochemical,Malt,physicochemical
+ElasticNet,enet,F_malt_burn,3,methylpyrazine,0.06274248261589999,Methylpyrazine,M06,pyrazine,Malt,compound
+ElasticNet,enet,F_malt_burn,4,protein.g.L.,0.04893569827667125,Protein,M06,physicochemical,Others,physicochemical
+ElasticNet,enet,F_malt_burn,5,MeSH,0.043538238880333424,Methanethiol,M03,sulfur,Yeast,compound
+ElasticNet,enet,F_hops_all,1,ethyl_isovalerate,0.09710571204200917,Ethyl 3-methylbutyrate,M04,ester,Others,compound
+ElasticNet,enet,F_hops_all,2,kcalperc,0.06392548611696748,Caloric value,M03,physicochemical,Others,physicochemical
+ElasticNet,enet,F_hops_all,3,terpinolene,0.06150561808807252,Terpinolene,M05,terpene,Spices,compound
+ElasticNet,enet,F_hops_all,4,X3Z.hexenol,0.05452713070363376,Cis-3-hexenol,M03,alcohol,Hops,compound
+ElasticNet,enet,F_hops_all,5,MeSH,0.044882506585897146,Methanethiol,M03,sulfur,Yeast,compound
+ElasticNet,enet,F_hops_citrus,1,geosmin,0.03719514403483042,Geosmin,M02,terpene,Wild flora,compound
+ElasticNet,enet,F_hops_citrus,2,cis.dihydro.beta.terpineol,0.027120435349057403,Cis-dihydro-β-terpineol,M02,alcohol,Hops,compound
+ElasticNet,enet,F_hops_citrus,3,terpinolene,0.025910446575361845,Terpinolene,M05,terpene,Spices,compound
+ElasticNet,enet,F_hops_citrus,4,citronellol,0.024017759097245687,Citronellol,M05,alcohol,Hops,compound
+ElasticNet,enet,F_hops_citrus,5,X2.methyl.benzofuran,0.021293421773832654,2-methyl-benzofuran,M05,other,Malt,compound
+ElasticNet,enet,F_hops_tropical,1,hexyl.acetate,0.037756188833338526,Hexyl acetate,M04,ester,Yeast,compound
+ElasticNet,enet,F_hops_tropical,2,X6.methyl.5.hepten.2.one,0.023883310653959676,Methyl heptenone,M02,ketone,Yeast,compound
+ElasticNet,enet,F_hops_tropical,3,DMS,0.01719247420921685,Dimethyl sulfide,M03,sulfur,Malt,compound
+ElasticNet,enet,F_hops_tropical,4,beta.phellandrene,0.016694326681080802,Beta-phellandrene,M05,terpene,Hops,compound
+ElasticNet,enet,F_hops_tropical,5,terpinolene,0.01465806931585201,Terpinolene,M05,terpene,Spices,compound
+ElasticNet,enet,F_hops_noble,1,X2E.6Z.farnesal,0.05652595214784475,"E,Z-farnesal",M01,aldehyde,Hops,compound
+ElasticNet,enet,F_hops_noble,2,X.E..2.nonenal,0.05619883552723073,E-2-nonenal,M08,aldehyde,Others,compound
+ElasticNet,enet,F_hops_noble,3,ethyl.hex..2E..enoate,0.055382023312878316,Ethyl 2-hexenoate,M02,ester,Yeast,compound
+ElasticNet,enet,F_hops_noble,4,butylated.hydroxytoluene,0.05331377494090083,Butylated hydroxytoluene,M01,phenol,Others,compound
+ElasticNet,enet,F_hops_noble,5,ethyl_isovalerate,0.04824870604491991,Ethyl 3-methylbutyrate,M04,ester,Others,compound
+ElasticNet,enet,F_hops_woody,1,cis.dihydro.beta.terpineol,0.03642781416779176,Cis-dihydro-β-terpineol,M02,alcohol,Hops,compound
+ElasticNet,enet,F_hops_woody,2,isobutanol,0.028647248341860176,Isobutanol,M03,alcohol,Yeast,compound
+ElasticNet,enet,F_hops_woody,3,ethyl_isovalerate,0.020915867933708525,Ethyl 3-methylbutyrate,M04,ester,Others,compound
+ElasticNet,enet,F_hops_woody,4,tau.cadinol,0.019403405382126187,Tau-cadinol,M02,alcohol,Hops,compound
+ElasticNet,enet,F_hops_woody,5,bitterness,0.016495328124851515,Iso-alpha acids,M02,physicochemical,Hops,physicochemical
+ElasticNet,enet,F_esters_all,1,protein.g.L.,0.0958752254213604,Protein,M06,physicochemical,Others,physicochemical
+ElasticNet,enet,F_esters_all,2,acetaldehyde,0.08294283759694857,Acetaldehyde,M03,aldehyde,Yeast,compound
+ElasticNet,enet,F_esters_all,3,kcalperc,0.07624553529748988,Caloric value,M03,physicochemical,Others,physicochemical
+ElasticNet,enet,F_esters_all,4,GFS,0.07223349406247268,Sugars,M06,physicochemical,Malt,physicochemical
+ElasticNet,enet,F_esters_all,5,geraniol,0.0690354896471346,Geraniol,M05,alcohol,Hops,compound
+ElasticNet,enet,F_esters_ethac,1,ethyl_acetate,0.0466253056230494,Ethyl acetate,M03,ester,Yeast,compound
+ElasticNet,enet,F_esters_ethac,2,acetaldehyde,0.03926659417085407,Acetaldehyde,M03,aldehyde,Yeast,compound
+ElasticNet,enet,F_esters_ethac,3,kcalperc,0.0355979327826078,Caloric value,M03,physicochemical,Others,physicochemical
+ElasticNet,enet,F_esters_ethac,4,glycerol,0.033016529791614374,Glycerol,M03,alcohol,Yeast,compound
+ElasticNet,enet,F_esters_ethac,5,X2E.6Z.farnesal,0.024073118604183843,"E,Z-farnesal",M01,aldehyde,Hops,compound
+ElasticNet,enet,F_esters_isoaa,1,protein.g.L.,0.04570219704242535,Protein,M06,physicochemical,Others,physicochemical
+ElasticNet,enet,F_esters_isoaa,2,n.hexanol,0.04393140594016034,N-hexanol,M03,alcohol,Yeast,compound
+ElasticNet,enet,F_esters_isoaa,3,acetaldehyde,0.03598289323942937,Acetaldehyde,M03,aldehyde,Yeast,compound
+ElasticNet,enet,F_esters_isoaa,4,kcalperc,0.03489710946634401,Caloric value,M03,physicochemical,Others,physicochemical
+ElasticNet,enet,F_esters_isoaa,5,phenethyl_alcohol,0.0331384163108906,Phenethyl alcohol,M03,alcohol,Yeast,compound
+ElasticNet,enet,F_esters_flower,1,acetaldehyde,0.0,Acetaldehyde,M03,aldehyde,Yeast,compound
+ElasticNet,enet,F_esters_flower,2,CS2,0.0,Carbon disulfide,M06,sulfur,Yeast,compound
+ElasticNet,enet,F_esters_flower,3,DES,0.0,Diethyl sulfide,M03,sulfur,Yeast,compound
+ElasticNet,enet,F_esters_flower,4,DMS,0.0,Dimethyl sulfide,M03,sulfur,Malt,compound
+ElasticNet,enet,F_esters_flower,5,ethyl_2.methyl_butyrate,0.0,Ethyl 2-methylbutyrate,M04,ester,Others,compound
+ElasticNet,enet,F_esters_fruity,1,beta.phellandrene,0.04398368630778337,Beta-phellandrene,M05,terpene,Hops,compound
+ElasticNet,enet,F_esters_fruity,2,protein.g.L.,0.04289055688796187,Protein,M06,physicochemical,Others,physicochemical
+ElasticNet,enet,F_esters_fruity,3,kcalperc,0.031187019671265862,Caloric value,M03,physicochemical,Others,physicochemical
+ElasticNet,enet,F_esters_fruity,4,X.E..beta.ionone,0.025671531245585112,E-β-ionone,M02,ketone,Hops,compound
+ElasticNet,enet,F_esters_fruity,5,GFS,0.02284140547896255,Sugars,M06,physicochemical,Malt,physicochemical
+ElasticNet,enet,acidity,1,lactic_acid.mg.L.,0.25024412560668025,Lactic acid,M04,acid,Wild flora,compound
+ElasticNet,enet,acidity,2,acetic_acid.g.L.,0.07658208139693409,Acetic acid,M04,acid,Wild flora,compound
+ElasticNet,enet,acidity,3,nonan.2.ol,0.06759108071264469,2-nonanol,M02,alcohol,Hops,compound
+ElasticNet,enet,acidity,4,isopentyl.hexanoate,0.061421012814838014,Isopentyl hexanoate,M07,ester,Yeast,compound
+ElasticNet,enet,acidity,5,eugenol,0.052076160068092424,Eugenol,M08,phenol,Spices,compound
+ElasticNet,enet,bitternes,1,ethyl_octanoate,0.17979389495252165,Ethyl octanoate,M03,ester,Yeast,compound
+ElasticNet,enet,bitternes,2,bitterness,0.11957738096930083,Iso-alpha acids,M02,physicochemical,Hops,physicochemical
+ElasticNet,enet,bitternes,3,cis.dihydro.beta.terpineol,0.07232457143059111,Cis-dihydro-β-terpineol,M02,alcohol,Hops,compound
+ElasticNet,enet,bitternes,4,ethyl_decanoate,0.06115722392388945,Ethyl decanoate,M07,ester,Yeast,compound
+ElasticNet,enet,bitternes,5,MeSH,0.03928913650526218,Methanethiol,M03,sulfur,Yeast,compound
+ElasticNet,enet,sweetness,1,GFS,0.12868435532474812,Sugars,M06,physicochemical,Malt,physicochemical
+ElasticNet,enet,sweetness,2,protein.g.L.,0.12221981524916721,Protein,M06,physicochemical,Others,physicochemical
+ElasticNet,enet,sweetness,3,iron,0.057346935073476504,Iron,M04,physicochemical,Others,physicochemical
+ElasticNet,enet,sweetness,4,phenethyl_acetate,0.029293119498571944,Phenethyl acetate,M03,ester,Yeast,compound
+ElasticNet,enet,sweetness,5,butyl.acetate,0.01114900323801408,Butyl acetate,M09,ester,Yeast,compound
+ElasticNet,enet,X4vg,1,X4VG,0.24874778941989706,4-vinylguaiacol,M05,phenol,Yeast,compound
+ElasticNet,enet,X4vg,2,isopentyl_acetate,0.021430313769187213,Isoamyl acetate,M03,ester,Yeast,compound
+ElasticNet,enet,X4vg,3,ethyl_octanoate,0.012296919828494516,Ethyl octanoate,M03,ester,Yeast,compound
+ElasticNet,enet,X4vg,4,ethyl.nicotinate,0.008945525880834656,Ethyl nicotinate,M06,ester,Others,compound
+ElasticNet,enet,X4vg,5,acetaldehyde,0.0,Acetaldehyde,M03,aldehyde,Yeast,compound
+ElasticNet,enet,diacetyl,1,furfural,0.017831895642187904,Furfural,M06,aldehyde,Malt,compound
+ElasticNet,enet,diacetyl,2,GFS,0.011330626554793007,Sugars,M06,physicochemical,Malt,physicochemical
+ElasticNet,enet,diacetyl,3,octyl_acetate,0.009356117815178979,Octyl acetate,M06,ester,Yeast,compound
+ElasticNet,enet,diacetyl,4,vinyl.caprylate,0.008201141579137605,Vinyl caprylate,M06,ester,Yeast,compound
+ElasticNet,enet,diacetyl,5,isopropyl.laurate,0.0011890796051842077,Isopropyl laurate,M01,ester,Yeast,compound
+ElasticNet,enet,dms,1,SO2.mg.L.,0.037171417207216326,Sulfur dioxide,M03,sulfur,Yeast,compound
+ElasticNet,enet,dms,2,caryophylla.4.12..8.13..dien.5.alpha.ol,0.03262446420569014,"Caryophylla-4,8-dien-5-ol",M02,terpene,Hops,compound
+ElasticNet,enet,dms,3,diethyl.succinate,0.025948333775696136,Diethyl succinate,M06,ester,Yeast,compound
+ElasticNet,enet,dms,4,X.Z..dihydro.apofarnesal,0.012125802568037306,Z-dihydro-apofarnesal,M04,aldehyde,Hops,compound
+ElasticNet,enet,dms,5,glycerol,0.010587047165112511,Glycerol,M03,alcohol,Yeast,compound
+ElasticNet,enet,metallic,1,iron,0.04540129105060843,Iron,M04,physicochemical,Others,physicochemical
+ElasticNet,enet,metallic,2,ethyl_octanoate,0.01889189745765467,Ethyl octanoate,M03,ester,Yeast,compound
+ElasticNet,enet,metallic,3,isopentyl_acetate,0.0074380230252977415,Isoamyl acetate,M03,ester,Yeast,compound
+ElasticNet,enet,metallic,4,alpha.terpinyl.isobutanoate,0.0071891318046700846,α-terpinyl isobutanoate,M01,ester,Hops,compound
+ElasticNet,enet,metallic,5,acetaldehyde,0.0,Acetaldehyde,M03,aldehyde,Yeast,compound
+ElasticNet,enet,stale_hops,1,gamma.eudesmol,0.03497721017867624,Gamma-eudesmol,M06,alcohol,Spices,compound
+ElasticNet,enet,stale_hops,2,X.E..ortho.methoxy.cinnamaldehyde,0.02647394465205629,E-ortho-methoxy cinnamaldehyde,M02,aldehyde,Spices,compound
+ElasticNet,enet,stale_hops,3,ethyl_2.methyl_butyrate,0.016252569375200702,Ethyl 2-methylbutyrate,M04,ester,Others,compound
+ElasticNet,enet,stale_hops,4,X1.10.di.epi.cubenol,0.009957412321015442,Epicubenol,M02,alcohol,Hops,compound
+ElasticNet,enet,stale_hops,5,alpha.calacorene,0.009761319927172012,α-calacorene,M02,terpene,Hops,compound
+ElasticNet,enet,t2n,1,X1.10.di.epi.cubenol,0.03203681669195073,Epicubenol,M02,alcohol,Hops,compound
+ElasticNet,enet,t2n,2,X.Z..dihydro.apofarnesal,0.030574526765283914,Z-dihydro-apofarnesal,M04,aldehyde,Hops,compound
+ElasticNet,enet,t2n,3,diethyl.succinate,0.01992312861712341,Diethyl succinate,M06,ester,Yeast,compound
+ElasticNet,enet,t2n,4,vinyl.caprylate,0.01496341656867527,Vinyl caprylate,M06,ester,Yeast,compound
+ElasticNet,enet,t2n,5,X3.methylthio.propanol,0.014346090793604913,Methionol,M01,alcohol,Others,compound
+ElasticNet,enet,orange,1,limonene,0.08324548235094131,Limonene,M05,terpene,Hops,compound
+ElasticNet,enet,orange,2,ethyl..E..linalool,0.07079325873420267,Ethyl linalool,M05,alcohol,Hops,compound
+ElasticNet,enet,orange,3,X1.alpha.terpineol,0.0568740182205874,Alpha-terpineol,M05,alcohol,Hops,compound
+ElasticNet,enet,orange,4,cis.beta.terpineol,0.040657922386066116,Cis-β-terpineol,M08,alcohol,Hops,compound
+ElasticNet,enet,orange,5,E.ocimenone,0.03895148766468669,Ocimenone,M05,ketone,Hops,compound
+ElasticNet,enet,coriander,1,ethyl..E..linalool,0.03554423463986265,Ethyl linalool,M05,alcohol,Hops,compound
+ElasticNet,enet,coriander,2,linalool,0.0339392783934507,Linalool,M05,alcohol,Hops,compound
+ElasticNet,enet,coriander,3,limonene,0.03284947702145694,Limonene,M05,terpene,Hops,compound
+ElasticNet,enet,coriander,4,SO2.mg.L.,0.029489550617304707,Sulfur dioxide,M03,sulfur,Yeast,compound
+ElasticNet,enet,coriander,5,terpinolene,0.021265302095571138,Terpinolene,M05,terpene,Spices,compound
+ElasticNet,enet,clove,1,limonene,0.07054769047072276,Limonene,M05,terpene,Hops,compound
+ElasticNet,enet,clove,2,linalool,0.027968897286853422,Linalool,M05,alcohol,Hops,compound
+ElasticNet,enet,clove,3,eucalyptol,0.026542230908961996,Eucalyptol,M05,alcohol,Hops,compound
+ElasticNet,enet,clove,4,acetaldehyde,0.0,Acetaldehyde,M03,aldehyde,Yeast,compound
+ElasticNet,enet,clove,5,CS2,-0.0,Carbon disulfide,M06,sulfur,Yeast,compound
+ElasticNet,enet,lactic,1,lactic_acid.mg.L.,0.10441662625924601,Lactic acid,M04,acid,Wild flora,compound
+ElasticNet,enet,lactic,2,ethyl.phenylacetate,0.05216957890900235,Ethyl phenylacetate,M04,ester,Yeast,compound
+ElasticNet,enet,lactic,3,acetic_acid.g.L.,0.05125438142161066,Acetic acid,M04,acid,Wild flora,compound
+ElasticNet,enet,lactic,4,X5.methylfurfural,0.04608592018265615,5-methylfurfural,M06,aldehyde,Malt,compound
+ElasticNet,enet,lactic,5,X1.2.dihydro.8.hydroxy..2E..linalool,0.04007591090697157,"1,2-dihydro-8-hydroxy-2E-linalool",M07,alcohol,Hops,compound
+ElasticNet,enet,acetic,1,lactic_acid.mg.L.,0.2879295869870901,Lactic acid,M04,acid,Wild flora,compound
+ElasticNet,enet,acetic,2,acetic_acid.g.L.,0.07353043613393212,Acetic acid,M04,acid,Wild flora,compound
+ElasticNet,enet,acetic,3,X5.methylfurfural,0.03377561854172401,5-methylfurfural,M06,aldehyde,Malt,compound
+ElasticNet,enet,acetic,4,ethyl.lactate,0.028528680492924716,Ethyl lactate,M09,ester,Others,compound
+ElasticNet,enet,acetic,5,isopentyl.hexanoate,0.02442616271068053,Isopentyl hexanoate,M07,ester,Yeast,compound
+ElasticNet,enet,barnyard,1,gamma.eudesmol,0.042124558227401014,Gamma-eudesmol,M06,alcohol,Spices,compound
+ElasticNet,enet,barnyard,2,X.E..ortho.methoxy.cinnamaldehyde,0.0234284062495293,E-ortho-methoxy cinnamaldehyde,M02,aldehyde,Spices,compound
+ElasticNet,enet,barnyard,3,X1.10.di.epi.cubenol,0.017006902806214082,Epicubenol,M02,alcohol,Hops,compound
+ElasticNet,enet,barnyard,4,ethyl_2.methyl_butyrate,0.007280178097100727,Ethyl 2-methylbutyrate,M04,ester,Others,compound
+ElasticNet,enet,barnyard,5,acetaldehyde,-0.0,Acetaldehyde,M03,aldehyde,Yeast,compound
+ElasticNet,enet,alcohol,1,kcalperc,0.15107445191298324,Caloric value,M03,physicochemical,Others,physicochemical
+ElasticNet,enet,alcohol,2,ethanol..v.v.,0.0958828871438516,Ethanol,M03,physicochemical,Yeast,physicochemical
+ElasticNet,enet,alcohol,3,acetaldehyde,0.0803327617959331,Acetaldehyde,M03,aldehyde,Yeast,compound
+ElasticNet,enet,alcohol,4,E.nerolidol,0.04868623197934426,E-nerolidol,M01,alcohol,Hops,compound
+ElasticNet,enet,alcohol,5,ethyl_octanoate,0.04358530659178685,Ethyl octanoate,M03,ester,Yeast,compound
+ElasticNet,enet,aftertaste,1,ethanol..v.v.,0.0645328992131401,Ethanol,M03,physicochemical,Yeast,physicochemical
+ElasticNet,enet,aftertaste,2,acetaldehyde,0.06069697822662158,Acetaldehyde,M03,aldehyde,Yeast,compound
+ElasticNet,enet,aftertaste,3,ethyl_isovalerate,0.04818754772151404,Ethyl 3-methylbutyrate,M04,ester,Others,compound
+ElasticNet,enet,aftertaste,4,kcalperc,0.04396352821150701,Caloric value,M03,physicochemical,Others,physicochemical
+ElasticNet,enet,aftertaste,5,X2.ethyl.3.methylpyrazine,0.04373473895466452,2-ethyl-3-methylpyrazine,M04,pyrazine,Malt,compound
+ElasticNet,enet,body,1,kcalperc,0.13311083875659754,Caloric value,M03,physicochemical,Others,physicochemical
+ElasticNet,enet,body,2,color.EBC.,0.050114129718142296,Color,M06,physicochemical,Malt,physicochemical
+ElasticNet,enet,body,3,MeSH,0.04642486793165149,Methanethiol,M03,sulfur,Yeast,compound
+ElasticNet,enet,body,4,glycerol,0.04063260319593229,Glycerol,M03,alcohol,Yeast,compound
+ElasticNet,enet,body,5,ethyl_octanoate,0.03960758853492488,Ethyl octanoate,M03,ester,Yeast,compound
+ElasticNet,enet,co2,1,ethyl_octanoate,0.10685466470117776,Ethyl octanoate,M03,ester,Yeast,compound
+ElasticNet,enet,co2,2,X3.methyl.2.butenal,0.059302490054196015,3-methyl-2-butenal,M08,aldehyde,Internal standard solution,compound
+ElasticNet,enet,co2,3,caryophylla.4.12..8.13..dien.5.alpha.ol,0.03872530930036676,"Caryophylla-4,8-dien-5-ol",M02,terpene,Hops,compound
+ElasticNet,enet,co2,4,ethyl.tetradecanoate,0.034618964095715445,Ethyl tetradecanoate,M07,ester,Yeast,compound
+ElasticNet,enet,co2,5,X5.methylfurfural,0.034144095868562985,5-methylfurfural,M06,aldehyde,Malt,compound
+ElasticNet,enet,overall,1,ethyl_acetate,0.12484540441601133,Ethyl acetate,M03,ester,Yeast,compound
+ElasticNet,enet,overall,2,unfermentables,0.07425890161501215,Unfermentables,M03,physicochemical,Malt,physicochemical
+ElasticNet,enet,overall,3,X2.butyloctanoate,0.06278668838924134,2-butyl octanoate,M07,ester,Yeast,compound
+ElasticNet,enet,overall,4,styrene,0.026342062109591356,Styrene,M03,other,Yeast,compound
+ElasticNet,enet,overall,5,nerol.oxide,0.016637718977884457,Nerol oxide,M02,alcohol,Hops,compound
+6.csv 先验,prior6,A_malt_all,1,color.EBC.,0.541484030321953,Color,M06,physicochemical,Malt,physicochemical
+6.csv 先验,prior6,A_malt_all,2,protein.g.L.,0.431264850919301,Protein,M06,physicochemical,Others,physicochemical
+6.csv 先验,prior6,A_malt_all,3,kcalperc,0.386001130130306,Caloric value,M03,physicochemical,Others,physicochemical
+6.csv 先验,prior6,A_malt_all,4,pH,0.361316657345049,pH,M02,physicochemical,Others,physicochemical
+6.csv 先验,prior6,A_malt_all,5,acetaldehyde,0.361211224732157,Acetaldehyde,M03,aldehyde,Yeast,compound
+6.csv 先验,prior6,A_malt_grain,1,X1.alpha.terpineol,0.19983802614622,Alpha-terpineol,M05,alcohol,Hops,compound
+6.csv 先验,prior6,A_malt_grain,2,linalool,0.190049348705505,Linalool,M05,alcohol,Hops,compound
+6.csv 先验,prior6,A_malt_grain,3,octyl_acetate,0.184285243751848,Octyl acetate,M06,ester,Yeast,compound
+6.csv 先验,prior6,A_malt_grain,4,GFS,0.177984500645072,Sugars,M06,physicochemical,Malt,physicochemical
+6.csv 先验,prior6,A_malt_grain,5,phenethyl_alcohol,0.159021966883691,Phenethyl alcohol,M03,alcohol,Yeast,compound
+6.csv 先验,prior6,A_malt_bread,1,color.EBC.,0.329452189856267,Color,M06,physicochemical,Malt,physicochemical
+6.csv 先验,prior6,A_malt_bread,2,kcalperc,0.2995672412091,Caloric value,M03,physicochemical,Others,physicochemical
+6.csv 先验,prior6,A_malt_bread,3,glycerol,0.266635663883263,Glycerol,M03,alcohol,Yeast,compound
+6.csv 先验,prior6,A_malt_bread,4,protein.g.L.,0.260560144576879,Protein,M06,physicochemical,Others,physicochemical
+6.csv 先验,prior6,A_malt_bread,5,ethanol..v.v.,0.259941853053117,Ethanol,M03,physicochemical,Yeast,physicochemical
+6.csv 先验,prior6,A_malt_cara,1,color.EBC.,0.563576491094512,Color,M06,physicochemical,Malt,physicochemical
+6.csv 先验,prior6,A_malt_cara,2,protein.g.L.,0.433234521656946,Protein,M06,physicochemical,Others,physicochemical
+6.csv 先验,prior6,A_malt_cara,3,kcalperc,0.394117568286306,Caloric value,M03,physicochemical,Others,physicochemical
+6.csv 先验,prior6,A_malt_cara,4,acetaldehyde,0.350157160807726,Acetaldehyde,M03,aldehyde,Yeast,compound
+6.csv 先验,prior6,A_malt_cara,5,ethanol..v.v.,0.315494119721424,Ethanol,M03,physicochemical,Yeast,physicochemical
+6.csv 先验,prior6,A_malt_burn,1,color.EBC.,0.324052191808231,Color,M06,physicochemical,Malt,physicochemical
+6.csv 先验,prior6,A_malt_burn,2,pH,0.264756092599202,pH,M02,physicochemical,Others,physicochemical
+6.csv 先验,prior6,A_malt_burn,3,isobutanol,0.249302602091158,Isobutanol,M03,alcohol,Yeast,compound
+6.csv 先验,prior6,A_malt_burn,4,DES,0.242896912768446,Diethyl sulfide,M03,sulfur,Yeast,compound
+6.csv 先验,prior6,A_malt_burn,5,ethanol..v.v.,0.238950913351336,Ethanol,M03,physicochemical,Yeast,physicochemical
+6.csv 先验,prior6,A_hops_all,1,ethyl_octanoate,0.4637453760825,Ethyl octanoate,M03,ester,Yeast,compound
+6.csv 先验,prior6,A_hops_all,2,ethyl_decanoate,0.427669507162328,Ethyl decanoate,M07,ester,Yeast,compound
+6.csv 先验,prior6,A_hops_all,3,linalool,0.412071640323916,Linalool,M05,alcohol,Hops,compound
+6.csv 先验,prior6,A_hops_all,4,DMS,0.396426667168501,Dimethyl sulfide,M03,sulfur,Malt,compound
+6.csv 先验,prior6,A_hops_all,5,bitterness,0.383942309944681,Iso-alpha acids,M02,physicochemical,Hops,physicochemical
+6.csv 先验,prior6,A_hops_citrus,1,citronellol,0.369736096478661,Citronellol,M05,alcohol,Hops,compound
+6.csv 先验,prior6,A_hops_citrus,2,CO2.PSI.,0.329382414157376,Carbon dioxide,M02,physicochemical,Others,physicochemical
+6.csv 先验,prior6,A_hops_citrus,3,linalool,0.32674255944666,Linalool,M05,alcohol,Hops,compound
+6.csv 先验,prior6,A_hops_citrus,4,geraniol,0.288883295074101,Geraniol,M05,alcohol,Hops,compound
+6.csv 先验,prior6,A_hops_citrus,5,ethyl_decanoate,0.271580434477432,Ethyl decanoate,M07,ester,Yeast,compound
+6.csv 先验,prior6,A_hops_tropical,1,DMS,0.314181234582899,Dimethyl sulfide,M03,sulfur,Malt,compound
+6.csv 先验,prior6,A_hops_tropical,2,citronellol,0.255183738382051,Citronellol,M05,alcohol,Hops,compound
+6.csv 先验,prior6,A_hops_tropical,3,geraniol,0.235104140571653,Geraniol,M05,alcohol,Hops,compound
+6.csv 先验,prior6,A_hops_tropical,4,linalool,0.224883585431356,Linalool,M05,alcohol,Hops,compound
+6.csv 先验,prior6,A_hops_tropical,5,CO2.PSI.,0.224150678077707,Carbon dioxide,M02,physicochemical,Others,physicochemical
+6.csv 先验,prior6,A_hops_noble,1,ethyl_octanoate,0.481828993353547,Ethyl octanoate,M03,ester,Yeast,compound
+6.csv 先验,prior6,A_hops_noble,2,ethyl_decanoate,0.469279269281578,Ethyl decanoate,M07,ester,Yeast,compound
+6.csv 先验,prior6,A_hops_noble,3,ethanol..v.v.,0.34417882982842,Ethanol,M03,physicochemical,Yeast,physicochemical
+6.csv 先验,prior6,A_hops_noble,4,glycerol,0.338454076835374,Glycerol,M03,alcohol,Yeast,compound
+6.csv 先验,prior6,A_hops_noble,5,iron,0.335345507728392,Iron,M04,physicochemical,Others,physicochemical
+6.csv 先验,prior6,A_hops_woody,1,ethyl_2.methyl_butyrate,0.231993863297916,Ethyl 2-methylbutyrate,M04,ester,Others,compound
+6.csv 先验,prior6,A_hops_woody,2,ethyl_decanoate,0.199068942380964,Ethyl decanoate,M07,ester,Yeast,compound
+6.csv 先验,prior6,A_hops_woody,3,DES,0.168798792773167,Diethyl sulfide,M03,sulfur,Yeast,compound
+6.csv 先验,prior6,A_hops_woody,4,ethyl_octanoate,0.144540716355125,Ethyl octanoate,M03,ester,Yeast,compound
+6.csv 先验,prior6,A_hops_woody,5,Z.nerolidol,0.137147361249152,Z-nerolidol,M04,alcohol,Hops,compound
+6.csv 先验,prior6,A_esters_all,1,kcalperc,0.365423702779244,Caloric value,M03,physicochemical,Others,physicochemical
+6.csv 先验,prior6,A_esters_all,2,acetaldehyde,0.353029520472328,Acetaldehyde,M03,aldehyde,Yeast,compound
+6.csv 先验,prior6,A_esters_all,3,ethyl_acetate,0.321282964527432,Ethyl acetate,M03,ester,Yeast,compound
+6.csv 先验,prior6,A_esters_all,4,protein.g.L.,0.313212569993805,Protein,M06,physicochemical,Others,physicochemical
+6.csv 先验,prior6,A_esters_all,5,isoamyl_alcohol,0.298376671315067,Isoamyl alcohol,M03,alcohol,Yeast,compound
+6.csv 先验,prior6,A_esters_ethac,1,ethyl_acetate,0.355504584956451,Ethyl acetate,M03,ester,Yeast,compound
+6.csv 先验,prior6,A_esters_ethac,2,acetaldehyde,0.335028150635333,Acetaldehyde,M03,aldehyde,Yeast,compound
+6.csv 先验,prior6,A_esters_ethac,3,ethanol..v.v.,0.332835976792604,Ethanol,M03,physicochemical,Yeast,physicochemical
+6.csv 先验,prior6,A_esters_ethac,4,isoamyl_alcohol,0.330677024634144,Isoamyl alcohol,M03,alcohol,Yeast,compound
+6.csv 先验,prior6,A_esters_ethac,5,kcalperc,0.32539224930908,Caloric value,M03,physicochemical,Others,physicochemical
+6.csv 先验,prior6,A_esters_isoaa,1,isopentyl_acetate,0.282814598235267,Isoamyl acetate,M03,ester,Yeast,compound
+6.csv 先验,prior6,A_esters_isoaa,2,isoamyl_alcohol,0.223143112507225,Isoamyl alcohol,M03,alcohol,Yeast,compound
+6.csv 先验,prior6,A_esters_isoaa,3,isobutyl_acetate,0.205466535051376,Isobutyl acetate,M03,ester,Yeast,compound
+6.csv 先验,prior6,A_esters_isoaa,4,kcalperc,0.18377434552828,Caloric value,M03,physicochemical,Others,physicochemical
+6.csv 先验,prior6,A_esters_isoaa,5,acetaldehyde,0.178822966503555,Acetaldehyde,M03,aldehyde,Yeast,compound
+6.csv 先验,prior6,A_esters_flower,1,isobutyl_acetate,0.191719168460803,Isobutyl acetate,M03,ester,Yeast,compound
+6.csv 先验,prior6,A_esters_flower,2,X1.alpha.terpineol,0.18360652970457,Alpha-terpineol,M05,alcohol,Hops,compound
+6.csv 先验,prior6,A_esters_flower,3,E.caryophyllene,0.181295889554273,Caryophyllene,M04,terpene,Hops,compound
+6.csv 先验,prior6,A_esters_flower,4,acetaldehyde,0.170945977107641,Acetaldehyde,M03,aldehyde,Yeast,compound
+6.csv 先验,prior6,A_esters_flower,5,geraniol,0.167656438441699,Geraniol,M05,alcohol,Hops,compound
+6.csv 先验,prior6,A_esters_fruity,1,protein.g.L.,0.188293719298397,Protein,M06,physicochemical,Others,physicochemical
+6.csv 先验,prior6,A_esters_fruity,2,lactic_acid.mg.L.,0.185618877773717,Lactic acid,M04,acid,Wild flora,compound
+6.csv 先验,prior6,A_esters_fruity,3,pH,0.170663017204477,pH,M02,physicochemical,Others,physicochemical
+6.csv 先验,prior6,A_esters_fruity,4,ethyl_isovalerate,0.149219506635627,Ethyl 3-methylbutyrate,M04,ester,Others,compound
+6.csv 先验,prior6,A_esters_fruity,5,bitterness,0.14799973657145,Iso-alpha acids,M02,physicochemical,Hops,physicochemical
+6.csv 先验,prior6,F_malt_all,1,kcalperc,0.487989819225234,Caloric value,M03,physicochemical,Others,physicochemical
+6.csv 先验,prior6,F_malt_all,2,ethanol..v.v.,0.472056954600611,Ethanol,M03,physicochemical,Yeast,physicochemical
+6.csv 先验,prior6,F_malt_all,3,acetaldehyde,0.471210280309267,Acetaldehyde,M03,aldehyde,Yeast,compound
+6.csv 先验,prior6,F_malt_all,4,color.EBC.,0.471125193169188,Color,M06,physicochemical,Malt,physicochemical
+6.csv 先验,prior6,F_malt_all,5,pH,0.446205751870071,pH,M02,physicochemical,Others,physicochemical
+6.csv 先验,prior6,F_malt_grain,1,X2.3.butanedione,0.200068284739223,Diacetyl,M08,ketone,Yeast,compound
+6.csv 先验,prior6,F_malt_grain,2,acetaldehyde,0.191603742447801,Acetaldehyde,M03,aldehyde,Yeast,compound
+6.csv 先验,prior6,F_malt_grain,3,X1.alpha.terpineol,0.175086132611197,Alpha-terpineol,M05,alcohol,Hops,compound
+6.csv 先验,prior6,F_malt_grain,4,alpha.humulene,0.168937775440463,Alpha-humulene,M08,terpene,Hops,compound
+6.csv 先验,prior6,F_malt_grain,5,octyl_acetate,0.16714741627435,Octyl acetate,M06,ester,Yeast,compound
+6.csv 先验,prior6,F_malt_bread,1,acetaldehyde,0.377725770129154,Acetaldehyde,M03,aldehyde,Yeast,compound
+6.csv 先验,prior6,F_malt_bread,2,ethanol..v.v.,0.372141082736996,Ethanol,M03,physicochemical,Yeast,physicochemical
+6.csv 先验,prior6,F_malt_bread,3,kcalperc,0.369357823155947,Caloric value,M03,physicochemical,Others,physicochemical
+6.csv 先验,prior6,F_malt_bread,4,glycerol,0.366857221424941,Glycerol,M03,alcohol,Yeast,compound
+6.csv 先验,prior6,F_malt_bread,5,isopentyl_acetate,0.321609336967038,Isoamyl acetate,M03,ester,Yeast,compound
+6.csv 先验,prior6,F_malt_cara,1,color.EBC.,0.491134774283996,Color,M06,physicochemical,Malt,physicochemical
+6.csv 先验,prior6,F_malt_cara,2,kcalperc,0.482529470306364,Caloric value,M03,physicochemical,Others,physicochemical
+6.csv 先验,prior6,F_malt_cara,3,acetaldehyde,0.432763162080566,Acetaldehyde,M03,aldehyde,Yeast,compound
+6.csv 先验,prior6,F_malt_cara,4,protein.g.L.,0.398854795492624,Protein,M06,physicochemical,Others,physicochemical
+6.csv 先验,prior6,F_malt_cara,5,ethanol..v.v.,0.387103352064738,Ethanol,M03,physicochemical,Yeast,physicochemical
+6.csv 先验,prior6,F_malt_burn,1,ethanol..v.v.,0.430689035368853,Ethanol,M03,physicochemical,Yeast,physicochemical
+6.csv 先验,prior6,F_malt_burn,2,pH,0.407398292418794,pH,M02,physicochemical,Others,physicochemical
+6.csv 先验,prior6,F_malt_burn,3,bitterness,0.406074311168196,Iso-alpha acids,M02,physicochemical,Hops,physicochemical
+6.csv 先验,prior6,F_malt_burn,4,MeSH,0.403475379306081,Methanethiol,M03,sulfur,Yeast,compound
+6.csv 先验,prior6,F_malt_burn,5,kcalperc,0.371585992344747,Caloric value,M03,physicochemical,Others,physicochemical
+6.csv 先验,prior6,F_hops_all,1,bitterness,0.541930519040294,Iso-alpha acids,M02,physicochemical,Hops,physicochemical
+6.csv 先验,prior6,F_hops_all,2,ethyl_octanoate,0.500766956713084,Ethyl octanoate,M03,ester,Yeast,compound
+6.csv 先验,prior6,F_hops_all,3,ethyl_decanoate,0.452961620291826,Ethyl decanoate,M07,ester,Yeast,compound
+6.csv 先验,prior6,F_hops_all,4,ethanol..v.v.,0.446236995800528,Ethanol,M03,physicochemical,Yeast,physicochemical
+6.csv 先验,prior6,F_hops_all,5,DMS,0.417728956071247,Dimethyl sulfide,M03,sulfur,Malt,compound
+6.csv 先验,prior6,F_hops_citrus,1,protein.g.L.,0.296037045394937,Protein,M06,physicochemical,Others,physicochemical
+6.csv 先验,prior6,F_hops_citrus,2,color.EBC.,0.265705531192955,Color,M06,physicochemical,Malt,physicochemical
+6.csv 先验,prior6,F_hops_citrus,3,geraniol,0.237802921721483,Geraniol,M05,alcohol,Hops,compound
+6.csv 先验,prior6,F_hops_citrus,4,citronellol,0.232268730573357,Citronellol,M05,alcohol,Hops,compound
+6.csv 先验,prior6,F_hops_citrus,5,CO2.PSI.,0.214405837770699,Carbon dioxide,M02,physicochemical,Others,physicochemical
+6.csv 先验,prior6,F_hops_tropical,1,geraniol,0.284825233876993,Geraniol,M05,alcohol,Hops,compound
+6.csv 先验,prior6,F_hops_tropical,2,DMS,0.275404127620614,Dimethyl sulfide,M03,sulfur,Malt,compound
+6.csv 先验,prior6,F_hops_tropical,3,linalool,0.202941049603382,Linalool,M05,alcohol,Hops,compound
+6.csv 先验,prior6,F_hops_tropical,4,citronellol,0.200176228713699,Citronellol,M05,alcohol,Hops,compound
+6.csv 先验,prior6,F_hops_tropical,5,kcalperc,0.187732286527166,Caloric value,M03,physicochemical,Others,physicochemical
+6.csv 先验,prior6,F_hops_noble,1,bitterness,0.513087909509922,Iso-alpha acids,M02,physicochemical,Hops,physicochemical
+6.csv 先验,prior6,F_hops_noble,2,ethyl_octanoate,0.505087513214967,Ethyl octanoate,M03,ester,Yeast,compound
+6.csv 先验,prior6,F_hops_noble,3,ethyl_decanoate,0.45776521137105,Ethyl decanoate,M07,ester,Yeast,compound
+6.csv 先验,prior6,F_hops_noble,4,ethanol..v.v.,0.433712977235604,Ethanol,M03,physicochemical,Yeast,physicochemical
+6.csv 先验,prior6,F_hops_noble,5,iron,0.425842499842932,Iron,M04,physicochemical,Others,physicochemical
+6.csv 先验,prior6,F_hops_woody,1,bitterness,0.363719103113098,Iso-alpha acids,M02,physicochemical,Hops,physicochemical
+6.csv 先验,prior6,F_hops_woody,2,ethyl_decanoate,0.342087360949589,Ethyl decanoate,M07,ester,Yeast,compound
+6.csv 先验,prior6,F_hops_woody,3,isobutanol,0.322457547432436,Isobutanol,M03,alcohol,Yeast,compound
+6.csv 先验,prior6,F_hops_woody,4,ethyl_octanoate,0.305439223934008,Ethyl octanoate,M03,ester,Yeast,compound
+6.csv 先验,prior6,F_hops_woody,5,iron,0.28648990538723,Iron,M04,physicochemical,Others,physicochemical
+6.csv 先验,prior6,F_esters_all,1,kcalperc,0.47575634810157,Caloric value,M03,physicochemical,Others,physicochemical
+6.csv 先验,prior6,F_esters_all,2,protein.g.L.,0.406664559888232,Protein,M06,physicochemical,Others,physicochemical
+6.csv 先验,prior6,F_esters_all,3,acetaldehyde,0.403871933950943,Acetaldehyde,M03,aldehyde,Yeast,compound
+6.csv 先验,prior6,F_esters_all,4,ethyl_acetate,0.379815485047761,Ethyl acetate,M03,ester,Yeast,compound
+6.csv 先验,prior6,F_esters_all,5,ethanol..v.v.,0.356942226535475,Ethanol,M03,physicochemical,Yeast,physicochemical
+6.csv 先验,prior6,F_esters_ethac,1,ethyl_acetate,0.50309654441392,Ethyl acetate,M03,ester,Yeast,compound
+6.csv 先验,prior6,F_esters_ethac,2,ethanol..v.v.,0.466381641551262,Ethanol,M03,physicochemical,Yeast,physicochemical
+6.csv 先验,prior6,F_esters_ethac,3,glycerol,0.442746313731392,Glycerol,M03,alcohol,Yeast,compound
+6.csv 先验,prior6,F_esters_ethac,4,kcalperc,0.42086622602235,Caloric value,M03,physicochemical,Others,physicochemical
+6.csv 先验,prior6,F_esters_ethac,5,isoamyl_alcohol,0.396489667115302,Isoamyl alcohol,M03,alcohol,Yeast,compound
+6.csv 先验,prior6,F_esters_isoaa,1,kcalperc,0.301544707268579,Caloric value,M03,physicochemical,Others,physicochemical
+6.csv 先验,prior6,F_esters_isoaa,2,protein.g.L.,0.273988723771838,Protein,M06,physicochemical,Others,physicochemical
+6.csv 先验,prior6,F_esters_isoaa,3,isopentyl_acetate,0.273629689592628,Isoamyl acetate,M03,ester,Yeast,compound
+6.csv 先验,prior6,F_esters_isoaa,4,acetaldehyde,0.24382382058044,Acetaldehyde,M03,aldehyde,Yeast,compound
+6.csv 先验,prior6,F_esters_isoaa,5,isobutyl_acetate,0.237348295539695,Isobutyl acetate,M03,ester,Yeast,compound
+6.csv 先验,prior6,F_esters_flower,1,iron,0.16334407880425,Iron,M04,physicochemical,Others,physicochemical
+6.csv 先验,prior6,F_esters_flower,2,E.caryophyllene,0.139961186803366,Caryophyllene,M04,terpene,Hops,compound
+6.csv 先验,prior6,F_esters_flower,3,X1.alpha.terpineol,0.139510944858636,Alpha-terpineol,M05,alcohol,Hops,compound
+6.csv 先验,prior6,F_esters_flower,4,bitterness,0.124872888006403,Iso-alpha acids,M02,physicochemical,Hops,physicochemical
+6.csv 先验,prior6,F_esters_flower,5,octyl_acetate,0.121520515244529,Octyl acetate,M06,ester,Yeast,compound
+6.csv 先验,prior6,F_esters_fruity,1,DES,0.291594544980818,Diethyl sulfide,M03,sulfur,Yeast,compound
+6.csv 先验,prior6,F_esters_fruity,2,protein.g.L.,0.284086098050805,Protein,M06,physicochemical,Others,physicochemical
+6.csv 先验,prior6,F_esters_fruity,3,acetic_acid.g.L.,0.244057813030493,Acetic acid,M04,acid,Wild flora,compound
+6.csv 先验,prior6,F_esters_fruity,4,iron,0.225620251103473,Iron,M04,physicochemical,Others,physicochemical
+6.csv 先验,prior6,F_esters_fruity,5,bitterness,0.216373233758657,Iso-alpha acids,M02,physicochemical,Hops,physicochemical
+6.csv 先验,prior6,acidity,1,pH,0.501234629619979,pH,M02,physicochemical,Others,physicochemical
+6.csv 先验,prior6,acidity,2,acetic_acid.g.L.,0.41599979976075,Acetic acid,M04,acid,Wild flora,compound
+6.csv 先验,prior6,acidity,3,isopentyl_acetate,0.369369623782047,Isoamyl acetate,M03,ester,Yeast,compound
+6.csv 先验,prior6,acidity,4,ethyl_isovalerate,0.346808870381687,Ethyl 3-methylbutyrate,M04,ester,Others,compound
+6.csv 先验,prior6,acidity,5,lactic_acid.mg.L.,0.318740361063481,Lactic acid,M04,acid,Wild flora,compound
+6.csv 先验,prior6,bitternes,1,bitterness,0.682166702571319,Iso-alpha acids,M02,physicochemical,Hops,physicochemical
+6.csv 先验,prior6,bitternes,2,ethyl_octanoate,0.592674385964147,Ethyl octanoate,M03,ester,Yeast,compound
+6.csv 先验,prior6,bitternes,3,ethyl_decanoate,0.558886811414095,Ethyl decanoate,M07,ester,Yeast,compound
+6.csv 先验,prior6,bitternes,4,MeSH,0.510826771464648,Methanethiol,M03,sulfur,Yeast,compound
+6.csv 先验,prior6,bitternes,5,ethanol..v.v.,0.506267978804431,Ethanol,M03,physicochemical,Yeast,physicochemical
+6.csv 先验,prior6,sweetness,1,ethyl_decanoate,0.3911617061026,Ethyl decanoate,M07,ester,Yeast,compound
+6.csv 先验,prior6,sweetness,2,GFS,0.372960703054138,Sugars,M06,physicochemical,Malt,physicochemical
+6.csv 先验,prior6,sweetness,3,protein.g.L.,0.360595321057971,Protein,M06,physicochemical,Others,physicochemical
+6.csv 先验,prior6,sweetness,4,iron,0.359308921019729,Iron,M04,physicochemical,Others,physicochemical
+6.csv 先验,prior6,sweetness,5,octyl_acetate,0.319732319855295,Octyl acetate,M06,ester,Yeast,compound
+6.csv 先验,prior6,X4vg,1,X4VG,0.472617529612283,4-vinylguaiacol,M05,phenol,Yeast,compound
+6.csv 先验,prior6,X4vg,2,ethyl_isovalerate,0.364252184313383,Ethyl 3-methylbutyrate,M04,ester,Others,compound
+6.csv 先验,prior6,X4vg,3,isopentyl_acetate,0.346653804782668,Isoamyl acetate,M03,ester,Yeast,compound
+6.csv 先验,prior6,X4vg,4,DES,0.325784406180906,Diethyl sulfide,M03,sulfur,Yeast,compound
+6.csv 先验,prior6,X4vg,5,CO2.PSI.,0.303268641836448,Carbon dioxide,M02,physicochemical,Others,physicochemical
+6.csv 先验,prior6,diacetyl,1,ethyl_decanoate,0.282541761081083,Ethyl decanoate,M07,ester,Yeast,compound
+6.csv 先验,prior6,diacetyl,2,ethyl_octanoate,0.227310395155769,Ethyl octanoate,M03,ester,Yeast,compound
+6.csv 先验,prior6,diacetyl,3,X1.alpha.terpineol,0.221501094437424,Alpha-terpineol,M05,alcohol,Hops,compound
+6.csv 先验,prior6,diacetyl,4,phenethyl_acetate,0.217789597607735,Phenethyl acetate,M03,ester,Yeast,compound
+6.csv 先验,prior6,diacetyl,5,octyl_acetate,0.206618597174809,Octyl acetate,M06,ester,Yeast,compound
+6.csv 先验,prior6,dms,1,protein.g.L.,0.322110250269581,Protein,M06,physicochemical,Others,physicochemical
+6.csv 先验,prior6,dms,2,color.EBC.,0.247749977439292,Color,M06,physicochemical,Malt,physicochemical
+6.csv 先验,prior6,dms,3,phenethyl_alcohol,0.172824444487942,Phenethyl alcohol,M03,alcohol,Yeast,compound
+6.csv 先验,prior6,dms,4,ethyl_isovalerate,0.16809151364865,Ethyl 3-methylbutyrate,M04,ester,Others,compound
+6.csv 先验,prior6,dms,5,SO2.mg.L.,0.151694140171273,Sulfur dioxide,M03,sulfur,Yeast,compound
+6.csv 先验,prior6,metallic,1,ethyl_isovalerate,0.250357757724298,Ethyl 3-methylbutyrate,M04,ester,Others,compound
+6.csv 先验,prior6,metallic,2,iron,0.244131268721622,Iron,M04,physicochemical,Others,physicochemical
+6.csv 先验,prior6,metallic,3,H2S,0.21732399913191,Hydrogen sulfide,M03,sulfur,Yeast,compound
+6.csv 先验,prior6,metallic,4,phenethyl_acetate,0.216778914803542,Phenethyl acetate,M03,ester,Yeast,compound
+6.csv 先验,prior6,metallic,5,isopentyl_acetate,0.21167034178434,Isoamyl acetate,M03,ester,Yeast,compound
+6.csv 先验,prior6,stale_hops,1,ethyl_2.methyl_butyrate,0.202710570047459,Ethyl 2-methylbutyrate,M04,ester,Others,compound
+6.csv 先验,prior6,stale_hops,2,ethyl_isovalerate,0.167471899284313,Ethyl 3-methylbutyrate,M04,ester,Others,compound
+6.csv 先验,prior6,stale_hops,3,GFS,0.165503089700943,Sugars,M06,physicochemical,Malt,physicochemical
+6.csv 先验,prior6,stale_hops,4,isopentyl_acetate,0.143872191697338,Isoamyl acetate,M03,ester,Yeast,compound
+6.csv 先验,prior6,stale_hops,5,geraniol,0.130791644669334,Geraniol,M05,alcohol,Hops,compound
+6.csv 先验,prior6,t2n,1,geraniol,0.200904757607279,Geraniol,M05,alcohol,Hops,compound
+6.csv 先验,prior6,t2n,2,linalool,0.180057314928852,Linalool,M05,alcohol,Hops,compound
+6.csv 先验,prior6,t2n,3,glycerol,0.178548510567535,Glycerol,M03,alcohol,Yeast,compound
+6.csv 先验,prior6,t2n,4,bitterness,0.162841169412688,Iso-alpha acids,M02,physicochemical,Hops,physicochemical
+6.csv 先验,prior6,t2n,5,protein.g.L.,0.162514847584054,Protein,M06,physicochemical,Others,physicochemical
+6.csv 先验,prior6,orange,1,kcalperc,0.302250585618012,Caloric value,M03,physicochemical,Others,physicochemical
+6.csv 先验,prior6,orange,2,ethanol..v.v.,0.292029534455811,Ethanol,M03,physicochemical,Yeast,physicochemical
+6.csv 先验,prior6,orange,3,color.EBC.,0.251885359742023,Color,M06,physicochemical,Malt,physicochemical
+6.csv 先验,prior6,orange,4,acetaldehyde,0.246572472210362,Acetaldehyde,M03,aldehyde,Yeast,compound
+6.csv 先验,prior6,orange,5,glycerol,0.23783322561547,Glycerol,M03,alcohol,Yeast,compound
+6.csv 先验,prior6,coriander,1,acetaldehyde,0.192927977625424,Acetaldehyde,M03,aldehyde,Yeast,compound
+6.csv 先验,prior6,coriander,2,X4VG,0.191108631514254,4-vinylguaiacol,M05,phenol,Yeast,compound
+6.csv 先验,prior6,coriander,3,linalool,0.177350700586894,Linalool,M05,alcohol,Hops,compound
+6.csv 先验,prior6,coriander,4,pH,0.17245660529423,pH,M02,physicochemical,Others,physicochemical
+6.csv 先验,prior6,coriander,5,X1.alpha.terpineol,0.162710901348179,Alpha-terpineol,M05,alcohol,Hops,compound
+6.csv 先验,prior6,clove,1,X2.3.butanedione,0.190998967027578,Diacetyl,M08,ketone,Yeast,compound
+6.csv 先验,prior6,clove,2,bitterness,0.188395797159503,Iso-alpha acids,M02,physicochemical,Hops,physicochemical
+6.csv 先验,prior6,clove,3,iron,0.171731273831202,Iron,M04,physicochemical,Others,physicochemical
+6.csv 先验,prior6,clove,4,X4VG,0.170276476316215,4-vinylguaiacol,M05,phenol,Yeast,compound
+6.csv 先验,prior6,clove,5,octyl_acetate,0.161486634210558,Octyl acetate,M06,ester,Yeast,compound
+6.csv 先验,prior6,lactic,1,lactic_acid.mg.L.,0.447532256834248,Lactic acid,M04,acid,Wild flora,compound
+6.csv 先验,prior6,lactic,2,pH,0.438885175373872,pH,M02,physicochemical,Others,physicochemical
+6.csv 先验,prior6,lactic,3,acetic_acid.g.L.,0.410343889777278,Acetic acid,M04,acid,Wild flora,compound
+6.csv 先验,prior6,lactic,4,isopentyl_acetate,0.40988512806674,Isoamyl acetate,M03,ester,Yeast,compound
+6.csv 先验,prior6,lactic,5,bitterness,0.389433581187822,Iso-alpha acids,M02,physicochemical,Hops,physicochemical
+6.csv 先验,prior6,acetic,1,ethyl_isovalerate,0.390716399599794,Ethyl 3-methylbutyrate,M04,ester,Others,compound
+6.csv 先验,prior6,acetic,2,acetic_acid.g.L.,0.354326365018545,Acetic acid,M04,acid,Wild flora,compound
+6.csv 先验,prior6,acetic,3,lactic_acid.mg.L.,0.343673247953958,Lactic acid,M04,acid,Wild flora,compound
+6.csv 先验,prior6,acetic,4,pH,0.334458887294601,pH,M02,physicochemical,Others,physicochemical
+6.csv 先验,prior6,acetic,5,ethyl_2.methyl_butyrate,0.333720913223171,Ethyl 2-methylbutyrate,M04,ester,Others,compound
+6.csv 先验,prior6,barnyard,1,ethyl_2.methyl_butyrate,0.203409486223913,Ethyl 2-methylbutyrate,M04,ester,Others,compound
+6.csv 先验,prior6,barnyard,2,GFS,0.172287650162135,Sugars,M06,physicochemical,Malt,physicochemical
+6.csv 先验,prior6,barnyard,3,ethyl_isovalerate,0.167956523765327,Ethyl 3-methylbutyrate,M04,ester,Others,compound
+6.csv 先验,prior6,barnyard,4,pH,0.131583688336042,pH,M02,physicochemical,Others,physicochemical
+6.csv 先验,prior6,barnyard,5,isopentyl_acetate,0.130737770711955,Isoamyl acetate,M03,ester,Yeast,compound
+6.csv 先验,prior6,alcohol,1,ethanol..v.v.,0.817147438923069,Ethanol,M03,physicochemical,Yeast,physicochemical
+6.csv 先验,prior6,alcohol,2,kcalperc,0.729680831189579,Caloric value,M03,physicochemical,Others,physicochemical
+6.csv 先验,prior6,alcohol,3,glycerol,0.624851315319894,Glycerol,M03,alcohol,Yeast,compound
+6.csv 先验,prior6,alcohol,4,ethyl_octanoate,0.619370897611257,Ethyl octanoate,M03,ester,Yeast,compound
+6.csv 先验,prior6,alcohol,5,ethyl_hexanoate,0.61876750469026,Ethyl hexanoate,M03,ester,Yeast,compound
+6.csv 先验,prior6,aftertaste,1,ethanol..v.v.,0.517450392378084,Ethanol,M03,physicochemical,Yeast,physicochemical
+6.csv 先验,prior6,aftertaste,2,ethyl_octanoate,0.506178564043318,Ethyl octanoate,M03,ester,Yeast,compound
+6.csv 先验,prior6,aftertaste,3,ethyl_decanoate,0.489150192319923,Ethyl decanoate,M07,ester,Yeast,compound
+6.csv 先验,prior6,aftertaste,4,glycerol,0.474000272704469,Glycerol,M03,alcohol,Yeast,compound
+6.csv 先验,prior6,aftertaste,5,kcalperc,0.439400950415207,Caloric value,M03,physicochemical,Others,physicochemical
+6.csv 先验,prior6,body,1,ethanol..v.v.,0.719106888047609,Ethanol,M03,physicochemical,Yeast,physicochemical
+6.csv 先验,prior6,body,2,kcalperc,0.687375497888761,Caloric value,M03,physicochemical,Others,physicochemical
+6.csv 先验,prior6,body,3,glycerol,0.572625291308787,Glycerol,M03,alcohol,Yeast,compound
+6.csv 先验,prior6,body,4,ethyl_hexanoate,0.554674367277525,Ethyl hexanoate,M03,ester,Yeast,compound
+6.csv 先验,prior6,body,5,ethyl_octanoate,0.530737807215026,Ethyl octanoate,M03,ester,Yeast,compound
+6.csv 先验,prior6,co2,1,ethyl_octanoate,0.552687133573877,Ethyl octanoate,M03,ester,Yeast,compound
+6.csv 先验,prior6,co2,2,ethanol..v.v.,0.498428540905632,Ethanol,M03,physicochemical,Yeast,physicochemical
+6.csv 先验,prior6,co2,3,ethyl_hexanoate,0.467309339843148,Ethyl hexanoate,M03,ester,Yeast,compound
+6.csv 先验,prior6,co2,4,CO2.PSI.,0.461118377486717,Carbon dioxide,M02,physicochemical,Others,physicochemical
+6.csv 先验,prior6,co2,5,ethyl_decanoate,0.428563940444501,Ethyl decanoate,M07,ester,Yeast,compound
+6.csv 先验,prior6,overall,1,ethyl_acetate,0.324998607977728,Ethyl acetate,M03,ester,Yeast,compound
+6.csv 先验,prior6,overall,2,ethyl_octanoate,0.285955990199399,Ethyl octanoate,M03,ester,Yeast,compound
+6.csv 先验,prior6,overall,3,isopentyl_acetate,0.271255412086593,Isoamyl acetate,M03,ester,Yeast,compound
+6.csv 先验,prior6,overall,4,ethanol..v.v.,0.264734541798701,Ethanol,M03,physicochemical,Yeast,physicochemical
+6.csv 先验,prior6,overall,5,ethyl_hexanoate,0.26299927998848,Ethyl hexanoate,M03,ester,Yeast,compound
+单变量 Spearman,univariate,A_malt_all,1,color.EBC.,0.5414840303219527,Color,M06,physicochemical,Malt,physicochemical
+单变量 Spearman,univariate,A_malt_all,2,protein.g.L.,0.4312648509193008,Protein,M06,physicochemical,Others,physicochemical
+单变量 Spearman,univariate,A_malt_all,3,kcalperc,0.3860011301303061,Caloric value,M03,physicochemical,Others,physicochemical
+单变量 Spearman,univariate,A_malt_all,4,pH,0.36131665734504853,pH,M02,physicochemical,Others,physicochemical
+单变量 Spearman,univariate,A_malt_all,5,acetaldehyde,0.3612112247321575,Acetaldehyde,M03,aldehyde,Yeast,compound
+单变量 Spearman,univariate,A_malt_grain,1,terpinen.4.ol,0.26453893532959166,Terpinen-4-ol,M05,alcohol,Spices,compound
+单变量 Spearman,univariate,A_malt_grain,2,beta.phellandrene,0.24803598653388614,Beta-phellandrene,M05,terpene,Hops,compound
+单变量 Spearman,univariate,A_malt_grain,3,isoborneol,0.22475307920186255,Isoborneol,M05,alcohol,Others,compound
+单变量 Spearman,univariate,A_malt_grain,4,X1.alpha.terpineol,0.19983802614622037,Alpha-terpineol,M05,alcohol,Hops,compound
+单变量 Spearman,univariate,A_malt_grain,5,furfural,0.1915733724679627,Furfural,M06,aldehyde,Malt,compound
+单变量 Spearman,univariate,A_malt_bread,1,color.EBC.,0.3294521898562672,Color,M06,physicochemical,Malt,physicochemical
+单变量 Spearman,univariate,A_malt_bread,2,kcalperc,0.2995672412091001,Caloric value,M03,physicochemical,Others,physicochemical
+单变量 Spearman,univariate,A_malt_bread,3,glycerol,0.2666356638832631,Glycerol,M03,alcohol,Yeast,compound
+单变量 Spearman,univariate,A_malt_bread,4,protein.g.L.,0.2605601445768788,Protein,M06,physicochemical,Others,physicochemical
+单变量 Spearman,univariate,A_malt_bread,5,ethanol..v.v.,0.2599418530531174,Ethanol,M03,physicochemical,Yeast,physicochemical
+单变量 Spearman,univariate,A_malt_cara,1,color.EBC.,0.5635764910945125,Color,M06,physicochemical,Malt,physicochemical
+单变量 Spearman,univariate,A_malt_cara,2,protein.g.L.,0.43323452165694604,Protein,M06,physicochemical,Others,physicochemical
+单变量 Spearman,univariate,A_malt_cara,3,kcalperc,0.3941175682863056,Caloric value,M03,physicochemical,Others,physicochemical
+单变量 Spearman,univariate,A_malt_cara,4,acetaldehyde,0.35015716080772585,Acetaldehyde,M03,aldehyde,Yeast,compound
+单变量 Spearman,univariate,A_malt_cara,5,X2.ethyl.1.hexanol,0.3172468508693949,2-ethyl-1-hexanol,M09,alcohol,Yeast,compound
+单变量 Spearman,univariate,A_malt_burn,1,color.EBC.,0.32405219180823114,Color,M06,physicochemical,Malt,physicochemical
+单变量 Spearman,univariate,A_malt_burn,2,pH,0.26475609259920196,pH,M02,physicochemical,Others,physicochemical
+单变量 Spearman,univariate,A_malt_burn,3,isobutanol,0.24930260209115795,Isobutanol,M03,alcohol,Yeast,compound
+单变量 Spearman,univariate,A_malt_burn,4,DES,0.24289691276844594,Diethyl sulfide,M03,sulfur,Yeast,compound
+单变量 Spearman,univariate,A_malt_burn,5,ethanol..v.v.,0.2389509133513364,Ethanol,M03,physicochemical,Yeast,physicochemical
+单变量 Spearman,univariate,A_hops_all,1,ethyl_octanoate,0.4637453760825004,Ethyl octanoate,M03,ester,Yeast,compound
+单变量 Spearman,univariate,A_hops_all,2,X.E..2.nonenal,0.43197169717855005,E-2-nonenal,M08,aldehyde,Others,compound
+单变量 Spearman,univariate,A_hops_all,3,ethyl_decanoate,0.4276695071623276,Ethyl decanoate,M07,ester,Yeast,compound
+单变量 Spearman,univariate,A_hops_all,4,linalool,0.4120716403239162,Linalool,M05,alcohol,Hops,compound
+单变量 Spearman,univariate,A_hops_all,5,humulene.epoxide.II,0.40465326342426705,Humulene epoxide II,M02,terpene,Hops,compound
+单变量 Spearman,univariate,A_hops_citrus,1,citronellol,0.36973609647866107,Citronellol,M05,alcohol,Hops,compound
+单变量 Spearman,univariate,A_hops_citrus,2,humulene.epoxide.II,0.3571617223721981,Humulene epoxide II,M02,terpene,Hops,compound
+单变量 Spearman,univariate,A_hops_citrus,3,CO2.PSI.,0.3293824141573758,Carbon dioxide,M02,physicochemical,Others,physicochemical
+单变量 Spearman,univariate,A_hops_citrus,4,linalool,0.32674255944666003,Linalool,M05,alcohol,Hops,compound
+单变量 Spearman,univariate,A_hops_citrus,5,methyl.geranate,0.32647064821071664,Methyl geranate,M02,ester,Hops,compound
+单变量 Spearman,univariate,A_hops_tropical,1,DMS,0.31418123458289887,Dimethyl sulfide,M03,sulfur,Malt,compound
+单变量 Spearman,univariate,A_hops_tropical,2,X3.furanmethanol,0.258890596780788,3-furanmethanol,M09,alcohol,Malt,compound
+单变量 Spearman,univariate,A_hops_tropical,3,methyl.geranate,0.25588619036798754,Methyl geranate,M02,ester,Hops,compound
+单变量 Spearman,univariate,A_hops_tropical,4,citronellol,0.25518373838205116,Citronellol,M05,alcohol,Hops,compound
+单变量 Spearman,univariate,A_hops_tropical,5,geraniol,0.23510414057165321,Geraniol,M05,alcohol,Hops,compound
+单变量 Spearman,univariate,A_hops_noble,1,ethyl_octanoate,0.48182899335354706,Ethyl octanoate,M03,ester,Yeast,compound
+单变量 Spearman,univariate,A_hops_noble,2,ethyl_decanoate,0.46927926928157754,Ethyl decanoate,M07,ester,Yeast,compound
+单变量 Spearman,univariate,A_hops_noble,3,X.E..2.nonenal,0.4086693393546818,E-2-nonenal,M08,aldehyde,Others,compound
+单变量 Spearman,univariate,A_hops_noble,4,isopentyl.hexanoate,0.3946241114078133,Isopentyl hexanoate,M07,ester,Yeast,compound
+单变量 Spearman,univariate,A_hops_noble,5,pentyl.octanoate,0.3677774748502997,Pentyl octanoate,M07,ester,Yeast,compound
+单变量 Spearman,univariate,A_hops_woody,1,trans.dihydro.alpha.terpinyl.acetate,0.27911988676936833,Trans-dihydro-α-terpinyl acetate,M07,ester,Hops,compound
+单变量 Spearman,univariate,A_hops_woody,2,alpha.calacorene,0.27251229124395376,α-calacorene,M02,terpene,Hops,compound
+单变量 Spearman,univariate,A_hops_woody,3,ethyl.tetradecanoate,0.26668095442224227,Ethyl tetradecanoate,M07,ester,Yeast,compound
+单变量 Spearman,univariate,A_hops_woody,4,neryl.propanoate,0.26446456353418846,Neryl propanoate,M02,ester,Hops,compound
+单变量 Spearman,univariate,A_hops_woody,5,isobutyl.hexanoate,0.262491453209789,Isobutyl hexanoate,M07,ester,Yeast,compound
+单变量 Spearman,univariate,A_esters_all,1,kcalperc,0.36542370277924446,Caloric value,M03,physicochemical,Others,physicochemical
+单变量 Spearman,univariate,A_esters_all,2,n.hexanol,0.3568521231808531,N-hexanol,M03,alcohol,Yeast,compound
+单变量 Spearman,univariate,A_esters_all,3,acetaldehyde,0.35302952047232755,Acetaldehyde,M03,aldehyde,Yeast,compound
+单变量 Spearman,univariate,A_esters_all,4,ethyl_acetate,0.32128296452743244,Ethyl acetate,M03,ester,Yeast,compound
+单变量 Spearman,univariate,A_esters_all,5,protein.g.L.,0.3132125699938054,Protein,M06,physicochemical,Others,physicochemical
+单变量 Spearman,univariate,A_esters_ethac,1,ethyl_acetate,0.35550458495645076,Ethyl acetate,M03,ester,Yeast,compound
+单变量 Spearman,univariate,A_esters_ethac,2,acetaldehyde,0.33502815063533303,Acetaldehyde,M03,aldehyde,Yeast,compound
+单变量 Spearman,univariate,A_esters_ethac,3,ethanol..v.v.,0.3328359767926044,Ethanol,M03,physicochemical,Yeast,physicochemical
+单变量 Spearman,univariate,A_esters_ethac,4,isoamyl_alcohol,0.3306770246341436,Isoamyl alcohol,M03,alcohol,Yeast,compound
+单变量 Spearman,univariate,A_esters_ethac,5,kcalperc,0.3253922493090797,Caloric value,M03,physicochemical,Others,physicochemical
+单变量 Spearman,univariate,A_esters_isoaa,1,n.hexanol,0.33993018374911327,N-hexanol,M03,alcohol,Yeast,compound
+单变量 Spearman,univariate,A_esters_isoaa,2,isopentyl_acetate,0.28281459823526667,Isoamyl acetate,M03,ester,Yeast,compound
+单变量 Spearman,univariate,A_esters_isoaa,3,isoamyl_alcohol,0.22314311250722516,Isoamyl alcohol,M03,alcohol,Yeast,compound
+单变量 Spearman,univariate,A_esters_isoaa,4,tau.cadinol,0.20927013113721285,Tau-cadinol,M02,alcohol,Hops,compound
+单变量 Spearman,univariate,A_esters_isoaa,5,isobutyl_acetate,0.20546653505137566,Isobutyl acetate,M03,ester,Yeast,compound
+单变量 Spearman,univariate,A_esters_flower,1,beta.phellandrene,0.19576360124693204,Beta-phellandrene,M05,terpene,Hops,compound
+单变量 Spearman,univariate,A_esters_flower,2,isobutyl_acetate,0.1917191684608025,Isobutyl acetate,M03,ester,Yeast,compound
+单变量 Spearman,univariate,A_esters_flower,3,X1.alpha.terpineol,0.18360652970456967,Alpha-terpineol,M05,alcohol,Hops,compound
+单变量 Spearman,univariate,A_esters_flower,4,E.caryophyllene,0.18129588955427256,Caryophyllene,M04,terpene,Hops,compound
+单变量 Spearman,univariate,A_esters_flower,5,n.hexanol,0.1795650553795672,N-hexanol,M03,alcohol,Yeast,compound
+单变量 Spearman,univariate,A_esters_fruity,1,beta.phellandrene,0.23194316771416157,Beta-phellandrene,M05,terpene,Hops,compound
+单变量 Spearman,univariate,A_esters_fruity,2,eugenol,0.19288819255676615,Eugenol,M08,phenol,Spices,compound
+单变量 Spearman,univariate,A_esters_fruity,3,protein.g.L.,0.18829371929839664,Protein,M06,physicochemical,Others,physicochemical
+单变量 Spearman,univariate,A_esters_fruity,4,lactic_acid.mg.L.,0.18561887777371727,Lactic acid,M04,acid,Wild flora,compound
+单变量 Spearman,univariate,A_esters_fruity,5,benzaldehyde,0.1832046939564327,Benzaldehyde,M08,aldehyde,Yeast,compound
+单变量 Spearman,univariate,F_malt_all,1,kcalperc,0.48798981922523416,Caloric value,M03,physicochemical,Others,physicochemical
+单变量 Spearman,univariate,F_malt_all,2,ethanol..v.v.,0.47205695460061053,Ethanol,M03,physicochemical,Yeast,physicochemical
+单变量 Spearman,univariate,F_malt_all,3,acetaldehyde,0.47121028030926726,Acetaldehyde,M03,aldehyde,Yeast,compound
+单变量 Spearman,univariate,F_malt_all,4,color.EBC.,0.4711251931691881,Color,M06,physicochemical,Malt,physicochemical
+单变量 Spearman,univariate,F_malt_all,5,pH,0.4462057518700706,pH,M02,physicochemical,Others,physicochemical
+单变量 Spearman,univariate,F_malt_grain,1,isoborneol,0.2757863535326414,Isoborneol,M05,alcohol,Others,compound
+单变量 Spearman,univariate,F_malt_grain,2,terpinen.4.ol.acetate,0.2559504426939752,Terpinen-4-ol acetate,M05,ester,Hops,compound
+单变量 Spearman,univariate,F_malt_grain,3,X.E..beta.ionone,0.2489754234100604,E-β-ionone,M02,ketone,Hops,compound
+单变量 Spearman,univariate,F_malt_grain,4,terpinen.4.ol,0.24502216584183353,Terpinen-4-ol,M05,alcohol,Spices,compound
+单变量 Spearman,univariate,F_malt_grain,5,ethyl..E..linalool,0.22541587393383486,Ethyl linalool,M05,alcohol,Hops,compound
+单变量 Spearman,univariate,F_malt_bread,1,acetaldehyde,0.3777257701291537,Acetaldehyde,M03,aldehyde,Yeast,compound
+单变量 Spearman,univariate,F_malt_bread,2,ethanol..v.v.,0.37214108273699603,Ethanol,M03,physicochemical,Yeast,physicochemical
+单变量 Spearman,univariate,F_malt_bread,3,kcalperc,0.36935782315594673,Caloric value,M03,physicochemical,Others,physicochemical
+单变量 Spearman,univariate,F_malt_bread,4,glycerol,0.36685722142494137,Glycerol,M03,alcohol,Yeast,compound
+单变量 Spearman,univariate,F_malt_bread,5,ethyl.butyrate,0.3432349533198849,Ethyl butyrate,M03,ester,Yeast,compound
+单变量 Spearman,univariate,F_malt_cara,1,color.EBC.,0.49113477428399566,Color,M06,physicochemical,Malt,physicochemical
+单变量 Spearman,univariate,F_malt_cara,2,kcalperc,0.48252947030636445,Caloric value,M03,physicochemical,Others,physicochemical
+单变量 Spearman,univariate,F_malt_cara,3,acetaldehyde,0.43276316208056576,Acetaldehyde,M03,aldehyde,Yeast,compound
+单变量 Spearman,univariate,F_malt_cara,4,protein.g.L.,0.3988547954926242,Protein,M06,physicochemical,Others,physicochemical
+单变量 Spearman,univariate,F_malt_cara,5,ethanol..v.v.,0.3871033520647378,Ethanol,M03,physicochemical,Yeast,physicochemical
+单变量 Spearman,univariate,F_malt_burn,1,ethanol..v.v.,0.4306890353688525,Ethanol,M03,physicochemical,Yeast,physicochemical
+单变量 Spearman,univariate,F_malt_burn,2,pH,0.40739829241879427,pH,M02,physicochemical,Others,physicochemical
+单变量 Spearman,univariate,F_malt_burn,3,bitterness,0.40607431116819626,Iso-alpha acids,M02,physicochemical,Hops,physicochemical
+单变量 Spearman,univariate,F_malt_burn,4,MeSH,0.4034753793060814,Methanethiol,M03,sulfur,Yeast,compound
+单变量 Spearman,univariate,F_malt_burn,5,kcalperc,0.3715859923447472,Caloric value,M03,physicochemical,Others,physicochemical
+单变量 Spearman,univariate,F_hops_all,1,bitterness,0.5419305190402937,Iso-alpha acids,M02,physicochemical,Hops,physicochemical
+单变量 Spearman,univariate,F_hops_all,2,ethyl_octanoate,0.5007669567130837,Ethyl octanoate,M03,ester,Yeast,compound
+单变量 Spearman,univariate,F_hops_all,3,X.E..2.nonenal,0.4561828408609894,E-2-nonenal,M08,aldehyde,Others,compound
+单变量 Spearman,univariate,F_hops_all,4,ethyl_decanoate,0.45296162029182624,Ethyl decanoate,M07,ester,Yeast,compound
+单变量 Spearman,univariate,F_hops_all,5,cis.dihydro.beta.terpineol,0.4497791372956319,Cis-dihydro-β-terpineol,M02,alcohol,Hops,compound
+单变量 Spearman,univariate,F_hops_citrus,1,protein.g.L.,0.296037045394937,Protein,M06,physicochemical,Others,physicochemical
+单变量 Spearman,univariate,F_hops_citrus,2,humulene.epoxide.II,0.28492434738556166,Humulene epoxide II,M02,terpene,Hops,compound
+单变量 Spearman,univariate,F_hops_citrus,3,ethyl.furoate,0.27480534572660725,Ethyl furoate,M06,ester,Malt,compound
+单变量 Spearman,univariate,F_hops_citrus,4,furfural,0.27401208191847337,Furfural,M06,aldehyde,Malt,compound
+单变量 Spearman,univariate,F_hops_citrus,5,color.EBC.,0.2657055311929555,Color,M06,physicochemical,Malt,physicochemical
+单变量 Spearman,univariate,F_hops_tropical,1,geraniol,0.28482523387699327,Geraniol,M05,alcohol,Hops,compound
+单变量 Spearman,univariate,F_hops_tropical,2,hexyl.acetate,0.280912095311276,Hexyl acetate,M04,ester,Yeast,compound
+单变量 Spearman,univariate,F_hops_tropical,3,DMS,0.2754041276206145,Dimethyl sulfide,M03,sulfur,Malt,compound
+单变量 Spearman,univariate,F_hops_tropical,4,terpinolene,0.2534064824309285,Terpinolene,M05,terpene,Spices,compound
+单变量 Spearman,univariate,F_hops_tropical,5,X6.methyl.5.hepten.2.one,0.2411298448310602,Methyl heptenone,M02,ketone,Yeast,compound
+单变量 Spearman,univariate,F_hops_noble,1,bitterness,0.5130879095099216,Iso-alpha acids,M02,physicochemical,Hops,physicochemical
+单变量 Spearman,univariate,F_hops_noble,2,ethyl_octanoate,0.5050875132149668,Ethyl octanoate,M03,ester,Yeast,compound
+单变量 Spearman,univariate,F_hops_noble,3,ethyl_decanoate,0.4577652113710503,Ethyl decanoate,M07,ester,Yeast,compound
+单变量 Spearman,univariate,F_hops_noble,4,ethanol..v.v.,0.4337129772356037,Ethanol,M03,physicochemical,Yeast,physicochemical
+单变量 Spearman,univariate,F_hops_noble,5,iron,0.4258424998429318,Iron,M04,physicochemical,Others,physicochemical
+单变量 Spearman,univariate,F_hops_woody,1,bitterness,0.36371910311309835,Iso-alpha acids,M02,physicochemical,Hops,physicochemical
+单变量 Spearman,univariate,F_hops_woody,2,ethyl.tetradecanoate,0.3460643750889651,Ethyl tetradecanoate,M07,ester,Yeast,compound
+单变量 Spearman,univariate,F_hops_woody,3,ethyl_decanoate,0.34208736094958864,Ethyl decanoate,M07,ester,Yeast,compound
+单变量 Spearman,univariate,F_hops_woody,4,humulene.epoxide.II,0.32624470948307543,Humulene epoxide II,M02,terpene,Hops,compound
+单变量 Spearman,univariate,F_hops_woody,5,isobutanol,0.3224575474324363,Isobutanol,M03,alcohol,Yeast,compound
+单变量 Spearman,univariate,F_esters_all,1,kcalperc,0.4757563481015696,Caloric value,M03,physicochemical,Others,physicochemical
+单变量 Spearman,univariate,F_esters_all,2,protein.g.L.,0.40666455988823225,Protein,M06,physicochemical,Others,physicochemical
+单变量 Spearman,univariate,F_esters_all,3,acetaldehyde,0.4038719339509432,Acetaldehyde,M03,aldehyde,Yeast,compound
+单变量 Spearman,univariate,F_esters_all,4,ethyl_acetate,0.37981548504776075,Ethyl acetate,M03,ester,Yeast,compound
+单变量 Spearman,univariate,F_esters_all,5,n.hexanol,0.3763949751231701,N-hexanol,M03,alcohol,Yeast,compound
+单变量 Spearman,univariate,F_esters_ethac,1,ethyl_acetate,0.5030965444139196,Ethyl acetate,M03,ester,Yeast,compound
+单变量 Spearman,univariate,F_esters_ethac,2,ethanol..v.v.,0.46638164155126194,Ethanol,M03,physicochemical,Yeast,physicochemical
+单变量 Spearman,univariate,F_esters_ethac,3,glycerol,0.44274631373139156,Glycerol,M03,alcohol,Yeast,compound
+单变量 Spearman,univariate,F_esters_ethac,4,kcalperc,0.4208662260223497,Caloric value,M03,physicochemical,Others,physicochemical
+单变量 Spearman,univariate,F_esters_ethac,5,isoamyl_alcohol,0.3964896671153016,Isoamyl alcohol,M03,alcohol,Yeast,compound
+单变量 Spearman,univariate,F_esters_isoaa,1,n.hexanol,0.3053935951028972,N-hexanol,M03,alcohol,Yeast,compound
+单变量 Spearman,univariate,F_esters_isoaa,2,kcalperc,0.30154470726857885,Caloric value,M03,physicochemical,Others,physicochemical
+单变量 Spearman,univariate,F_esters_isoaa,3,protein.g.L.,0.2739887237718383,Protein,M06,physicochemical,Others,physicochemical
+单变量 Spearman,univariate,F_esters_isoaa,4,isopentyl_acetate,0.2736296895926277,Isoamyl acetate,M03,ester,Yeast,compound
+单变量 Spearman,univariate,F_esters_isoaa,5,acetaldehyde,0.2438238205804399,Acetaldehyde,M03,aldehyde,Yeast,compound
+单变量 Spearman,univariate,F_esters_flower,1,beta.phellandrene,0.23363053594457114,Beta-phellandrene,M05,terpene,Hops,compound
+单变量 Spearman,univariate,F_esters_flower,2,isopentyl.butanoate,0.20071375476025474,Isopentyl butanoate,M02,ester,Yeast,compound
+单变量 Spearman,univariate,F_esters_flower,3,terpinolene,0.17679796932688482,Terpinolene,M05,terpene,Spices,compound
+单变量 Spearman,univariate,F_esters_flower,4,X.E..dihydro.apofarnesal,0.175045308984751,E-dihydro-apofarnesal,M02,aldehyde,Hops,compound
+单变量 Spearman,univariate,F_esters_flower,5,X.E..beta.ocimene,0.17148643317380707,E-β-ocimene,M05,terpene,Hops,compound
+单变量 Spearman,univariate,F_esters_fruity,1,DES,0.2915945449808182,Diethyl sulfide,M03,sulfur,Yeast,compound
+单变量 Spearman,univariate,F_esters_fruity,2,protein.g.L.,0.28408609805080465,Protein,M06,physicochemical,Others,physicochemical
+单变量 Spearman,univariate,F_esters_fruity,3,acetic_acid.g.L.,0.24405781303049312,Acetic acid,M04,acid,Wild flora,compound
+单变量 Spearman,univariate,F_esters_fruity,4,humulene.epoxide.II,0.2341027880231037,Humulene epoxide II,M02,terpene,Hops,compound
+单变量 Spearman,univariate,F_esters_fruity,5,beta.phellandrene,0.22806854353712386,Beta-phellandrene,M05,terpene,Hops,compound
+单变量 Spearman,univariate,acidity,1,pH,0.5012346296199789,pH,M02,physicochemical,Others,physicochemical
+单变量 Spearman,univariate,acidity,2,prenyl.isobutyrate,0.43549066882880244,Prenyl isobutyrate,M04,ester,Yeast,compound
+单变量 Spearman,univariate,acidity,3,ethyl.phenylacetate,0.42967824625800183,Ethyl phenylacetate,M04,ester,Yeast,compound
+单变量 Spearman,univariate,acidity,4,perillyl.acetate,0.4169653835667917,Perillyl acetate,M04,ester,Spices,compound
+单变量 Spearman,univariate,acidity,5,acetic_acid.g.L.,0.4159997997607498,Acetic acid,M04,acid,Wild flora,compound
+单变量 Spearman,univariate,bitternes,1,bitterness,0.6821667025713191,Iso-alpha acids,M02,physicochemical,Hops,physicochemical
+单变量 Spearman,univariate,bitternes,2,ethyl_octanoate,0.5926743859641476,Ethyl octanoate,M03,ester,Yeast,compound
+单变量 Spearman,univariate,bitternes,3,ethyl_decanoate,0.558886811414095,Ethyl decanoate,M07,ester,Yeast,compound
+单变量 Spearman,univariate,bitternes,4,MeSH,0.5108267714646485,Methanethiol,M03,sulfur,Yeast,compound
+单变量 Spearman,univariate,bitternes,5,ethanol..v.v.,0.506267978804431,Ethanol,M03,physicochemical,Yeast,physicochemical
+单变量 Spearman,univariate,sweetness,1,ethyl_decanoate,0.3911617061026004,Ethyl decanoate,M07,ester,Yeast,compound
+单变量 Spearman,univariate,sweetness,2,GFS,0.37296070305413775,Sugars,M06,physicochemical,Malt,physicochemical
+单变量 Spearman,univariate,sweetness,3,pentyl.octanoate,0.3625183569258616,Pentyl octanoate,M07,ester,Yeast,compound
+单变量 Spearman,univariate,sweetness,4,protein.g.L.,0.36059532105797143,Protein,M06,physicochemical,Others,physicochemical
+单变量 Spearman,univariate,sweetness,5,iron,0.3593089210197288,Iron,M04,physicochemical,Others,physicochemical
+单变量 Spearman,univariate,X4vg,1,X4VG,0.4726175296122828,4-vinylguaiacol,M05,phenol,Yeast,compound
+单变量 Spearman,univariate,X4vg,2,delta.terpinyl.acetate,0.3992235813990057,Terpiryl acetate,M05,ester,Hops,compound
+单变量 Spearman,univariate,X4vg,3,neryl.formate,0.3832994986585641,Neryl formate,M04,ester,Hops,compound
+单变量 Spearman,univariate,X4vg,4,prenyl.isobutyrate,0.3727552279960787,Prenyl isobutyrate,M04,ester,Yeast,compound
+单变量 Spearman,univariate,X4vg,5,ethyl_isovalerate,0.36425218431338313,Ethyl 3-methylbutyrate,M04,ester,Others,compound
+单变量 Spearman,univariate,diacetyl,1,eugenol,0.3231876035649345,Eugenol,M08,phenol,Spices,compound
+单变量 Spearman,univariate,diacetyl,2,ethyl_decanoate,0.28254176108108275,Ethyl decanoate,M07,ester,Yeast,compound
+单变量 Spearman,univariate,diacetyl,3,alpha.calacorene,0.274762489931411,α-calacorene,M02,terpene,Hops,compound
+单变量 Spearman,univariate,diacetyl,4,X2.methylbutyl.octanoate,0.2543031100258368,2-methylbutyl octanoate,M07,ester,Yeast,compound
+单变量 Spearman,univariate,diacetyl,5,furfural,0.25351592098064196,Furfural,M06,aldehyde,Malt,compound
+单变量 Spearman,univariate,dms,1,protein.g.L.,0.32211025026958134,Protein,M06,physicochemical,Others,physicochemical
+单变量 Spearman,univariate,dms,2,color.EBC.,0.24774997743929253,Color,M06,physicochemical,Malt,physicochemical
+单变量 Spearman,univariate,dms,3,terpinen.4.ol,0.19554241388903948,Terpinen-4-ol,M05,alcohol,Spices,compound
+单变量 Spearman,univariate,dms,4,unfermentables,0.19445628474260618,Unfermentables,M03,physicochemical,Malt,physicochemical
+单变量 Spearman,univariate,dms,5,E.nerolidol,0.1943893062564404,E-nerolidol,M01,alcohol,Hops,compound
+单变量 Spearman,univariate,metallic,1,ethyl_isovalerate,0.25035775772429764,Ethyl 3-methylbutyrate,M04,ester,Others,compound
+单变量 Spearman,univariate,metallic,2,iron,0.2441312687216218,Iron,M04,physicochemical,Others,physicochemical
+单变量 Spearman,univariate,metallic,3,X6.methyl.5.hepten.2.one,0.2372345949894657,Methyl heptenone,M02,ketone,Yeast,compound
+单变量 Spearman,univariate,metallic,4,alpha.calacorene,0.23290612125375657,α-calacorene,M02,terpene,Hops,compound
+单变量 Spearman,univariate,metallic,5,isopentyl.butanoate,0.228141554413176,Isopentyl butanoate,M02,ester,Yeast,compound
+单变量 Spearman,univariate,stale_hops,1,X2.undecanol,0.29967376283308556,2-undecanol,M02,alcohol,Hops,compound
+单变量 Spearman,univariate,stale_hops,2,alloaromadendrene.epoxide,0.27762739892863525,Allo-aromadendrene epoxide,M02,terpene,Hops,compound
+单变量 Spearman,univariate,stale_hops,3,neryl.formate,0.2704013514697273,Neryl formate,M04,ester,Hops,compound
+单变量 Spearman,univariate,stale_hops,4,X.E..ortho.methoxy.cinnamaldehyde,0.24825155143737518,E-ortho-methoxy cinnamaldehyde,M02,aldehyde,Spices,compound
+单变量 Spearman,univariate,stale_hops,5,gamma.eudesmol,0.24686211208762002,Gamma-eudesmol,M06,alcohol,Spices,compound
+单变量 Spearman,univariate,t2n,1,beta.phellandrene,0.21400815621576785,Beta-phellandrene,M05,terpene,Hops,compound
+单变量 Spearman,univariate,t2n,2,terpinen.4.ol,0.2038172668289689,Terpinen-4-ol,M05,alcohol,Spices,compound
+单变量 Spearman,univariate,t2n,3,geraniol,0.20090475760727866,Geraniol,M05,alcohol,Hops,compound
+单变量 Spearman,univariate,t2n,4,methyl.geranate,0.18640074563547734,Methyl geranate,M02,ester,Hops,compound
+单变量 Spearman,univariate,t2n,5,alpha.phellandrene,0.18634354654040292,α-phellandrene,M05,terpene,Hops,compound
+单变量 Spearman,univariate,orange,1,camphor,0.3674827286717091,Camphor,M05,ketone,Spices,compound
+单变量 Spearman,univariate,orange,2,kcalperc,0.30225058561801205,Caloric value,M03,physicochemical,Others,physicochemical
+单变量 Spearman,univariate,orange,3,limonene,0.2960482247188436,Limonene,M05,terpene,Hops,compound
+单变量 Spearman,univariate,orange,4,ethanol..v.v.,0.29202953445581137,Ethanol,M03,physicochemical,Yeast,physicochemical
+单变量 Spearman,univariate,orange,5,beta.phellandrene,0.288662565824001,Beta-phellandrene,M05,terpene,Hops,compound
+单变量 Spearman,univariate,coriander,1,X2.methyl.benzofuran,0.2380102978052264,2-methyl-benzofuran,M05,other,Malt,compound
+单变量 Spearman,univariate,coriander,2,E.ocimenone,0.23622151713957013,Ocimenone,M05,ketone,Hops,compound
+单变量 Spearman,univariate,coriander,3,terpinen.4.ol,0.2347297717917156,Terpinen-4-ol,M05,alcohol,Spices,compound
+单变量 Spearman,univariate,coriander,4,ethyl..E..linalool,0.2329779164421177,Ethyl linalool,M05,alcohol,Hops,compound
+单变量 Spearman,univariate,coriander,5,cumin.aldehyde,0.2279477282569664,Cumin aldehyde,M09,aldehyde,Spices,compound
+单变量 Spearman,univariate,clove,1,limonene,0.3423166863770366,Limonene,M05,terpene,Hops,compound
+单变量 Spearman,univariate,clove,2,eucalyptol,0.23640723063158978,Eucalyptol,M05,alcohol,Hops,compound
+单变量 Spearman,univariate,clove,3,camphor,0.20591056151776807,Camphor,M05,ketone,Spices,compound
+单变量 Spearman,univariate,clove,4,X3.methyl.2.butenal,0.2047567436530146,3-methyl-2-butenal,M08,aldehyde,Internal standard solution,compound
+单变量 Spearman,univariate,clove,5,beta.cyclohomocitral,0.20247384307705338,β-cyclohomocitral,M01,aldehyde,Hops,compound
+单变量 Spearman,univariate,lactic,1,lactic_acid.mg.L.,0.4475322568342476,Lactic acid,M04,acid,Wild flora,compound
+单变量 Spearman,univariate,lactic,2,perillyl.acetate,0.4434179366350727,Perillyl acetate,M04,ester,Spices,compound
+单变量 Spearman,univariate,lactic,3,pH,0.43888517537387234,pH,M02,physicochemical,Others,physicochemical
+单变量 Spearman,univariate,lactic,4,prenyl.isobutyrate,0.4291064329231378,Prenyl isobutyrate,M04,ester,Yeast,compound
+单变量 Spearman,univariate,lactic,5,ethyl.furoate,0.4242797878125197,Ethyl furoate,M06,ester,Malt,compound
+单变量 Spearman,univariate,acetic,1,prenyl.isobutyrate,0.4055643299895067,Prenyl isobutyrate,M04,ester,Yeast,compound
+单变量 Spearman,univariate,acetic,2,ethyl_isovalerate,0.39071639959979365,Ethyl 3-methylbutyrate,M04,ester,Others,compound
+单变量 Spearman,univariate,acetic,3,ethyl.phenylacetate,0.3845999004028006,Ethyl phenylacetate,M04,ester,Yeast,compound
+单变量 Spearman,univariate,acetic,4,neryl.formate,0.3713216954621433,Neryl formate,M04,ester,Hops,compound
+单变量 Spearman,univariate,acetic,5,X4.ethyl.guaiacol,0.36284480272724023,4-ethyl-guaiacol,M04,phenol,Wild flora,compound
+单变量 Spearman,univariate,barnyard,1,X2.undecanol,0.28470850573552015,2-undecanol,M02,alcohol,Hops,compound
+单变量 Spearman,univariate,barnyard,2,neryl.formate,0.27965340497981206,Neryl formate,M04,ester,Hops,compound
+单变量 Spearman,univariate,barnyard,3,alloaromadendrene.epoxide,0.26623406144877465,Allo-aromadendrene epoxide,M02,terpene,Hops,compound
+单变量 Spearman,univariate,barnyard,4,gamma.eudesmol,0.26406631635814015,Gamma-eudesmol,M06,alcohol,Spices,compound
+单变量 Spearman,univariate,barnyard,5,linalool.isovalerate,0.2353010709306846,Linalool isovalerate,M09,ester,Hops,compound
+单变量 Spearman,univariate,alcohol,1,ethanol..v.v.,0.8171474389230695,Ethanol,M03,physicochemical,Yeast,physicochemical
+单变量 Spearman,univariate,alcohol,2,kcalperc,0.7296808311895788,Caloric value,M03,physicochemical,Others,physicochemical
+单变量 Spearman,univariate,alcohol,3,glycerol,0.624851315319894,Glycerol,M03,alcohol,Yeast,compound
+单变量 Spearman,univariate,alcohol,4,ethyl_octanoate,0.6193708976112569,Ethyl octanoate,M03,ester,Yeast,compound
+单变量 Spearman,univariate,alcohol,5,ethyl_hexanoate,0.6187675046902604,Ethyl hexanoate,M03,ester,Yeast,compound
+单变量 Spearman,univariate,aftertaste,1,ethanol..v.v.,0.5174503923780842,Ethanol,M03,physicochemical,Yeast,physicochemical
+单变量 Spearman,univariate,aftertaste,2,ethyl_octanoate,0.5061785640433183,Ethyl octanoate,M03,ester,Yeast,compound
+单变量 Spearman,univariate,aftertaste,3,X.E..2.nonenal,0.4948075619302287,E-2-nonenal,M08,aldehyde,Others,compound
+单变量 Spearman,univariate,aftertaste,4,ethyl_decanoate,0.48915019231992307,Ethyl decanoate,M07,ester,Yeast,compound
+单变量 Spearman,univariate,aftertaste,5,glycerol,0.47400027270446904,Glycerol,M03,alcohol,Yeast,compound
+单变量 Spearman,univariate,body,1,ethanol..v.v.,0.7191068880476088,Ethanol,M03,physicochemical,Yeast,physicochemical
+单变量 Spearman,univariate,body,2,kcalperc,0.6873754978887608,Caloric value,M03,physicochemical,Others,physicochemical
+单变量 Spearman,univariate,body,3,glycerol,0.5726252913087868,Glycerol,M03,alcohol,Yeast,compound
+单变量 Spearman,univariate,body,4,ethyl_hexanoate,0.5546743672775246,Ethyl hexanoate,M03,ester,Yeast,compound
+单变量 Spearman,univariate,body,5,X3.methyl.2.hexanol,0.5468264261764398,3-methyl-2-hexanol,M09,alcohol,Yeast,compound
+单变量 Spearman,univariate,co2,1,ethyl_octanoate,0.5526871335738771,Ethyl octanoate,M03,ester,Yeast,compound
+单变量 Spearman,univariate,co2,2,ethanol..v.v.,0.49842854090563177,Ethanol,M03,physicochemical,Yeast,physicochemical
+单变量 Spearman,univariate,co2,3,ethyl_hexanoate,0.4673093398431483,Ethyl hexanoate,M03,ester,Yeast,compound
+单变量 Spearman,univariate,co2,4,CO2.PSI.,0.4611183774867171,Carbon dioxide,M02,physicochemical,Others,physicochemical
+单变量 Spearman,univariate,co2,5,ethyl_decanoate,0.428563940444501,Ethyl decanoate,M07,ester,Yeast,compound
+单变量 Spearman,univariate,overall,1,ethyl_acetate,0.3249986079777276,Ethyl acetate,M03,ester,Yeast,compound
+单变量 Spearman,univariate,overall,2,ethyl_octanoate,0.28595599019939855,Ethyl octanoate,M03,ester,Yeast,compound
+单变量 Spearman,univariate,overall,3,isopentyl_acetate,0.2712554120865934,Isoamyl acetate,M03,ester,Yeast,compound
+单变量 Spearman,univariate,overall,4,ethanol..v.v.,0.2647345417987014,Ethanol,M03,physicochemical,Yeast,physicochemical
+单变量 Spearman,univariate,overall,5,n.hexanol,0.26443638329753344,N-hexanol,M03,alcohol,Yeast,compound

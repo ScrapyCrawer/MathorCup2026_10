@@ -1,0 +1,251 @@
+﻿dimension,rank,feature,node,score,module,chemical_class,origin,feature_type,gate
+A_malt_all,1,color.EBC.,Color,0.997797356828194,M06,physicochemical,Malt,physicochemical,ok
+A_malt_all,2,protein.g.L.,Protein,0.9933920704845814,M06,physicochemical,Others,physicochemical,ok
+A_malt_all,3,pH,pH,0.9828193832599118,M02,physicochemical,Others,physicochemical,ok
+A_malt_all,4,kcalperc,Caloric value,0.9770925110132158,M03,physicochemical,Others,physicochemical,ok
+A_malt_all,5,GFS,Sugars,0.9365638766519824,M06,physicochemical,Malt,physicochemical,ok
+A_malt_grain,1,GFS,Sugars,0.9740088105726872,M06,physicochemical,Malt,physicochemical,ok
+A_malt_grain,2,color.EBC.,Color,0.811453744493392,M06,physicochemical,Malt,physicochemical,ok
+A_malt_grain,3,protein.g.L.,Protein,0.8070484581497799,M06,physicochemical,Others,physicochemical,ok
+A_malt_grain,4,ethanol..v.v.,Ethanol,0.7837004405286343,M03,physicochemical,Yeast,physicochemical,ok
+A_malt_grain,5,unfermentables,Unfermentables,0.6808370044052863,M03,physicochemical,Malt,physicochemical,ok
+A_malt_bread,1,color.EBC.,Color,0.9894273127753304,M06,physicochemical,Malt,physicochemical,exploratory
+A_malt_bread,2,protein.g.L.,Protein,0.9625550660792952,M06,physicochemical,Others,physicochemical,exploratory
+A_malt_bread,3,kcalperc,Caloric value,0.9169603524229074,M03,physicochemical,Others,physicochemical,exploratory
+A_malt_bread,4,pH,pH,0.8482378854625551,M02,physicochemical,Others,physicochemical,exploratory
+A_malt_bread,5,CO2.PSI.,Carbon dioxide,0.7762114537444935,M02,physicochemical,Others,physicochemical,exploratory
+A_malt_cara,1,color.EBC.,Color,0.998898678414097,M06,physicochemical,Malt,physicochemical,ok
+A_malt_cara,2,protein.g.L.,Protein,0.9854625550660792,M06,physicochemical,Others,physicochemical,ok
+A_malt_cara,3,GFS,Sugars,0.9779735682819384,M06,physicochemical,Malt,physicochemical,ok
+A_malt_cara,4,kcalperc,Caloric value,0.9720264317180616,M03,physicochemical,Others,physicochemical,ok
+A_malt_cara,5,pH,pH,0.9607929515418504,M02,physicochemical,Others,physicochemical,ok
+A_malt_burn,1,color.EBC.,Color,0.994933920704846,M06,physicochemical,Malt,physicochemical,ok
+A_malt_burn,2,pH,pH,0.9944933920704846,M02,physicochemical,Others,physicochemical,ok
+A_malt_burn,3,protein.g.L.,Protein,0.9777533039647576,M06,physicochemical,Others,physicochemical,ok
+A_malt_burn,4,bitterness,Iso-alpha acids,0.8963656387665198,M02,physicochemical,Hops,physicochemical,ok
+A_malt_burn,5,kcalperc,Caloric value,0.8446035242290749,M03,physicochemical,Others,physicochemical,ok
+A_hops_all,1,CO2.PSI.,Carbon dioxide,0.908590308370044,M02,physicochemical,Others,physicochemical,ok
+A_hops_all,2,bitterness,Iso-alpha acids,0.7974669603524228,M02,physicochemical,Hops,physicochemical,ok
+A_hops_all,3,iron,Iron,0.7867841409691629,M04,physicochemical,Others,physicochemical,ok
+A_hops_all,4,ethanol..v.v.,Ethanol,0.7536343612334802,M03,physicochemical,Yeast,physicochemical,ok
+A_hops_all,5,kcalperc,Caloric value,0.7460352422907489,M03,physicochemical,Others,physicochemical,ok
+A_hops_citrus,1,CO2.PSI.,Carbon dioxide,0.8309471365638766,M02,physicochemical,Others,physicochemical,ok
+A_hops_citrus,2,protein.g.L.,Protein,0.8112334801762116,M06,physicochemical,Others,physicochemical,ok
+A_hops_citrus,3,color.EBC.,Color,0.7759911894273128,M06,physicochemical,Malt,physicochemical,ok
+A_hops_citrus,4,bitterness,Iso-alpha acids,0.6567180616740087,M02,physicochemical,Hops,physicochemical,ok
+A_hops_citrus,5,kcalperc,Caloric value,0.6133259911894273,M03,physicochemical,Others,physicochemical,ok
+A_hops_tropical,1,CO2.PSI.,Carbon dioxide,0.8757709251101321,M02,physicochemical,Others,physicochemical,exploratory
+A_hops_tropical,2,bitterness,Iso-alpha acids,0.801762114537445,M02,physicochemical,Hops,physicochemical,exploratory
+A_hops_tropical,3,pH,pH,0.7109030837004404,M02,physicochemical,Others,physicochemical,exploratory
+A_hops_tropical,4,betaglucan.mg.L.,Betaglucan,0.6664096916299559,M03,physicochemical,Malt,physicochemical,exploratory
+A_hops_tropical,5,GFS,Sugars,0.6540748898678415,M06,physicochemical,Malt,physicochemical,exploratory
+A_hops_noble,1,ethanol..v.v.,Ethanol,0.8552863436123347,M03,physicochemical,Yeast,physicochemical,ok
+A_hops_noble,2,iron,Iron,0.8251101321585902,M04,physicochemical,Others,physicochemical,ok
+A_hops_noble,3,kcalperc,Caloric value,0.78215859030837,M03,physicochemical,Others,physicochemical,ok
+A_hops_noble,4,bitterness,Iso-alpha acids,0.7780837004405287,M02,physicochemical,Hops,physicochemical,ok
+A_hops_noble,5,CO2.PSI.,Carbon dioxide,0.7128854625550661,M02,physicochemical,Others,physicochemical,ok
+A_hops_woody,1,ethanol..v.v.,Ethanol,0.7491189427312774,M03,physicochemical,Yeast,physicochemical,ok
+A_hops_woody,2,iron,Iron,0.7198237885462555,M04,physicochemical,Others,physicochemical,ok
+A_hops_woody,3,CO2.PSI.,Carbon dioxide,0.6140969162995594,M02,physicochemical,Others,physicochemical,ok
+A_hops_woody,4,color.EBC.,Color,0.6083700440528633,M06,physicochemical,Malt,physicochemical,ok
+A_hops_woody,5,unfermentables,Unfermentables,0.6024229074889867,M03,physicochemical,Malt,physicochemical,ok
+A_esters_all,1,kcalperc,Caloric value,0.9784140969162995,M03,physicochemical,Others,physicochemical,ok
+A_esters_all,2,protein.g.L.,Protein,0.9722466960352422,M06,physicochemical,Others,physicochemical,ok
+A_esters_all,3,iron,Iron,0.8720264317180616,M04,physicochemical,Others,physicochemical,ok
+A_esters_all,4,pH,pH,0.7605726872246695,M02,physicochemical,Others,physicochemical,ok
+A_esters_all,5,bitterness,Iso-alpha acids,0.7550660792951542,M02,physicochemical,Hops,physicochemical,ok
+A_esters_ethac,1,kcalperc,Caloric value,0.9885462555066078,M03,physicochemical,Others,physicochemical,ok
+A_esters_ethac,2,CO2.PSI.,Carbon dioxide,0.7550660792951542,M02,physicochemical,Others,physicochemical,ok
+A_esters_ethac,3,ethanol..v.v.,Ethanol,0.7145374449339207,M03,physicochemical,Yeast,physicochemical,ok
+A_esters_ethac,4,GFS,Sugars,0.6623348017621146,M06,physicochemical,Malt,physicochemical,ok
+A_esters_ethac,5,unfermentables,Unfermentables,0.6431718061674009,M03,physicochemical,Malt,physicochemical,ok
+A_esters_isoaa,1,unfermentables,Unfermentables,0.7566079295154184,M03,physicochemical,Malt,physicochemical,ok
+A_esters_isoaa,2,protein.g.L.,Protein,0.7409691629955948,M06,physicochemical,Others,physicochemical,ok
+A_esters_isoaa,3,kcalperc,Caloric value,0.6859030837004405,M03,physicochemical,Others,physicochemical,ok
+A_esters_isoaa,4,bitterness,Iso-alpha acids,0.6808370044052863,M02,physicochemical,Hops,physicochemical,ok
+A_esters_isoaa,5,iron,Iron,0.6766519823788547,M04,physicochemical,Others,physicochemical,ok
+A_esters_flower,1,iron,Iron,0.8537444933920704,M04,physicochemical,Others,physicochemical,exploratory
+A_esters_flower,2,protein.g.L.,Protein,0.7950440528634362,M06,physicochemical,Others,physicochemical,exploratory
+A_esters_flower,3,pH,pH,0.7890969162995595,M02,physicochemical,Others,physicochemical,exploratory
+A_esters_flower,4,kcalperc,Caloric value,0.7537444933920704,M03,physicochemical,Others,physicochemical,exploratory
+A_esters_flower,5,bitterness,Iso-alpha acids,0.7177312775330397,M02,physicochemical,Hops,physicochemical,exploratory
+A_esters_fruity,1,protein.g.L.,Protein,0.9374449339207048,M06,physicochemical,Others,physicochemical,ok
+A_esters_fruity,2,iron,Iron,0.877533039647577,M04,physicochemical,Others,physicochemical,ok
+A_esters_fruity,3,bitterness,Iso-alpha acids,0.8297356828193831,M02,physicochemical,Hops,physicochemical,ok
+A_esters_fruity,4,pH,pH,0.6678414096916299,M02,physicochemical,Others,physicochemical,ok
+A_esters_fruity,5,betaglucan.mg.L.,Betaglucan,0.6592511013215859,M03,physicochemical,Malt,physicochemical,ok
+F_malt_all,1,color.EBC.,Color,0.995374449339207,M06,physicochemical,Malt,physicochemical,ok
+F_malt_all,2,pH,pH,0.9894273127753304,M02,physicochemical,Others,physicochemical,ok
+F_malt_all,3,kcalperc,Caloric value,0.9878854625550662,M03,physicochemical,Others,physicochemical,ok
+F_malt_all,4,protein.g.L.,Protein,0.9702643171806168,M06,physicochemical,Others,physicochemical,ok
+F_malt_all,5,bitterness,Iso-alpha acids,0.8810572687224669,M02,physicochemical,Hops,physicochemical,ok
+F_malt_grain,1,ethanol..v.v.,Ethanol,0.7941629955947136,M03,physicochemical,Yeast,physicochemical,exploratory
+F_malt_grain,2,GFS,Sugars,0.7190528634361233,M06,physicochemical,Malt,physicochemical,exploratory
+F_malt_grain,3,bitterness,Iso-alpha acids,0.6679515418502202,M02,physicochemical,Hops,physicochemical,exploratory
+F_malt_grain,4,unfermentables,Unfermentables,0.6549559471365639,M03,physicochemical,Malt,physicochemical,exploratory
+F_malt_grain,5,iron,Iron,0.6034140969162994,M04,physicochemical,Others,physicochemical,exploratory
+F_malt_bread,1,color.EBC.,Color,0.973568281938326,M06,physicochemical,Malt,physicochemical,ok
+F_malt_bread,2,kcalperc,Caloric value,0.9702643171806168,M03,physicochemical,Others,physicochemical,ok
+F_malt_bread,3,pH,pH,0.9458149779735684,M02,physicochemical,Others,physicochemical,ok
+F_malt_bread,4,protein.g.L.,Protein,0.9048458149779736,M06,physicochemical,Others,physicochemical,ok
+F_malt_bread,5,CO2.PSI.,Carbon dioxide,0.8691629955947137,M02,physicochemical,Others,physicochemical,ok
+F_malt_cara,1,color.EBC.,Color,0.9966960352422908,M06,physicochemical,Malt,physicochemical,ok
+F_malt_cara,2,kcalperc,Caloric value,0.9911894273127754,M03,physicochemical,Others,physicochemical,ok
+F_malt_cara,3,protein.g.L.,Protein,0.9801762114537445,M06,physicochemical,Others,physicochemical,ok
+F_malt_cara,4,pH,pH,0.9722466960352424,M02,physicochemical,Others,physicochemical,ok
+F_malt_cara,5,GFS,Sugars,0.9590308370044052,M06,physicochemical,Malt,physicochemical,ok
+F_malt_burn,1,pH,pH,0.9966960352422908,M02,physicochemical,Others,physicochemical,ok
+F_malt_burn,2,color.EBC.,Color,0.9881057268722468,M06,physicochemical,Malt,physicochemical,ok
+F_malt_burn,3,bitterness,Iso-alpha acids,0.9625550660792952,M02,physicochemical,Hops,physicochemical,ok
+F_malt_burn,4,protein.g.L.,Protein,0.9458149779735684,M06,physicochemical,Others,physicochemical,ok
+F_malt_burn,5,kcalperc,Caloric value,0.9253303964757708,M03,physicochemical,Others,physicochemical,ok
+F_hops_all,1,CO2.PSI.,Carbon dioxide,0.9389867841409693,M02,physicochemical,Others,physicochemical,ok
+F_hops_all,2,bitterness,Iso-alpha acids,0.9372246696035242,M02,physicochemical,Hops,physicochemical,ok
+F_hops_all,3,kcalperc,Caloric value,0.9026431718061676,M03,physicochemical,Others,physicochemical,ok
+F_hops_all,4,iron,Iron,0.8180616740088105,M04,physicochemical,Others,physicochemical,ok
+F_hops_all,5,ethanol..v.v.,Ethanol,0.7659691629955947,M03,physicochemical,Yeast,physicochemical,ok
+F_hops_citrus,1,protein.g.L.,Protein,0.846035242290749,M06,physicochemical,Others,physicochemical,ok
+F_hops_citrus,2,color.EBC.,Color,0.8174008810572687,M06,physicochemical,Malt,physicochemical,ok
+F_hops_citrus,3,CO2.PSI.,Carbon dioxide,0.7765418502202643,M02,physicochemical,Others,physicochemical,ok
+F_hops_citrus,4,bitterness,Iso-alpha acids,0.7547356828193833,M02,physicochemical,Hops,physicochemical,ok
+F_hops_citrus,5,iron,Iron,0.7093612334801762,M04,physicochemical,Others,physicochemical,ok
+F_hops_tropical,1,kcalperc,Caloric value,0.845044052863436,M03,physicochemical,Others,physicochemical,ok
+F_hops_tropical,2,GFS,Sugars,0.838546255506608,M06,physicochemical,Malt,physicochemical,ok
+F_hops_tropical,3,bitterness,Iso-alpha acids,0.7772026431718061,M02,physicochemical,Hops,physicochemical,ok
+F_hops_tropical,4,ethanol..v.v.,Ethanol,0.7523127753303964,M03,physicochemical,Yeast,physicochemical,ok
+F_hops_tropical,5,CO2.PSI.,Carbon dioxide,0.6633259911894274,M02,physicochemical,Others,physicochemical,ok
+F_hops_noble,1,bitterness,Iso-alpha acids,0.929955947136564,M02,physicochemical,Hops,physicochemical,ok
+F_hops_noble,2,ethanol..v.v.,Ethanol,0.8460352422907489,M03,physicochemical,Yeast,physicochemical,ok
+F_hops_noble,3,kcalperc,Caloric value,0.8405286343612335,M03,physicochemical,Others,physicochemical,ok
+F_hops_noble,4,iron,Iron,0.8356828193832598,M04,physicochemical,Others,physicochemical,ok
+F_hops_noble,5,CO2.PSI.,Carbon dioxide,0.7911894273127753,M02,physicochemical,Others,physicochemical,ok
+F_hops_woody,1,bitterness,Iso-alpha acids,0.9960352422907488,M02,physicochemical,Hops,physicochemical,ok
+F_hops_woody,2,ethanol..v.v.,Ethanol,0.8570484581497797,M03,physicochemical,Yeast,physicochemical,ok
+F_hops_woody,3,iron,Iron,0.8266519823788545,M04,physicochemical,Others,physicochemical,ok
+F_hops_woody,4,kcalperc,Caloric value,0.8149779735682819,M03,physicochemical,Others,physicochemical,ok
+F_hops_woody,5,pH,pH,0.7429515418502202,M02,physicochemical,Others,physicochemical,ok
+F_esters_all,1,kcalperc,Caloric value,0.9973568281938326,M03,physicochemical,Others,physicochemical,ok
+F_esters_all,2,protein.g.L.,Protein,0.9925110132158592,M06,physicochemical,Others,physicochemical,ok
+F_esters_all,3,GFS,Sugars,0.9251101321585904,M06,physicochemical,Malt,physicochemical,ok
+F_esters_all,4,unfermentables,Unfermentables,0.8394273127753304,M03,physicochemical,Malt,physicochemical,ok
+F_esters_all,5,iron,Iron,0.8214757709251101,M04,physicochemical,Others,physicochemical,ok
+F_esters_ethac,1,kcalperc,Caloric value,0.9863436123348016,M03,physicochemical,Others,physicochemical,ok
+F_esters_ethac,2,ethanol..v.v.,Ethanol,0.8101321585903083,M03,physicochemical,Yeast,physicochemical,ok
+F_esters_ethac,3,protein.g.L.,Protein,0.7814977973568282,M06,physicochemical,Others,physicochemical,ok
+F_esters_ethac,4,color.EBC.,Color,0.7726872246696035,M06,physicochemical,Malt,physicochemical,ok
+F_esters_ethac,5,GFS,Sugars,0.7145374449339208,M06,physicochemical,Malt,physicochemical,ok
+F_esters_isoaa,1,protein.g.L.,Protein,0.9819383259911896,M06,physicochemical,Others,physicochemical,ok
+F_esters_isoaa,2,kcalperc,Caloric value,0.9438325991189428,M03,physicochemical,Others,physicochemical,ok
+F_esters_isoaa,3,GFS,Sugars,0.920704845814978,M06,physicochemical,Malt,physicochemical,ok
+F_esters_isoaa,4,unfermentables,Unfermentables,0.8689427312775329,M03,physicochemical,Malt,physicochemical,ok
+F_esters_isoaa,5,iron,Iron,0.8069383259911894,M04,physicochemical,Others,physicochemical,ok
+F_esters_flower,1,iron,Iron,0.8590308370044053,M04,physicochemical,Others,physicochemical,ok
+F_esters_flower,2,GFS,Sugars,0.7570484581497796,M06,physicochemical,Malt,physicochemical,ok
+F_esters_flower,3,pH,pH,0.7480176211453745,M02,physicochemical,Others,physicochemical,ok
+F_esters_flower,4,bitterness,Iso-alpha acids,0.73568281938326,M02,physicochemical,Hops,physicochemical,ok
+F_esters_flower,5,CO2.PSI.,Carbon dioxide,0.6799559471365639,M02,physicochemical,Others,physicochemical,ok
+F_esters_fruity,1,protein.g.L.,Protein,0.9898678414096916,M06,physicochemical,Others,physicochemical,ok
+F_esters_fruity,2,GFS,Sugars,0.967180616740088,M06,physicochemical,Malt,physicochemical,ok
+F_esters_fruity,3,kcalperc,Caloric value,0.9546255506607928,M03,physicochemical,Others,physicochemical,ok
+F_esters_fruity,4,iron,Iron,0.9138766519823788,M04,physicochemical,Others,physicochemical,ok
+F_esters_fruity,5,bitterness,Iso-alpha acids,0.8655286343612334,M02,physicochemical,Hops,physicochemical,ok
+acidity,1,pH,pH,0.8416299559471366,M02,physicochemical,Others,physicochemical,ok
+acidity,2,iron,Iron,0.8087004405286344,M04,physicochemical,Others,physicochemical,ok
+acidity,3,bitterness,Iso-alpha acids,0.772466960352423,M02,physicochemical,Hops,physicochemical,ok
+acidity,4,kcalperc,Caloric value,0.7682819383259911,M03,physicochemical,Others,physicochemical,ok
+acidity,5,GFS,Sugars,0.667180616740088,M06,physicochemical,Malt,physicochemical,ok
+bitternes,1,bitterness,Iso-alpha acids,0.9964757709251102,M02,physicochemical,Hops,physicochemical,ok
+bitternes,2,ethanol..v.v.,Ethanol,0.8822687224669602,M03,physicochemical,Yeast,physicochemical,ok
+bitternes,3,CO2.PSI.,Carbon dioxide,0.8776431718061674,M02,physicochemical,Others,physicochemical,ok
+bitternes,4,iron,Iron,0.8359030837004406,M04,physicochemical,Others,physicochemical,ok
+bitternes,5,kcalperc,Caloric value,0.8346916299559471,M03,physicochemical,Others,physicochemical,ok
+sweetness,1,GFS,Sugars,0.9975770925110132,M06,physicochemical,Malt,physicochemical,ok
+sweetness,2,protein.g.L.,Protein,0.9872246696035242,M06,physicochemical,Others,physicochemical,ok
+sweetness,3,iron,Iron,0.974669603524229,M04,physicochemical,Others,physicochemical,ok
+sweetness,4,kcalperc,Caloric value,0.918942731277533,M03,physicochemical,Others,physicochemical,ok
+sweetness,5,color.EBC.,Color,0.7876651982378853,M06,physicochemical,Malt,physicochemical,ok
+X4vg,1,betaglucan.mg.L.,Betaglucan,0.7981277533039648,M03,physicochemical,Malt,physicochemical,ok
+X4vg,2,bitterness,Iso-alpha acids,0.7527533039647578,M02,physicochemical,Hops,physicochemical,ok
+X4vg,3,CO2.PSI.,Carbon dioxide,0.7483480176211453,M02,physicochemical,Others,physicochemical,ok
+X4vg,4,iron,Iron,0.6954845814977972,M04,physicochemical,Others,physicochemical,ok
+X4vg,5,protein.g.L.,Protein,0.6712555066079295,M06,physicochemical,Others,physicochemical,ok
+diacetyl,1,GFS,Sugars,0.9427312775330396,M06,physicochemical,Malt,physicochemical,ok
+diacetyl,2,color.EBC.,Color,0.8029735682819383,M06,physicochemical,Malt,physicochemical,ok
+diacetyl,3,protein.g.L.,Protein,0.7758810572687225,M06,physicochemical,Others,physicochemical,ok
+diacetyl,4,iron,Iron,0.7666299559471367,M04,physicochemical,Others,physicochemical,ok
+diacetyl,5,pH,pH,0.7509911894273129,M02,physicochemical,Others,physicochemical,ok
+dms,1,protein.g.L.,Protein,0.8444933920704847,M06,physicochemical,Others,physicochemical,ok
+dms,2,color.EBC.,Color,0.8427312775330397,M06,physicochemical,Malt,physicochemical,ok
+dms,3,unfermentables,Unfermentables,0.740748898678414,M03,physicochemical,Malt,physicochemical,ok
+dms,4,kcalperc,Caloric value,0.7372246696035243,M03,physicochemical,Others,physicochemical,ok
+dms,5,GFS,Sugars,0.7024229074889867,M06,physicochemical,Malt,physicochemical,ok
+metallic,1,iron,Iron,0.8737885462555066,M04,physicochemical,Others,physicochemical,ok
+metallic,2,GFS,Sugars,0.7911894273127753,M06,physicochemical,Malt,physicochemical,ok
+metallic,3,CO2.PSI.,Carbon dioxide,0.7465859030837003,M02,physicochemical,Others,physicochemical,ok
+metallic,4,betaglucan.mg.L.,Betaglucan,0.7448237885462555,M03,physicochemical,Malt,physicochemical,ok
+metallic,5,protein.g.L.,Protein,0.6122246696035243,M06,physicochemical,Others,physicochemical,ok
+stale_hops,1,GFS,Sugars,0.8079295154185022,M06,physicochemical,Malt,physicochemical,exploratory
+stale_hops,2,iron,Iron,0.6345814977973567,M04,physicochemical,Others,physicochemical,exploratory
+stale_hops,3,bitterness,Iso-alpha acids,0.6147577092511013,M02,physicochemical,Hops,physicochemical,exploratory
+stale_hops,4,protein.g.L.,Protein,0.5964757709251102,M06,physicochemical,Others,physicochemical,exploratory
+stale_hops,5,pH,pH,0.5911894273127754,M02,physicochemical,Others,physicochemical,exploratory
+t2n,1,kcalperc,Caloric value,0.8685022026431718,M03,physicochemical,Others,physicochemical,ok
+t2n,2,protein.g.L.,Protein,0.7988986784140969,M06,physicochemical,Others,physicochemical,ok
+t2n,3,pH,pH,0.7187224669603525,M02,physicochemical,Others,physicochemical,ok
+t2n,4,ethanol..v.v.,Ethanol,0.6874449339207048,M03,physicochemical,Yeast,physicochemical,ok
+t2n,5,bitterness,Iso-alpha acids,0.6808370044052863,M02,physicochemical,Hops,physicochemical,ok
+orange,1,color.EBC.,Color,0.7446035242290748,M06,physicochemical,Malt,physicochemical,exploratory
+orange,2,unfermentables,Unfermentables,0.7181718061674007,M03,physicochemical,Malt,physicochemical,exploratory
+orange,3,bitterness,Iso-alpha acids,0.71431718061674,M02,physicochemical,Hops,physicochemical,exploratory
+orange,4,CO2.PSI.,Carbon dioxide,0.7024229074889867,M02,physicochemical,Others,physicochemical,exploratory
+orange,5,kcalperc,Caloric value,0.6848017621145375,M03,physicochemical,Others,physicochemical,exploratory
+coriander,1,GFS,Sugars,0.7450440528634361,M06,physicochemical,Malt,physicochemical,exploratory
+coriander,2,pH,pH,0.7254405286343613,M02,physicochemical,Others,physicochemical,exploratory
+coriander,3,kcalperc,Caloric value,0.6915198237885463,M03,physicochemical,Others,physicochemical,exploratory
+coriander,4,bitterness,Iso-alpha acids,0.6800660792951543,M02,physicochemical,Hops,physicochemical,exploratory
+coriander,5,CO2.PSI.,Carbon dioxide,0.6677312775330396,M02,physicochemical,Others,physicochemical,exploratory
+clove,1,protein.g.L.,Protein,0.8045154185022027,M06,physicochemical,Others,physicochemical,exploratory
+clove,2,bitterness,Iso-alpha acids,0.7802863436123347,M02,physicochemical,Hops,physicochemical,exploratory
+clove,3,ethanol..v.v.,Ethanol,0.7767621145374449,M03,physicochemical,Yeast,physicochemical,exploratory
+clove,4,pH,pH,0.7157488986784141,M02,physicochemical,Others,physicochemical,exploratory
+clove,5,GFS,Sugars,0.7047356828193833,M06,physicochemical,Malt,physicochemical,exploratory
+lactic,1,pH,pH,0.8436123348017621,M02,physicochemical,Others,physicochemical,ok
+lactic,2,bitterness,Iso-alpha acids,0.8202643171806167,M02,physicochemical,Hops,physicochemical,ok
+lactic,3,iron,Iron,0.7267621145374449,M04,physicochemical,Others,physicochemical,ok
+lactic,4,unfermentables,Unfermentables,0.7015418502202643,M03,physicochemical,Malt,physicochemical,ok
+lactic,5,CO2.PSI.,Carbon dioxide,0.6777533039647576,M02,physicochemical,Others,physicochemical,ok
+acetic,1,pH,pH,0.8334801762114538,M02,physicochemical,Others,physicochemical,ok
+acetic,2,bitterness,Iso-alpha acids,0.7843612334801762,M02,physicochemical,Hops,physicochemical,ok
+acetic,3,CO2.PSI.,Carbon dioxide,0.7101321585903082,M02,physicochemical,Others,physicochemical,ok
+acetic,4,iron,Iron,0.7094713656387663,M04,physicochemical,Others,physicochemical,ok
+acetic,5,protein.g.L.,Protein,0.7050660792951541,M06,physicochemical,Others,physicochemical,ok
+barnyard,1,GFS,Sugars,0.8229074889867841,M06,physicochemical,Malt,physicochemical,exploratory
+barnyard,2,pH,pH,0.6958149779735682,M02,physicochemical,Others,physicochemical,exploratory
+barnyard,3,protein.g.L.,Protein,0.6356828193832598,M06,physicochemical,Others,physicochemical,exploratory
+barnyard,4,bitterness,Iso-alpha acids,0.6156387665198239,M02,physicochemical,Hops,physicochemical,exploratory
+barnyard,5,unfermentables,Unfermentables,0.6147577092511013,M03,physicochemical,Malt,physicochemical,exploratory
+alcohol,1,kcalperc,Caloric value,0.9947136563876652,M03,physicochemical,Others,physicochemical,ok
+alcohol,2,ethanol..v.v.,Ethanol,0.9830396475770924,M03,physicochemical,Yeast,physicochemical,ok
+alcohol,3,CO2.PSI.,Carbon dioxide,0.9405286343612334,M02,physicochemical,Others,physicochemical,ok
+alcohol,4,bitterness,Iso-alpha acids,0.8113436123348018,M02,physicochemical,Hops,physicochemical,ok
+alcohol,5,color.EBC.,Color,0.7890969162995596,M06,physicochemical,Malt,physicochemical,ok
+aftertaste,1,ethanol..v.v.,Ethanol,0.988546255506608,M03,physicochemical,Yeast,physicochemical,ok
+aftertaste,2,kcalperc,Caloric value,0.9715859030837004,M03,physicochemical,Others,physicochemical,ok
+aftertaste,3,bitterness,Iso-alpha acids,0.9482378854625552,M02,physicochemical,Hops,physicochemical,ok
+aftertaste,4,color.EBC.,Color,0.8461453744493391,M06,physicochemical,Malt,physicochemical,ok
+aftertaste,5,protein.g.L.,Protein,0.8440528634361233,M06,physicochemical,Others,physicochemical,ok
+body,1,kcalperc,Caloric value,0.9947136563876652,M03,physicochemical,Others,physicochemical,ok
+body,2,ethanol..v.v.,Ethanol,0.9709251101321588,M03,physicochemical,Yeast,physicochemical,ok
+body,3,color.EBC.,Color,0.9612334801762116,M06,physicochemical,Malt,physicochemical,ok
+body,4,protein.g.L.,Protein,0.9112334801762114,M06,physicochemical,Others,physicochemical,ok
+body,5,GFS,Sugars,0.8096916299559471,M06,physicochemical,Malt,physicochemical,ok
+co2,1,CO2.PSI.,Carbon dioxide,0.9491189427312776,M02,physicochemical,Others,physicochemical,ok
+co2,2,kcalperc,Caloric value,0.9222466960352425,M03,physicochemical,Others,physicochemical,ok
+co2,3,ethanol..v.v.,Ethanol,0.8472466960352423,M03,physicochemical,Yeast,physicochemical,ok
+co2,4,pH,pH,0.7029735682819384,M02,physicochemical,Others,physicochemical,ok
+co2,5,GFS,Sugars,0.6798458149779736,M06,physicochemical,Malt,physicochemical,ok
+overall,1,unfermentables,Unfermentables,0.8742290748898678,M03,physicochemical,Malt,physicochemical,ok
+overall,2,kcalperc,Caloric value,0.8730176211453745,M03,physicochemical,Others,physicochemical,ok
+overall,3,ethanol..v.v.,Ethanol,0.7954845814977973,M03,physicochemical,Yeast,physicochemical,ok
+overall,4,CO2.PSI.,Carbon dioxide,0.7897577092511013,M02,physicochemical,Others,physicochemical,ok
+overall,5,color.EBC.,Color,0.6752202643171805,M06,physicochemical,Malt,physicochemical,ok
