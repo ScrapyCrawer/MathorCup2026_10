@@ -1,0 +1,3 @@
+﻿graph,param,n_edges,avg_degree,n_components,n_isolates
+threshold,tau=0.4853,681,6.0,49,44
+knn,k=8,1336,11.77092511013216,1,0

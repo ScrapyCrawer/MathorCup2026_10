@@ -1,0 +1,10 @@
+﻿module,size,n_edges,mean_weighted_degree,top_nodes,top_origins,top_classes
+M01,37,153,4.659162598161711,"α-terpinyl isobutanoate; Z,E-farnesol; E-nerolidol; N-dodecanol; Tobacarol",Hops(18); Yeast(9); Spices(6),alcohol(13); ester(10); terpene(6)
+M02,36,169,6.703360583236005,Epicubenol; Nerol oxide; α-calacorene; Allo-aromadendrene epoxide; α-muurolol,Hops(24); Yeast(5); Spices(4),alcohol(14); terpene(8); ester(6)
+M03,28,136,5.260338255793208,Ethanol; Caloric value; Isoamyl acetate; Ethyl acetate; Isoamyl alcohol,Yeast(21); Malt(4); Others(1),ester(9); alcohol(6); sulfur(5)
+M04,25,102,5.644814748106985,Ethyl phenylacetate; Prenyl isobutyrate; Neryl formate; Perillyl acetate; Ethyl 5-methylhexanoate,Yeast(6); Hops(6); Wild flora(5),ester(11); phenol(3); acid(2)
+M05,24,109,5.053775450622142,Terpinen-4-ol; Isoborneol; Ethyl linalool; Terpinolene; Alpha-terpineol,Hops(16); Spices(3); Yeast(2),alcohol(10); terpene(6); aldehyde(2)
+M06,22,75,4.2752533360893,Ethyl furoate; 2-acetylfuran; 2-acetylpyrrole; Protein; Benzyl alcohol,Malt(9); Yeast(6); Others(3),ester(7); physicochemical(3); aldehyde(3)
+M07,20,101,8.205226881563407,"Isopentyl hexanoate; Pentyl octanoate; 2-methylbutyl octanoate; Ethyl tetradecanoate; 1,2-dihydro-8-hydroxy-2E-linalool",Yeast(12); Hops(5); Spices(2),ester(15); alcohol(3); aldehyde(1)
+M08,19,62,4.364357481482065,E-2-nonenal; 2-methyl-1-butanol; Isopentyl formate; Diacetyl; 1-propanol,Yeast(8); Hops(4); Spices(3),aldehyde(5); alcohol(4); terpene(4)
+M09,16,58,6.121701510157511,O-cresol; 3-furanmethanol; 4-methyl-1-pentanol; 3-methyl-2-hexanol; N-heptanol,Yeast(9); Others(3); Malt(2),alcohol(9); ester(4); other(1)

@@ -1,0 +1,161 @@
+{
+ "k": 8,
+ "n_nodes": 227,
+ "n_edges": 1336,
+ "avg_degree": 11.77092511013216,
+ "n_components": 1,
+ "n_isolates": 0,
+ "modularity": 0.6349404242403974,
+ "n_modules": 9,
+ "null_mean": 0.25514020525144415,
+ "null_sd": 0.00539490224048253,
+ "null_p": 0.009900990099009901,
+ "top_hubs": [
+  {
+   "node": "Isopentyl hexanoate",
+   "module": "M07",
+   "weighted_degree": 14.146710678277323
+  },
+  {
+   "node": "Epicubenol",
+   "module": "M02",
+   "weighted_degree": 14.054832497646615
+  },
+  {
+   "node": "Nerol oxide",
+   "module": "M02",
+   "weighted_degree": 13.892432086923845
+  },
+  {
+   "node": "Pentyl octanoate",
+   "module": "M07",
+   "weighted_degree": 13.856071023812472
+  },
+  {
+   "node": "Ethyl phenylacetate",
+   "module": "M04",
+   "weighted_degree": 13.41761223143144
+  },
+  {
+   "node": "2-methylbutyl octanoate",
+   "module": "M07",
+   "weighted_degree": 12.819890002122115
+  },
+  {
+   "node": "O-cresol",
+   "module": "M09",
+   "weighted_degree": 12.71703839601775
+  },
+  {
+   "node": "α-calacorene",
+   "module": "M02",
+   "weighted_degree": 11.637596274372369
+  },
+  {
+   "node": "Ethanol",
+   "module": "M03",
+   "weighted_degree": 11.577799206066702
+  },
+  {
+   "node": "Ethyl tetradecanoate",
+   "module": "M07",
+   "weighted_degree": 11.523259986686716
+  }
+ ],
+ "top_module_sensory": [
+  {
+   "module": "M03",
+   "dimension": "alcohol",
+   "rho": 0.7458835957666072,
+   "fdr": 5.21667256175412e-43
+  },
+  {
+   "module": "M03",
+   "dimension": "body",
+   "rho": 0.619470858226041,
+   "fdr": 1.5561902839030798e-25
+  },
+  {
+   "module": "M09",
+   "dimension": "alcohol",
+   "rho": -0.5311837169013796,
+   "fdr": 1.9885120607177242e-17
+  },
+  {
+   "module": "M03",
+   "dimension": "co2",
+   "rho": 0.49296327400832396,
+   "fdr": 1.1596847117398777e-14
+  },
+  {
+   "module": "M09",
+   "dimension": "body",
+   "rho": -0.4859594738729008,
+   "fdr": 2.8774375503533754e-14
+  },
+  {
+   "module": "M03",
+   "dimension": "bitternes",
+   "rho": 0.4788674577070584,
+   "fdr": 7.349707694387087e-14
+  },
+  {
+   "module": "M04",
+   "dimension": "lactic",
+   "rho": 0.4693736663558571,
+   "fdr": 2.711044543115567e-13
+  },
+  {
+   "module": "M04",
+   "dimension": "acidity",
+   "rho": 0.447556129435446,
+   "fdr": 5.746376087199889e-12
+  },
+  {
+   "module": "M03",
+   "dimension": "F_esters_ethac",
+   "rho": 0.4391860950758371,
+   "fdr": 1.635453627769288e-11
+  },
+  {
+   "module": "M03",
+   "dimension": "F_malt_all",
+   "rho": 0.42032867866510226,
+   "fdr": 1.8068054783591125e-10
+  }
+ ],
+ "k_sensitivity": [
+  {
+   "k": 6,
+   "n_edges": 1018,
+   "avg_degree": 8.969162995594713,
+   "modularity": 0.6705812052472264,
+   "n_modules": 9,
+   "ari_vs_base": 0.7408268419583516
+  },
+  {
+   "k": 8,
+   "n_edges": 1336,
+   "avg_degree": 11.77092511013216,
+   "modularity": 0.6349404242403974,
+   "n_modules": 9,
+   "ari_vs_base": 1.0
+  },
+  {
+   "k": 10,
+   "n_edges": 1661,
+   "avg_degree": 14.634361233480176,
+   "modularity": 0.5975875662004826,
+   "n_modules": 9,
+   "ari_vs_base": 0.7151692732205216
+  },
+  {
+   "k": 12,
+   "n_edges": 1946,
+   "avg_degree": 17.145374449339208,
+   "modularity": 0.5696979958768436,
+   "n_modules": 8,
+   "ari_vs_base": 0.6386511451219348
+  }
+ ]
+}
