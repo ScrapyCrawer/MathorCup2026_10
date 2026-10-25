@@ -2,7 +2,7 @@
 
 ## 当前进度
 
-已完成 **共表达图与模块分析**、**六通道逐维重要性**、**Top-3 融合与 bootstrap 稳定性**；下一步做化学合理性与阈值核查。
+已完成 **共表达图与模块分析**、**六通道逐维重要性**、**Top-3 融合与 bootstrap 稳定性**、**化学合理性与外部验证**。Q2 的五个主体步骤 + SHAP 可解释性补充全部完成。
 
 | 步骤 | 文件 | 状态 |
 |---|---|---|
@@ -10,7 +10,8 @@
 | 模块、中心性、模块-感官、富集、k 敏感性 | `src/q2/02_graph.ipynb` | 已完成 |
 | 逐维重要性（六通道） | `src/q2/03_importance.ipynb` | 已完成 |
 | Top-3 融合、bootstrap、Jaccard | `src/q2/04_stability.ipynb` | 已完成 |
-| 化学合理性、阈值核查、外部验证 | `src/q2/05_rationality.ipynb` | 待做 |
+| 化学合理性、阈值核查、外部验证 | `src/q2/05_rationality.ipynb` | 已完成 |
+| SHAP 可解释性（shap 包原生图） | `src/q2/06_shap_pkg.ipynb` | 已完成 |
 
 ## 数据流
 
@@ -28,8 +29,28 @@
                           04_stability.ipynb → 最终 Top-3 + bootstrap 频率 + Jaccard
                                               │
                                               ↓
-                          05_rationality.ipynb → 化学解释 + 阈值核查
+                          05_rationality.ipynb → 化学解释 + 阈值核查 + 外部验证
+                                              │
+                                              ↓
+                          06_shap_pkg.ipynb → shap 包原生 Beeswarm + Bar
 ```
+
+## 关键结论（SHAP 可解释性）
+
+- 图 16 `alcohol` 原生 SHAP 前几名：Ethanol、Caloric value、Carbon dioxide、Ethyl octanoate、Acetaldehyde；`Ethanol` 的 mean|SHAP| 约 0.21，远高于其他特征。
+- 图 17 `A_hops_citrus` 原生 SHAP 前几名：Protein、Carbon dioxide、Citronellol、E-dihydro-apofarnesal、Linalool；Protein/CO₂ 是模型用的理化协变量，不是 Top-3 化合物候选。
+- 图 18 `X4vg` 原生 SHAP 前几名：Terpinyl acetate、4-vinylguaiacol、Isoamyl lactate；4-vinylguaiacol 方向为正，和 05 的 `strong` 一致。
+- 原生图使用全部 231 个特征，所以理化协变量会进入前几名；Top-3 化合物提名仍以 05 的 216 个单体化合物为准。
+
+## 关键结论（化学合理性）
+
+- **证据等级**（本文规则）：`strong 24`、`moderate 32`、`weak 41`、`insufficient 53`（150 条）。
+- **缺陷维度**：`X4vg` 的 4-vinylguaiacol 为 `strong`（ρ=0.473，7.2% 样本超阈值）；`dms`、`diacetyl`、`t2n`、`stale_hops` 的最终 Top-3 未命中已知标志物，全部标 `insufficient`。这不是代码错误：这四个感官标签与对应化合物的 Spearman 只有 0.09、−0.10、−0.15、−0.03。
+- **阈值核查**：DMS 有 62.4% 样本超阈值，但感官 `dms` 标签与 DMS 的相关性很弱；`diacetyl` 只有 0.8% 超阈值；`stale_hops` 的 alpha-humulene 0% 超阈值（且其 `ug/L (assumed)` 单位本身不确定）。`t2n` 在 8.xlsx 中没有阈值。
+- **6.csv 符号一致性**：150 条中 124 条可映射，符号一致率 100%。但 6.csv 与 1.csv 同源，这更像“内部一致性”而不是独立验证，论文里要写清楚。
+- **5.csv 感官一致性**：17 对 |ρ|≥0.7 的高相关维度，Top-3 Jaccard 平均 0.488，范围 0.2–1.0；`A_hops_all` 与 `F_hops_all` 为 1.0，`A_esters_all` 与 `F_esters_all` 只有 0.2。
+- **8.xlsx 外部重要性**：本文跨维平均重要性与 GBM-MDI 的 Spearman 为 0.373、与 GBM-SHAP 为 0.385，Top-20 重合 Jaccard 均 0.25。全局重要性与逐维 Top-3 只有弱到中等一致（p≈1e-9），不能互相替代。
+- **7.csv 消费者支持**：`A_hops_all`–Hoppy ρ=0.433、`A_hops_citrus`–Fruity ρ=0.411、`A_malt` 系列与 Sour/Alcoholic/Spices 等有显著关联；这是标签层面的外部支持，不是化合物层面的验证。
 
 ## 关键结论（Top-3 稳定性）
 
@@ -62,15 +83,16 @@
 
 ## 文件索引
 
-- 图：`output/q2/figure/f01`–`f12`，逐图说明见 `output/q2/figure/README.md`
-- 表：`output/q2/table/t01`–`t24`，逐表说明见 `output/q2/table/README.md`
+- 图：`output/q2/figure/f01`–`f18`，逐图说明见 `output/q2/figure/README.md`
+- 表：`output/q2/table/t01`–`t32`，逐表说明见 `output/q2/table/README.md`
 - 中间结果：`data/processed/q2/`
   - `node_metadata.csv`、`graph_edges.csv`、`graph_nodes.csv`、`graph_modules.csv`
   - `module_sensory.csv`、`module_enrichment_origin.csv`、`module_enrichment_class.csv`
   - `graph_null_modularity.csv`、`knn_sensitivity.csv`、`graph_summary.json`
   - `importance_*.csv`、`importance_scores.csv`、`importance_consensus.csv`、`top10_preliminary.csv`
   - `bootstrap_frequency.csv`、`final_top3.csv`、`method_jaccard*.csv`、`rule_sensitivity.csv`、`stability_summary.csv`、`defect_check.csv`
-- 核心代码：`src/q2/q2_graph.py`、`src/q2/q2_importance.py`、`src/q2/q2_stability.py`
+  - `threshold_check.csv`、`final_top3_rationality.csv`、`rationality_summary.csv`、`external_importance*.csv`、`six_csv_sign.csv`、`sensory_consistency.csv`、`consumer_support.csv`、`shap_pkg_top_features.csv`
+- 核心代码：`src/q2/q2_graph.py`、`src/q2/q2_importance.py`、`src/q2/q2_stability.py`、`src/q2/q2_rationality.py`
 
 ## 口径与限制
 
@@ -78,4 +100,4 @@
 - 题面说 2.csv 是 Pearson，实测是 Spearman；按实测处理。
 - 2.csv 是固定矩阵，样本 bootstrap 不会重采样它；图结构的稳定性用零分布 + k 敏感性论证，样本 bootstrap 留给下一步的模型通道。
 - 模块的化学类别是按名称规则粗分，`other` 和 `Unknown` 不做强行解释。
-- 下一步 Top-3 提名时，4 个 `Total ...` 汇总节点、缺失指示变量和 11 个理化指标不进入主候选池；若同一模块内两个候选 `|ρ|>0.9`，才做去冗余。
+- Top-3 提名时，4 个 `Total ...` 汇总节点、缺失指示变量和 11 个理化指标不进入主候选池；若同一模块内两个候选 `|ρ|>0.9`，才做去冗余。

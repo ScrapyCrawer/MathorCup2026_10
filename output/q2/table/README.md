@@ -1,6 +1,6 @@
 # Q2 表目录
 
-本目录的表由 `src/q2/01_preprocess.ipynb`、`02_graph.ipynb`、`03_importance.ipynb` 和 `04_stability.ipynb` 生成，统一 UTF-8 with BOM，便于 Excel 直接打开。
+本目录的表由 `src/q2/01_preprocess.ipynb`、`02_graph.ipynb`、`03_importance.ipynb`、`04_stability.ipynb`、`05_rationality.ipynb` 和 `06_shap_pkg.ipynb` 生成，统一 UTF-8 with BOM，便于 Excel 直接打开。
 
 | 编号 | 文件 | 内容 | 关键列 | 结论/用途 | 来源 |
 |---|---|---|---|---|---|
@@ -21,7 +21,6 @@
 | 表 15 | `t15_top10_preliminary.csv` | 六通道融合后的初步 Top-10 | dimension、rank、feature、node、score、module、chemical_class、origin、feature_type、gate | 只在 216 个单体化合物中提名；最终 Top-3 在 `04_stability.ipynb` 产生 | `03_importance.ipynb` |
 | 表 16 | `t16_top_physicochemical.csv` | 理化指标的融合 Top-5 | dimension、rank、feature、node、score、module、chemical_class、origin、feature_type、gate | 辅助解释：pH、色度、苦度、CO₂、糖度等；不进入主 Top-3 | `03_importance.ipynb` |
 | 表 17 | `t17_enet_params.csv` | ElasticNet 每维超参数 | dimension、alpha、l1_ratio、n_nonzero | 非零系数中位数 39；`F_esters_flower` 全零，该维按探索性处理 | `03_importance.ipynb` |
-
 | 表 18 | `t18_final_top3.csv` | 最终 Top-3（50 维 × 3） | dimension、rank、feature、node、module、chemical_class、origin、feature_type、final_score、fused_score、boot_freq、stability、raw_rank、gate | 主结果；final_score=0.6×融合+0.4×bootstrap 频率；稳定性高 72/中 58/低 20 | `04_stability.ipynb` |
 | 表 19 | `t19_bootstrap_frequency.csv` | 每个化合物、每个维度的 Top-3 入选频率 | 216 行 × 50 列（+feature 列） | 200 次 bootstrap 的频率；每维频率和为 3 | `04_stability.ipynb` |
 | 表 20 | `t20_method_jaccard.csv` | 六通道两两 Top-3 Jaccard 汇总 | channel_a、channel_b、mean_jaccard、n_dim | 0.08–0.39；单通道 Top-3 不稳，必须融合 | `04_stability.ipynb` |
@@ -29,6 +28,14 @@
 | 表 22 | `t22_rule_sensitivity.csv` | 三种 Top-3 规则的逐维 Jaccard | dimension、rule_a、rule_b、jaccard | 0.6/0.4 vs 纯频率 0.950；vs 纯融合 0.850；纯融合 vs 纯频率 0.814 | `04_stability.ipynb` |
 | 表 23 | `t23_stability_summary.csv` | 每维 Top-3 的平均频率与高/中/低计数 | dimension、mean_freq、n_high、n_medium、n_low、gate | `F_esters_ethac` 0.933、`alcohol` 0.875 最稳；`F_esters_flower` 0.430、`dms` 0.458 最弱 | `04_stability.ipynb` |
 | 表 24 | `t24_defect_check.csv` | 已知“化合物—缺陷维度”对应关系核查 | dimension、compound、rho_label、in_top3、top3_rank、final_rank、boot_freq | 只有 `X4vg` 命中 4-vinylguaiacol；`dms`/`diacetyl`/`t2n`/`stale_hops` 未命中，05 要标注化学证据不足 | `04_stability.ipynb` |
+| 表 25 | `t25_final_top3_rationality.csv` | 最终 Top-3 的化学注释与证据等级 | dimension、rank、feature、node、module、chemical_class、origin、final_score、boot_freq、stability、gate、rho_label、rho6_csv、sign_agree_6csv、threshold_median、threshold_unit、obs_unit、obs_median、obs_p95、obs_max、exceed_rate、comparable、unit_note、known_marker、marker_match、support、rationale | 150 条；strong 24/ moderate 32/ weak 41/ insufficient 53 | `05_rationality.ipynb` |
+| 表 26 | `t26_rationality_summary.csv` | 每维证据等级计数与消费者支持 | dimension、n_strong、n_moderate、n_weak、n_insufficient、n_threshold、n_known、category、rho、q_value | 用于看哪些维度化学证据强/弱 | `05_rationality.ipynb` |
+| 表 27 | `t27_external_importance.csv` | 8.xlsx MDI/SHAP 外部重要性一致性 | reference、n、spearman、p、top20_overlap | MDI 0.373、SHAP 0.385；Top-20 重合均 0.25 | `05_rationality.ipynb` |
+| 表 28 | `t28_external_importance_detail.csv` | 227 个化合物的本文/ MDI/ SHAP 重要性 | feature、ours、mdi、shap | 用于画图 14 和复核 | `05_rationality.ipynb` |
+| 表 29 | `t29_six_csv_sign.csv` | 最终 Top-3 的 6.csv 符号一致性 | dimension、rank、feature、node、rho_label、rho6_csv、sign_agree_6csv | 124 条可映射，符号一致率 100%；但 6.csv 与 1.csv 同源，不算独立验证 | `05_rationality.ipynb` |
+| 表 30 | `t30_sensory_consistency.csv` | 5.csv 高相关维度对的 Top-3 Jaccard | dimension_a、dimension_b、rho_sensory、jaccard_top3 | 17 对，平均 0.488，范围 0.2–1.0 | `05_rationality.ipynb` |
+| 表 31 | `t31_consumer_support.csv` | 7.csv 消费者描述符支持 | dimension、category、rho、q_value | 标签层外部支持，不是化合物验证 | `05_rationality.ipynb` |
+| 表 32 | `t32_shap_pkg_top_features.csv` | shap 包原生图的 3 维 Top-14 特征 | dimension、rank、feature、node、mean_abs_shap、shap_value_corr、direction | alcohol 前三是 Ethanol/Caloric value/CO₂；A_hops_citrus 前三是 Protein/CO₂/Citronellol；X4vg 前三是 Terpinyl acetate/4VG/Isoamyl lactate | `06_shap_pkg.ipynb` |
 
 ## 口径提醒
 

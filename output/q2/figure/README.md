@@ -1,6 +1,6 @@
 # Q2 图目录
 
-本目录的图由 `src/q2/02_graph.ipynb`、`03_importance.ipynb` 和 `04_stability.ipynb` 生成，300 dpi PNG + SVG；标题统一放在图下方，使用名词短语。
+本目录的图由 `src/q2/02_graph.ipynb`、`03_importance.ipynb`、`04_stability.ipynb`、`05_rationality.ipynb` 和 `06_shap_pkg.ipynb` 生成，300 dpi PNG + SVG；标题统一放在图下方，使用名词短语。
 
 | 编号 | 文件 | 图题 | 内容 | 结论 | 来源 |
 |---|---|---|---|---|---|
@@ -13,10 +13,15 @@
 | 图 7 | `f07_global_importance_heatmap.png` | 跨维度共识最高的 20 个化合物 | 50 个感官维度 × 跨通道共识最高的 20 个化合物；值为六通道加权百分位 | 乙醇、乙酸乙酯、乙酸异戊酯、里那醇、香叶醇等在多维上靠前；用于看“通用”关键化合物，不替代逐维 Top-3 | `03_importance.ipynb` 第 6 节 |
 | 图 8 | `f08_channel_agreement.png` | 六条重要性通道的一致性 | 6×6 平均 Spearman 热图；对角为 1 | XGB-gain 与 XGB-SHAP 为 0.70；线性/稀疏/先验/单变量之间 0.06–0.31，说明单通道不稳，融合是必要的 | `03_importance.ipynb` 第 6 节 |
 | 图 9 | `f09_predictability.png` | 50 个感官维度的可信度 | Q1 PLS2 的逐维 Spearman；蓝色 `ok`，红色 `exploratory`；虚线 0.2 | alcohol、bitternes、body 最高；coriander、clove、A_esters_flower 等 9 维证据较弱 | `03_importance.ipynb` 第 6 节 |
-
 | 图 10 | `f10_method_jaccard_top3.png` | 六条通道 Top-3 集合一致性 | 6×6 平均 Top-3 Jaccard 热图 | 两两 0.08–0.39；单通道 Top-3 分歧大，融合+稳定性是必要的 | `04_stability.ipynb` 第 6 节 |
 | 图 11 | `f11_rule_sensitivity.png` | 三种 Top-3 规则的敏感性 | 0.6/0.4、纯融合、纯频率三套规则的 Top-3 Jaccard | 0.6/0.4 vs 纯频率 0.95、vs 纯融合 0.85、纯融合 vs 纯频率 0.81；主结果接近频率优先 | `04_stability.ipynb` 第 6 节 |
 | 图 12 | `f12_stability_summary.png` | 50 个感官维度的 Top-3 稳定性 | 每维最终 Top-3 的平均 bootstrap 频率；蓝≥0.7、橙 0.4–0.7、红<0.4 | `F_esters_ethac`、`alcohol`、`bitternes` 最稳；`dms`、`F_esters_flower` 最弱 | `04_stability.ipynb` 第 6 节 |
+| 图 13 | `f13_support_heatmap.png` | 最终 Top-3 的化学证据等级 | 50 维 × 3 名；颜色=strong/moderate/weak/insufficient | 强证据集中在酒花萜醇、酯类、乳酸/乙酸等；dms/diacetyl/t2n/stale_hops 多为 insufficient | `05_rationality.ipynb` 第 8 节 |
+| 图 14 | `f14_external_importance.png` | 本文与 8.xlsx 全局重要性的秩相关 | 两个面板：本文跨维平均排名 vs MDI/SHAP 排名 | Spearman 0.373/0.385（p≈1e-9）；点云弥散，但十分位中位数上升；Top-20 Jaccard 0.25，只能算弱到中等一致 | `05_rationality.ipynb` 第 8 节 |
+| 图 15 | `f15_threshold_exceedance.png` | 缺陷标志物的阈值超限率 | DMS/X4VG/Diacetyl/Stale hops 的超阈值样本比例；括号内为最终排名 | DMS 62.4%（排名 25）、X4VG 7.2%（排名 1）、Diacetyl 0.8%（排名 75）、Stale hops 0%（排名 39）；t2n 无阈值 | `05_rationality.ipynb` 第 8 节 |
+| 图 16 | `f16_shap_pkg_alcohol.png` | `alcohol` 的 SHAP 原生图 | `shap` 包 `beeswarm + bar`；模型全部 231 个特征中的 Top-14 | Ethanol、Caloric value、Carbon dioxide、Ethyl octanoate、Acetaldehyde；原生图包含理化协变量 | `06_shap_pkg.ipynb` |
+| 图 17 | `f17_shap_pkg_hops_citrus.png` | `A_hops_citrus` 的 SHAP 原生图 | 同上；全部特征 Top-14 | Protein、Carbon dioxide、Citronellol、Linalool；Protein/CO₂ 是模型协变量，不是 Top-3 化合物候选 | `06_shap_pkg.ipynb` |
+| 图 18 | `f18_shap_pkg_x4vg.png` | `X4vg` 的 SHAP 原生图 | 同上；全部特征 Top-14 | Terpinyl acetate、4-vinylguaiacol、Isoamyl lactate；4VG 方向为正 | `06_shap_pkg.ipynb` |
 
 ## 读图提醒
 

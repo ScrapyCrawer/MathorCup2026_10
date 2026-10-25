@@ -1,0 +1,43 @@
+﻿dimension,rank,feature,node,mean_abs_shap,shap_value_corr,direction
+alcohol,1,ethanol..v.v.,Ethanol,0.2097630202770233,0.9911514755887024,positive
+alcohol,2,kcalperc,Caloric value,0.0940964221954345,0.8989109953042741,positive
+alcohol,3,CO2.PSI.,Carbon dioxide,0.0578385777771472,0.8274685037764268,positive
+alcohol,4,ethyl_octanoate,Ethyl octanoate,0.054560050368309,0.9189904687562,positive
+alcohol,5,acetaldehyde,Acetaldehyde,0.0355019010603427,0.8604710460622809,positive
+alcohol,6,X2.ethyl.1.hexanol,2-ethyl-1-hexanol,0.0330323316156864,-0.7166651138242834,negative
+alcohol,7,isobutanol,Isobutanol,0.0309480689465999,0.8637426378552896,positive
+alcohol,8,butyl.acetate,Butyl acetate,0.0264136996120214,-0.6587361066270027,negative
+alcohol,9,ethyl_decanoate,Ethyl decanoate,0.0261364299803972,0.793532944929815,positive
+alcohol,10,ethyl_hexanoate,Ethyl hexanoate,0.0204620547592639,0.6597930130937129,positive
+alcohol,11,ethyl_acetate,Ethyl acetate,0.0189739372581243,0.7672082057640013,positive
+alcohol,12,n.hexanol,N-hexanol,0.0185089875012636,0.8305372568779117,positive
+alcohol,13,X1.propanol,1-propanol,0.018369261175394,0.8635665872126743,positive
+alcohol,14,ethyl.nicotinate,Ethyl nicotinate,0.0182722974568605,0.8877286329865343,positive
+A_hops_citrus,1,protein.g.L.,Protein,0.0528830140829086,-0.7466815977258267,negative
+A_hops_citrus,2,CO2.PSI.,Carbon dioxide,0.0443390123546123,0.8186220672754461,positive
+A_hops_citrus,3,citronellol,Citronellol,0.0348701141774654,0.949609282674781,positive
+A_hops_citrus,4,X.E..dihydro.apofarnesal,E-dihydro-apofarnesal,0.0308689530938863,-0.8168027029286483,negative
+A_hops_citrus,5,linalool,Linalool,0.0192570388317108,0.872204952414047,positive
+A_hops_citrus,6,prenyl.isobutyrate,Prenyl isobutyrate,0.0180024486035108,0.7170543759406243,positive
+A_hops_citrus,7,methyl.geranate,Methyl geranate,0.0177655257284641,0.8628872521327896,positive
+A_hops_citrus,8,benzyl.benzoate,Benzyl benzoate,0.0169512573629617,-0.8092614400117771,negative
+A_hops_citrus,9,X.E.E..2.4.decadienal,"E,E-2,4-decadienal",0.0161018259823322,0.8818694083771292,positive
+A_hops_citrus,10,valencene,Valencene,0.0159695912152528,-0.781836216585184,negative
+A_hops_citrus,11,E.caryophyllene,Caryophyllene,0.0156083004549145,-0.8938645504315572,negative
+A_hops_citrus,12,ethyl.furoate,Ethyl furoate,0.0154049070551991,-0.7779965247047373,negative
+A_hops_citrus,13,color.EBC.,Color,0.0150719424709677,-0.8388700820452011,negative
+A_hops_citrus,14,isopentyl.butanoate,Isopentyl butanoate,0.0147754736244678,-0.7624303877661142,negative
+X4vg,1,delta.terpinyl.acetate,Terpiryl acetate,0.1460969299077987,0.801072383610605,positive
+X4vg,2,X4VG,4-vinylguaiacol,0.1199865862727165,0.7611325141916885,positive
+X4vg,3,isoamyl.lactate,Isoamyl lactate,0.0301924385130405,-0.8258902553142187,negative
+X4vg,4,prenyl.isobutyrate,Prenyl isobutyrate,0.029742868617177,-0.8694745751071745,negative
+X4vg,5,dodecanal,Dodecanal,0.0267383586615324,-0.705736371144458,negative
+X4vg,6,X14.hydroxy.9.epi..E..caryophyllene,14-hydroxy-9-epi-(E)-caryophyllene,0.0252476166933774,-0.7449386145210931,negative
+X4vg,7,X4.8.alpha.epoxy.caryophyllane,"4,8-α-epoxy-caryophyllane",0.023281218484044,-0.8398027017409825,negative
+X4vg,8,isopentyl.butanoate,Isopentyl butanoate,0.0229652784764766,-0.9108932911263312,negative
+X4vg,9,ethyl_isovalerate,Ethyl 3-methylbutyrate,0.0222953706979751,-0.8734602339381698,negative
+X4vg,10,CO2.PSI.,Carbon dioxide,0.0211922880262136,0.8234887238322661,positive
+X4vg,11,ethyl.hex..3E..enoate,Ethyl 3-hexanoate,0.0208352468907833,0.6148847554297018,positive
+X4vg,12,neryl.propanoate,Neryl propanoate,0.019467195495963,-0.7844638281064396,negative
+X4vg,13,camphor,Camphor,0.0185635238885879,-0.3200608940974886,negative
+X4vg,14,gamma.nonalactone,Gamma-nonalactone,0.0172948483377695,0.8290285945189217,positive

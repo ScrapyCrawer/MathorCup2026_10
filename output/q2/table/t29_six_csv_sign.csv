@@ -1,0 +1,151 @@
+﻿dimension,rank,feature,node,rho_label,rho6_csv,sign_agree_6csv
+A_malt_all,1,acetaldehyde,Acetaldehyde,0.3612112247321575,0.361211224732157,True
+A_malt_all,2,MeSH,Methanethiol,0.282601695886665,0.282601695886665,True
+A_malt_all,3,octyl_acetate,Octyl acetate,0.2132604817467655,0.213260481746766,True
+A_malt_grain,1,octyl_acetate,Octyl acetate,0.1842852437518484,0.184285243751848,True
+A_malt_grain,2,phenethyl_alcohol,Phenethyl alcohol,0.1590219668836907,0.159021966883691,True
+A_malt_grain,3,Z.nerolidol,Z-nerolidol,0.111794983649012,0.111794983649012,True
+A_malt_bread,1,glycerol,Glycerol,0.2666356638832631,0.266635663883263,True
+A_malt_bread,2,acetaldehyde,Acetaldehyde,0.2321022584964371,0.232102258496437,True
+A_malt_bread,3,ethyl.tiglate,Ethyl tiglate,0.2383774956699429,0.0,
+A_malt_cara,1,octyl_acetate,Octyl acetate,0.2482743200270241,0.248274320027024,True
+A_malt_cara,2,furfural,Furfural,0.3022311901992721,0.0,
+A_malt_cara,3,acetaldehyde,Acetaldehyde,0.3501571608077258,0.350157160807726,True
+A_malt_burn,1,MeSH,Methanethiol,0.2055481356188324,0.205548135618832,True
+A_malt_burn,2,methylpyrazine,Methylpyrazine,0.1696934253856053,0.0,
+A_malt_burn,3,DES,Diethyl sulfide,0.2428969127684459,0.242896912768446,True
+A_hops_all,1,ethyl_octanoate,Ethyl octanoate,0.4637453760825004,0.4637453760825,True
+A_hops_all,2,DMS,Dimethyl sulfide,0.3964266671685008,0.396426667168501,True
+A_hops_all,3,linalool,Linalool,0.4120716403239162,0.412071640323916,True
+A_hops_citrus,1,citronellol,Citronellol,0.369736096478661,0.369736096478661,True
+A_hops_citrus,2,linalool,Linalool,0.32674255944666,0.32674255944666,True
+A_hops_citrus,3,geraniol,Geraniol,0.2888832950741013,0.288883295074101,True
+A_hops_tropical,1,DMS,Dimethyl sulfide,0.3141812345828989,0.314181234582899,True
+A_hops_tropical,2,linalool,Linalool,0.2248835854313556,0.224883585431356,True
+A_hops_tropical,3,X4VG,4-vinylguaiacol,0.1609260015959459,0.160926001595946,True
+A_hops_noble,1,ethyl_octanoate,Ethyl octanoate,0.4818289933535471,0.481828993353547,True
+A_hops_noble,2,ethyl_decanoate,Ethyl decanoate,0.4692792692815775,0.469279269281578,True
+A_hops_noble,3,DMS,Dimethyl sulfide,0.3291766532401711,0.329176653240171,True
+A_hops_woody,1,ethyl_2.methyl_butyrate,Ethyl 2-methylbutyrate,0.2319938632979159,0.231993863297916,True
+A_hops_woody,2,ethyl_decanoate,Ethyl decanoate,0.1990689423809636,0.199068942380964,True
+A_hops_woody,3,isobutanol,Isobutanol,0.1360401503360235,0.136040150336024,True
+A_esters_all,1,acetaldehyde,Acetaldehyde,0.3530295204723275,0.353029520472328,True
+A_esters_all,2,isopentyl_acetate,Isoamyl acetate,0.2923957183314932,0.292395718331493,True
+A_esters_all,3,lactic_acid.mg.L.,Lactic acid,0.2829638274491254,0.282963827449125,True
+A_esters_ethac,1,acetaldehyde,Acetaldehyde,0.335028150635333,0.335028150635333,True
+A_esters_ethac,2,ethyl_acetate,Ethyl acetate,0.3555045849564507,0.355504584956451,True
+A_esters_ethac,3,glycerol,Glycerol,0.3004834153440139,0.300483415344014,True
+A_esters_isoaa,1,isopentyl_acetate,Isoamyl acetate,0.2828145982352666,0.282814598235267,True
+A_esters_isoaa,2,n.hexanol,N-hexanol,0.3399301837491132,0.0,
+A_esters_isoaa,3,isoamyl_alcohol,Isoamyl alcohol,0.2231431125072251,0.223143112507225,True
+A_esters_flower,1,beta.phellandrene,Beta-phellandrene,0.195763601246932,0.0,
+A_esters_flower,2,geraniol,Geraniol,0.167656438441699,0.167656438441699,True
+A_esters_flower,3,X.E..beta.ionone,E-β-ionone,0.1252438481339653,0.0,
+A_esters_fruity,1,beta.phellandrene,Beta-phellandrene,0.2319431677141615,0.0,
+A_esters_fruity,2,lactic_acid.mg.L.,Lactic acid,0.1856188777737172,0.185618877773717,True
+A_esters_fruity,3,neryl.formate,Neryl formate,0.1779515597442491,0.0,
+F_malt_all,1,acetaldehyde,Acetaldehyde,0.4712102803092672,0.471210280309267,True
+F_malt_all,2,methylpyrazine,Methylpyrazine,0.3104998961873805,0.0,
+F_malt_all,3,MeSH,Methanethiol,0.3563639826675182,0.356363982667518,True
+F_malt_grain,1,acetaldehyde,Acetaldehyde,0.1916037424478012,0.191603742447801,True
+F_malt_grain,2,octyl_acetate,Octyl acetate,0.1671474162743504,0.16714741627435,True
+F_malt_grain,3,X2.3.butanedione,Diacetyl,-0.2000682847392227,-0.200068284739223,True
+F_malt_bread,1,acetaldehyde,Acetaldehyde,0.3777257701291537,0.377725770129154,True
+F_malt_bread,2,glycerol,Glycerol,0.3668572214249413,0.366857221424941,True
+F_malt_bread,3,MeSH,Methanethiol,0.3095917654684145,0.309591765468415,True
+F_malt_cara,1,acetaldehyde,Acetaldehyde,0.4327631620805657,0.432763162080566,True
+F_malt_cara,2,octyl_acetate,Octyl acetate,0.2147782954006533,0.214778295400653,True
+F_malt_cara,3,phenethyl_alcohol,Phenethyl alcohol,0.1622402000908719,0.162240200090872,True
+F_malt_burn,1,MeSH,Methanethiol,0.4034753793060814,0.403475379306081,True
+F_malt_burn,2,ethyl_decanoate,Ethyl decanoate,0.3308229317219005,0.330822931721901,True
+F_malt_burn,3,methylpyrazine,Methylpyrazine,0.2290113370687038,0.0,
+F_hops_all,1,DMS,Dimethyl sulfide,0.417728956071247,0.417728956071247,True
+F_hops_all,2,ethyl_octanoate,Ethyl octanoate,0.5007669567130836,0.500766956713084,True
+F_hops_all,3,linalool,Linalool,0.3709908969267916,0.370990896926792,True
+F_hops_citrus,1,citronellol,Citronellol,0.2322687305733573,0.232268730573357,True
+F_hops_citrus,2,DMS,Dimethyl sulfide,0.1812818090939069,0.181281809093907,True
+F_hops_citrus,3,geraniol,Geraniol,0.2378029217214833,0.237802921721483,True
+F_hops_tropical,1,DMS,Dimethyl sulfide,0.2754041276206144,0.275404127620614,True
+F_hops_tropical,2,hexyl.acetate,Hexyl acetate,0.280912095311276,0.0,
+F_hops_tropical,3,geraniol,Geraniol,0.2848252338769932,0.284825233876993,True
+F_hops_noble,1,ethyl_octanoate,Ethyl octanoate,0.5050875132149668,0.505087513214967,True
+F_hops_noble,2,glycerol,Glycerol,0.4204793513980107,0.420479351398011,True
+F_hops_noble,3,ethyl_decanoate,Ethyl decanoate,0.4577652113710503,0.45776521137105,True
+F_hops_woody,1,isobutanol,Isobutanol,0.3224575474324363,0.322457547432436,True
+F_hops_woody,2,ethyl_decanoate,Ethyl decanoate,0.3420873609495886,0.342087360949589,True
+F_hops_woody,3,X.E..2.nonenal,E-2-nonenal,0.2950671070609276,0.0,
+F_esters_all,1,acetaldehyde,Acetaldehyde,0.4038719339509432,0.403871933950943,True
+F_esters_all,2,phenethyl_alcohol,Phenethyl alcohol,0.2157519320309124,0.215751932030913,True
+F_esters_all,3,isoamyl_alcohol,Isoamyl alcohol,0.3395548100714909,0.339554810071491,True
+F_esters_ethac,1,ethyl_acetate,Ethyl acetate,0.5030965444139196,0.50309654441392,True
+F_esters_ethac,2,acetaldehyde,Acetaldehyde,0.3854411051794281,0.385441105179428,True
+F_esters_ethac,3,glycerol,Glycerol,0.4427463137313915,0.442746313731392,True
+F_esters_isoaa,1,isopentyl_acetate,Isoamyl acetate,0.2736296895926276,0.273629689592628,True
+F_esters_isoaa,2,isoamyl_alcohol,Isoamyl alcohol,0.2344406502402068,0.234440650240207,True
+F_esters_isoaa,3,phenethyl_alcohol,Phenethyl alcohol,0.1404195201605,0.1404195201605,True
+F_esters_flower,1,beta.phellandrene,Beta-phellandrene,0.2336305359445711,0.0,
+F_esters_flower,2,geraniol,Geraniol,0.1082561564377691,0.108256156437769,True
+F_esters_flower,3,DES,Diethyl sulfide,-0.1132376708379258,-0.113237670837926,True
+F_esters_fruity,1,beta.phellandrene,Beta-phellandrene,0.2280685435371238,0.0,
+F_esters_fruity,2,octyl_acetate,Octyl acetate,0.1953172713339626,0.195317271333963,True
+F_esters_fruity,3,acetic_acid.g.L.,Acetic acid,0.2440578130304931,0.244057813030493,True
+acidity,1,lactic_acid.mg.L.,Lactic acid,0.318740361063481,0.318740361063481,True
+acidity,2,acetic_acid.g.L.,Acetic acid,0.4159997997607498,0.41599979976075,True
+acidity,3,ethyl.phenylacetate,Ethyl phenylacetate,0.4296782462580018,0.0,
+bitternes,1,ethyl_octanoate,Ethyl octanoate,0.5926743859641476,0.592674385964147,True
+bitternes,2,ethyl_decanoate,Ethyl decanoate,0.558886811414095,0.558886811414095,True
+bitternes,3,MeSH,Methanethiol,0.5108267714646485,0.510826771464648,True
+sweetness,1,octyl_acetate,Octyl acetate,0.3197323198552954,0.319732319855295,True
+sweetness,2,ethyl_decanoate,Ethyl decanoate,-0.3911617061026003,-0.3911617061026,True
+sweetness,3,ethyl_octanoate,Ethyl octanoate,-0.2946992700996697,-0.29469927009967,True
+X4vg,1,X4VG,4-vinylguaiacol,0.4726175296122828,0.472617529612283,True
+X4vg,2,ethyl_isovalerate,Ethyl 3-methylbutyrate,-0.3642521843133831,-0.364252184313383,True
+X4vg,3,DES,Diethyl sulfide,0.3257844061809056,0.325784406180906,True
+diacetyl,1,octyl_acetate,Octyl acetate,0.2066185971748091,0.206618597174809,True
+diacetyl,2,ethyl_octanoate,Ethyl octanoate,-0.2273103951557694,-0.227310395155769,True
+diacetyl,3,furfural,Furfural,0.2535159209806419,0.0,
+dms,1,SO2.mg.L.,Sulfur dioxide,0.1516941401712725,0.151694140171273,True
+dms,2,diethyl.succinate,Diethyl succinate,0.1537212031511241,0.0,
+dms,3,phenethyl_alcohol,Phenethyl alcohol,-0.1728244444879423,-0.172824444487942,True
+metallic,1,ethyl_isovalerate,Ethyl 3-methylbutyrate,-0.2503577577242976,-0.250357757724298,True
+metallic,2,isopentyl_acetate,Isoamyl acetate,0.2116703417843403,0.21167034178434,True
+metallic,3,phenethyl_acetate,Phenethyl acetate,0.2167789148035422,0.216778914803542,True
+stale_hops,1,ethyl_2.methyl_butyrate,Ethyl 2-methylbutyrate,0.2027105700474589,0.202710570047459,True
+stale_hops,2,gamma.eudesmol,Gamma-eudesmol,0.24686211208762,0.0,
+stale_hops,3,X.E..ortho.methoxy.cinnamaldehyde,E-ortho-methoxy cinnamaldehyde,0.2482515514373751,0.0,
+t2n,1,geraniol,Geraniol,-0.2009047576072786,-0.200904757607279,True
+t2n,2,glycerol,Glycerol,-0.1785485105675354,-0.178548510567535,True
+t2n,3,dimethoxy..E..citral,Dimethoxy-E-citral,0.1507601332675117,0.0,
+orange,1,ethyl..E..linalool,Ethyl linalool,0.2715193763546323,0.0,
+orange,2,X1.alpha.terpineol,Alpha-terpineol,0.2125322556888798,0.21253225568888,True
+orange,3,linalool,Linalool,0.1789534523336835,0.178953452333684,True
+coriander,1,linalool,Linalool,0.1773507005868937,0.177350700586894,True
+coriander,2,X1.alpha.terpineol,Alpha-terpineol,0.162710901348179,0.162710901348179,True
+coriander,3,ethyl..E..linalool,Ethyl linalool,0.2329779164421177,0.0,
+clove,1,linalool,Linalool,0.1326228821483039,0.132622882148304,True
+clove,2,eucalyptol,Eucalyptol,0.2364072306315897,0.0,
+clove,3,limonene,Limonene,0.3423166863770366,0.0,
+lactic,1,lactic_acid.mg.L.,Lactic acid,0.4475322568342475,0.447532256834248,True
+lactic,2,acetic_acid.g.L.,Acetic acid,0.410343889777278,0.410343889777278,True
+lactic,3,ethyl_isovalerate,Ethyl 3-methylbutyrate,0.3609492124578512,0.360949212457851,True
+acetic,1,lactic_acid.mg.L.,Lactic acid,0.3436732479539585,0.343673247953958,True
+acetic,2,acetic_acid.g.L.,Acetic acid,0.3543263650185447,0.354326365018545,True
+acetic,3,ethyl_isovalerate,Ethyl 3-methylbutyrate,0.3907163995997936,0.390716399599794,True
+barnyard,1,gamma.eudesmol,Gamma-eudesmol,0.2640663163581401,0.0,
+barnyard,2,ethyl_2.methyl_butyrate,Ethyl 2-methylbutyrate,0.2034094862239134,0.203409486223913,True
+barnyard,3,X1.10.di.epi.cubenol,Epicubenol,0.2269912536073195,0.0,
+alcohol,1,ethyl_octanoate,Ethyl octanoate,0.6193708976112569,0.619370897611257,True
+alcohol,2,acetaldehyde,Acetaldehyde,0.6033738415248971,0.603373841524897,True
+alcohol,3,ethyl_hexanoate,Ethyl hexanoate,0.6187675046902604,0.61876750469026,True
+aftertaste,1,ethyl_isovalerate,Ethyl 3-methylbutyrate,0.4392767208907905,0.439276720890791,True
+aftertaste,2,ethyl_octanoate,Ethyl octanoate,0.5061785640433183,0.506178564043318,True
+aftertaste,3,glycerol,Glycerol,0.474000272704469,0.474000272704469,True
+body,1,ethyl_hexanoate,Ethyl hexanoate,0.5546743672775246,0.554674367277525,True
+body,2,acetaldehyde,Acetaldehyde,0.5187954867716947,0.518795486771695,True
+body,3,glycerol,Glycerol,0.5726252913087868,0.572625291308787,True
+co2,1,ethyl_octanoate,Ethyl octanoate,0.5526871335738771,0.552687133573877,True
+co2,2,ethyl_hexanoate,Ethyl hexanoate,0.4673093398431483,0.467309339843148,True
+co2,3,DMS,Dimethyl sulfide,0.3433827818425872,0.343382781842587,True
+overall,1,ethyl_acetate,Ethyl acetate,0.3249986079777276,0.324998607977728,True
+overall,2,DMS,Dimethyl sulfide,0.2273458455335285,0.227345845533529,True
+overall,3,ethyl_octanoate,Ethyl octanoate,0.2859559901993985,0.285955990199399,True
