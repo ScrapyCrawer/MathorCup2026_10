@@ -1,6 +1,6 @@
-# Q3 中间数据说明（第一、二、三步）
+# Q3 中间数据说明（第一、二、三、四步）
 
-生成脚本：`src/q3/01_preprocess.ipynb`、`src/q3/02_generate.ipynb`、`src/q3/03_validate.ipynb`
+生成脚本：`src/q3/01_preprocess.ipynb`、`src/q3/02_generate.ipynb`、`src/q3/03_validate.ipynb`、`src/q3/04_migration.ipynb`、`src/q3/04_migration.ipynb`
 
 ## 文件
 
@@ -61,3 +61,21 @@
 - 风格分类 CV 宏 F1：0.484；合成谱目标风格概率均值：compliant 0.451，fidelity 0.454。
 - 感官打分器留出宏平均 R²：0.161，Spearman：0.383。
 - 感官画像平均绝对差：compliant 0.218，fidelity 0.219。
+
+## 第四步新增
+
+| 文件 | 行×列 | 说明 |
+|---|---|---|
+| `migration_pairs.csv` | 44×234 | 11 条源样本 × 2 方法 × 2 风险模式 |
+| `migration_defect.csv` | 484×12 | 逐样本/缺陷的源值、cap、迁移值、风险 |
+| `migration_classifier.csv` | 44×5 | 迁移前后目标风格概率 |
+| `migration_sensory.csv` | 2200×6 | 迁移前后 50 维连续 z |
+| `migration_metrics.csv` | 4×16 | 方法/风险汇总 |
+
+## 第四步关键数字
+
+- 源样本：11 条 Pils/Lager；目标：Tripel。
+- 均值平移：P(Tripel) 0.006 → 0.361。
+- 仿射：P(Tripel) 0.006 → 0.545。
+- 风险增加条数：全部方法/风险模式均为 0。
+- strict 版浓度上升条数：0；neutral 版允许升到阈值，见 `migration_defect.csv`。

@@ -22,3 +22,11 @@
 | 图 5 | `f05_fidelity_holdout.png` | 留出集分布保真 | 16 个主风格的归一化 Wasserstein 与 MMD，compliant/fidelity 对比 | 逐风格看约束对分布的影响 |
 | 图 6 | `f06_style_classifier.png` | 风格分类目标概率 | 16 风格 × 2 版本的目标风格平均概率 | CV 宏 F1 0.484；值越高越像目标风格 |
 | 图 7 | `f07_sensory_diff.png` | 感官画像绝对差 | 16 主风格 × 50 维的合成-真实均值差 | 找出画像偏差最大的维度 |
+
+## 第四步：迁移
+
+| 编号 | 文件 | 图题 | 内容 | 结论 |
+|---|---|---|---|---|
+| 图 8 | `f08_migration_probability.png` | 逐样本目标风格概率 | 每个点是一条 Pils/Lager 样本，橙色=迁移前、蓝色=迁移后，灰色线连接同一样本 | 迁移前全部接近 0；均值平移约 0.36、仿射约 0.55 |
+| 图 9 | `f09_migration_defects.png` | 逐样本缺陷浓度前后对比 | 每个点是一条源样本；横轴源/neutral/strict，虚线为阈值 | strict 被压到阈值或保持源值；neutral 可升到阈值 |
+| 图 10 | `f10_migration_sensory.png` | 迁移前后感官变化 | 5 个关键维度 × 4 方法/风险 | alcohol/body 明显向 Tripel 移动 |

@@ -150,6 +150,42 @@ def _constraint_spec(train_style: pd.DataFrame, groups: pd.DataFrame,
     return pd.DataFrame(rows)
 
 
+def encode_samples(X_new: pd.DataFrame, copula: dict) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """把真实样本编码到 PCA 得分空间，并保留源残差。
+
+    X_new: 行=样本，列=231 个特征；索引保留 beer。
+    """
+    feats = list(copula["median"].index)
+    X = X_new[feats].astype(float).fillna(copula["median"])
+    n = len(X)
+    U = np.zeros((n, len(feats)))
+    for j, f in enumerate(feats):
+        vals, probs = copula["marginals"][f]
+        U[:, j] = np.interp(X[f].to_numpy(dtype=float), vals, probs)
+    Z = norm.ppf(np.clip(U, 1e-8, 1 - 1e-8))
+    Zs = copula["scaler"].transform(Z)
+    S = copula["pca"].transform(Zs)
+    R = Zs - copula["pca"].inverse_transform(S)
+    cols = [f"PC{i}" for i in range(1, S.shape[1] + 1)]
+    return (pd.DataFrame(S, index=X.index, columns=cols),
+            pd.DataFrame(R, index=X.index, columns=feats))
+
+
+def inverse_with_residual(scores: pd.DataFrame, residual: pd.DataFrame,
+                          copula: dict) -> pd.DataFrame:
+    """用给定的源残差回映射到 log10 原始空间。"""
+    S = scores.to_numpy(dtype=float)
+    Zs = copula["pca"].inverse_transform(S) + residual.to_numpy(dtype=float)
+    Z = copula["scaler"].inverse_transform(Zs)
+    U = norm.cdf(Z)
+    feats = list(copula["median"].index)
+    out = np.zeros_like(U)
+    for j, f in enumerate(feats):
+        vals, probs = copula["marginals"][f]
+        out[:, j] = np.interp(np.clip(U[:, j], probs[0], probs[-1]), probs, vals)
+    return pd.DataFrame(out, index=scores.index, columns=feats)
+
+
 def _inverse(scores: np.ndarray, copula: dict, rng: np.random.Generator) -> pd.DataFrame:
     """PCA 得分 → 独立残差 → 正态分数 → 经验逆 CDF → log10。"""
     k = scores.shape[1]

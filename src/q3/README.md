@@ -2,7 +2,7 @@
 
 > 原则：主线严格按 `大佬思路.md` 的 8 步走；只有在“实测数据与大佬假设冲突”的地方做微调，不额外堆方法。
 > v1 中的 Sinkhorn OT、双版本主结果、227+RF、六轴敏感性，降为附录或删除。
-> **实现状态**：`01_preprocess.ipynb`、`02_generate.ipynb`、`03_validate.ipynb` 已完成；`04_migration`–`05_fingerprint` 待做。
+> **实现状态**：`01_preprocess.ipynb`、`02_generate.ipynb`、`03_validate.ipynb`、`04_migration.ipynb` 已完成；`05_fingerprint` 待做。
 
 ---
 

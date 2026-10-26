@@ -33,3 +33,13 @@
 | 表 16 | `t16_sensory_profile.csv` | 真实/合成均值画像 | 每风格/版本 |
 | 表 17 | `t17_sensory_summary.csv` | 每风格/版本的平均绝对差 | compliant 0.218 |
 | 表 18 | `t18_scorer_metrics.csv` | 打分器留出 R²/Spearman | 模型预测，不是实测 |
+
+## 第四步：跨风格迁移
+
+| 编号 | 文件 | 内容 | 关键结论 |
+|---|---|---|---|
+| 表 19 | `t19_migration_pairs.csv` | 44 条迁移谱（11 源 × 2 方法 × 2 风险） | 231 列 log10 |
+| 表 20 | `t20_migration_defect.csv` | 逐样本/缺陷的风险与浓度变化 | 风险增加 0 |
+| 表 21 | `t21_migration_classifier.csv` | 迁移前后 P(Tripel) | 均值平移 0.361 |
+| 表 22 | `t22_migration_sensory.csv` | 迁移前后 50 维连续 z | 供画像变化分析 |
+| 表 23 | `t23_migration_metrics.csv` | 方法/风险汇总 | 见上 |
