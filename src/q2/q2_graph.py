@@ -7,7 +7,7 @@
 - ``data/raw/2.csv``：231×231 相关矩阵（实测为 Spearman，题面写 Pearson）；
 - ``data/raw/4.csv``：50 个感官维度；
 - ``data/raw/8.xlsx``：Sensory thresholds，提供化学名、来源、阈值；
-- ``data/processed/chemistry_log10.csv``、``sensory_std.csv``：
+- ``data/processed/q1/chemistry_log10.csv``、``sensory_std.csv``：
   Q1 预处理产物，用于模块特征值（eigengene）。
 
 约定
@@ -47,6 +47,7 @@ PHYSICO = {
 ROOT = Path(__file__).resolve().parents[2]
 RAW = ROOT / "data" / "raw"
 PROC = ROOT / "data" / "processed"
+Q1DAT = PROC / "q1"
 Q2DAT = PROC / "q2"
 Q2 = ROOT / "output" / "q2"
 TAB = Q2 / "table"
@@ -117,9 +118,9 @@ def load_inputs() -> dict:
     """读取 Q2 图分析所需的全部输入。"""
     chem = pd.read_csv(RAW / "1.csv")
     c2 = pd.read_csv(RAW / "2.csv", index_col=0)
-    sens = pd.read_csv(PROC / "sensory_std.csv")
-    dims = pd.read_csv(PROC / "sensory_dimensions.csv")
-    chem_log = pd.read_csv(PROC / "chemistry_log10.csv")
+    sens = pd.read_csv(Q1DAT / "sensory_std.csv")
+    dims = pd.read_csv(Q1DAT / "sensory_dimensions.csv")
+    chem_log = pd.read_csv(Q1DAT / "chemistry_log10.csv")
     thr = pd.read_excel(RAW / "8.xlsx", sheet_name="Sensory thresholds")
     return dict(chem=chem, c2=c2, sens=sens, dims=dims,
                 chem_log=chem_log, thr=thr)

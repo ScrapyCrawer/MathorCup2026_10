@@ -48,6 +48,7 @@ except ImportError:  # 直接运行脚本时
 ROOT = Path(__file__).resolve().parents[2]
 RAW = ROOT / "data" / "raw"
 PROC = ROOT / "data" / "processed"
+Q1DAT = PROC / "q1"
 Q2DAT = PROC / "q2"
 Q1_TAB = ROOT / "output" / "q1" / "table"
 
@@ -73,10 +74,10 @@ def load_data() -> dict:
     nodes = nodes.merge(graph_nodes[["node", "module"]], on="node", how="left")
     return dict(
         chem=pd.read_csv(RAW / "1.csv"),
-        chem_log=pd.read_csv(PROC / "chemistry_log10.csv"),
-        sens=pd.read_csv(PROC / "sensory_std.csv"),
+        chem_log=pd.read_csv(Q1DAT / "chemistry_log10.csv"),
+        sens=pd.read_csv(Q1DAT / "sensory_std.csv"),
         nodes=nodes,
-        dims=pd.read_csv(PROC / "sensory_dimensions.csv"),
+        dims=pd.read_csv(Q1DAT / "sensory_dimensions.csv"),
         q1_metrics=pd.read_csv(Q1_TAB / "t8_per_dim_metrics.csv"),
         thr=pd.read_excel(RAW / "8.xlsx", sheet_name="Sensory thresholds"),
     )

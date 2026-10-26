@@ -1,0 +1,23 @@
+﻿style,n,share,role,n_train,n_holdout,cv_scheme
+Blond,31,0.124,main,22,9,holdout30
+Tripel,28,0.112,main,20,8,holdout30
+Strong ale,18,0.072,main,13,5,holdout30
+Hoppy,17,0.068,main,12,5,holdout30
+Stout/Porter,13,0.052,main,9,4,holdout30
+Amber,12,0.048,main,8,4,holdout30
+Brown,12,0.048,main,8,4,holdout30
+Wheat,12,0.048,main,8,4,holdout30
+Lambic,11,0.044,main,8,3,holdout30
+Pils/Lager,11,0.044,main,8,3,holdout30
+Dubbel,10,0.04,main,7,3,holdout30
+Kriek,10,0.04,main,7,3,holdout30
+Saison,10,0.04,main,7,3,holdout30
+Christmas,9,0.036,main,6,3,holdout30
+Fruitbeer,8,0.032,main,6,2,holdout30
+Low/No alcohol,8,0.032,main,6,2,holdout30
+West Flanders ale,7,0.028,exploratory,7,0,loo
+Brett/cofermented,6,0.024,exploratory,6,0,loo
+Flanders old brown,5,0.02,exploratory,5,0,loo
+Scotch,5,0.02,exploratory,5,0,loo
+Brut,4,0.016,exploratory,4,0,loo
+Faro,3,0.012,exploratory,3,0,loo

@@ -37,6 +37,11 @@
 | 表 31 | `t31_consumer_support.csv` | 7.csv 消费者描述符支持 | dimension、category、rho、q_value | 标签层外部支持，不是化合物验证 | `05_rationality.ipynb` |
 | 表 32 | `t32_shap_pkg_top_features.csv` | shap 包原生图的 3 维 Top-14 特征 | dimension、rank、feature、node、mean_abs_shap、shap_value_corr、direction | alcohol 前三是 Ethanol/Caloric value/CO₂；A_hops_citrus 前三是 Protein/CO₂/Citronellol；X4vg 前三是 Terpinyl acetate/4VG/Isoamyl lactate | `06_shap_pkg.ipynb` |
 
+| 表 33 | `t33_chemical_interpretation.csv` | 50 维的化学解释表 | dimension、top3、chemical_classes、origins、marker_hits、support_counts、auxiliary_top1、auxiliary_score、chemistry_note、caveat | 每维一段“为什么是这些 + 证据强弱/哪里不成立”；缺陷维度明确写“不能作为化学解释” | `05_rationality.ipynb` |
+
+| 表 34 | `t34_stability_rationality_joint.csv` | 150 条 Top-3 的稳定性×化学证据联合表 | dimension、rank、feature、node、final_score、boot_freq、stability、support、joint_verdict、marker_match、rho_label、exceed_rate | A 52 / B 78 / C 4 / D 16；每条都有联合判定 | `05_rationality.ipynb` |
+| 表 35 | `t35_stability_rationality_summary.csv` | 50 维的联合汇总 | dimension、mean_freq、n_high/n_medium/n_low、n_strong/n_moderate/n_weak/n_insufficient、n_A/n_B/n_C/n_D、joint_level、gate | 联合等级 高 16 / 中 14 / 低 20 | `05_rationality.ipynb` |
+
 ## 口径提醒
 
 - `t02` 中 4 个 `is_aggregate=True` 的节点是 `esters_sum`、`aroma_hops_sum`、`acids_sum`、`sulfur_sum`，不参与建图和 Top-3。

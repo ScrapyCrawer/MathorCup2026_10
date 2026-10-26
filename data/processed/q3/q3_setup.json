@@ -1,0 +1,103 @@
+{
+  "seed": 42,
+  "style_col": "tasting_category_fine",
+  "n_samples": 250,
+  "n_styles": 22,
+  "style_counts": {
+    "Blond": 31,
+    "Tripel": 28,
+    "Strong ale": 18,
+    "Hoppy": 17,
+    "Stout/Porter": 13,
+    "Amber": 12,
+    "Brown": 12,
+    "Wheat": 12,
+    "Lambic": 11,
+    "Pils/Lager": 11,
+    "Dubbel": 10,
+    "Kriek": 10,
+    "Saison": 10,
+    "Christmas": 9,
+    "Fruitbeer": 8,
+    "Low/No alcohol": 8,
+    "West Flanders ale": 7,
+    "Brett/cofermented": 6,
+    "Flanders old brown": 5,
+    "Scotch": 5,
+    "Brut": 4,
+    "Faro": 3
+  },
+  "main_styles": [
+    "Blond",
+    "Tripel",
+    "Strong ale",
+    "Hoppy",
+    "Stout/Porter",
+    "Amber",
+    "Brown",
+    "Wheat",
+    "Lambic",
+    "Pils/Lager",
+    "Dubbel",
+    "Kriek",
+    "Saison",
+    "Christmas",
+    "Fruitbeer",
+    "Low/No alcohol"
+  ],
+  "small_styles": [
+    "West Flanders ale",
+    "Brett/cofermented",
+    "Flanders old brown",
+    "Scotch",
+    "Brut",
+    "Faro"
+  ],
+  "main_min_n": 8,
+  "holdout_frac": 0.3,
+  "feature_counts": {
+    "total": 231,
+    "compound": 216,
+    "physicochemical": 11,
+    "aggregate": 4
+  },
+  "defect_primary": {
+    "DMS": "DMS",
+    "H2S": "H2S",
+    "Diacetyl": "X2.3.butanedione",
+    "4VG": "X4VG",
+    "t2n": "X.E..2.nonenal",
+    "Stale hops": "alpha.humulene"
+  },
+  "defect_aux": {
+    "Methanethiol": "MeSH",
+    "Diethyl sulfide": "DES",
+    "Carbon disulfide": "CS2",
+    "SO2": "SO2.mg.L.",
+    "Acetaldehyde": "acetaldehyde"
+  },
+  "threshold_policy": "median 主用，mean 敏感性",
+  "pca_k_main": 20,
+  "pca_k_candidates": [
+    12,
+    20,
+    30,
+    61
+  ],
+  "pca_cumulative": {
+    "12": 0.5383872894569439,
+    "20": 0.6271389178162651,
+    "30": 0.7053521881788758,
+    "61": 0.8516592536988695
+  },
+  "n_synthetic_per_style": 200,
+  "q1_sensory_model": {
+    "model": "pls",
+    "n_components": 10,
+    "r2": 0.2096807156224775,
+    "qwk": 0.4103231701773736
+  },
+  "sensory_dims": 50,
+  "generated_space": "231 维（216 化合物 + 11 理化 + 4 汇总）",
+  "aggregate_policy": "汇总列不硬加总，只做均值/方向一致性检查"
+}

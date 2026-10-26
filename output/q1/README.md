@@ -1,4 +1,4 @@
-# Q1 收工总结：数据缺失条件下的感官评分
+# 问题一：数据缺失条件下的感官评分
 
 > 代码：`src/q1/01_preprocess.ipynb`、`src/q1/q1_model.py`、`src/q1/02_q1_model.ipynb`、`src/q1/03_external_consistency.ipynb`
 > 图表索引：`output/q1/figure/README.md`（图 1–11）、`output/q1/table/README.md`（表 1–15）
@@ -25,11 +25,11 @@
 - 划分：175 训练 / 75 测试；插补、缩尾、标准化全部在训练折内拟合。
 - 测试集结果（表 7）：
 
-| 模型 | QWK | R² | MAE | RMSE |
-|---|---|---|---|---|
-| **PLS2（k=10）** | **0.410** | **0.210** | 0.334 | **0.447** |
-| XGBoost 回归 | 0.388 | 0.206 | **0.332** | 0.449 |
-| Ridge | 0.400 | 0.124 | 0.352 | 0.465 |
+| 模型                   | QWK             | R²             | MAE             | RMSE            |
+| ---------------------- | --------------- | --------------- | --------------- | --------------- |
+| **PLS2（k=10）** | **0.410** | **0.210** | 0.334           | **0.447** |
+| XGBoost 回归           | 0.388           | 0.206           | **0.332** | 0.449           |
+| Ridge                  | 0.400           | 0.124           | 0.352           | 0.465           |
 
 - 全 250 条（175 OOF + 75 test，表 15）：**R²=0.207、QWK=0.370、MAE=0.359、RMSE=0.489、±1=0.837、acc=0.379**。
 - 结论：PLS2 与 XGBoost 统计上难以区分；PLS2 在 QWK/解释性上略优，XGBoost 在 MAE/RMSE 上略优；差距在 75 条测试集的噪声范围内。
@@ -52,12 +52,12 @@
 
 ## 6. 最终交付
 
-| 文件 | 内容 |
-|---|---|
-| `data/processed/q1_predictions_250.csv` | 250×52，50 维连续预测（train_oof / test） |
-| `data/processed/q1_grades_250.csv` | 250×52，50 维 0–6 等级 |
-| `output/q1/table/t14_all250_predictions.csv` | 12,500 行长表，含 true/pred z/grade |
-| `output/q1/table/t15_all250_metrics.csv` | 全 250 条宏平均指标 |
+| 文件                                           | 内容                                       |
+| ---------------------------------------------- | ------------------------------------------ |
+| `data/processed/q1/q1_predictions_250.csv`   | 250×52，50 维连续预测（train_oof / test） |
+| `data/processed/q1/q1_grades_250.csv`        | 250×52，50 维 0–6 等级                   |
+| `output/q1/table/t14_all250_predictions.csv` | 12,500 行长表，含 true/pred z/grade        |
+| `output/q1/table/t15_all250_metrics.csv`     | 全 250 条宏平均指标                        |
 
 175 条训练集是 5 折 OOF，75 条测试集是独立预测，**每一条都不含自身信息**；Q3 可直接用 `q1_grades_250.csv` 当感官画像输入。
 

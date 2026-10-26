@@ -1,0 +1,232 @@
+﻿node,feature,feature_type,chemical_class,origin,is_aggregate,threshold_mean,threshold_median,unit,column_unit,threshold_unit,obs_unit,comparable,unit_note,obs_median,obs_p95,obs_max,exceed_rate,group,is_primary_defect,is_aux_defect,is_defect,has_threshold
+Carbon disulfide,CS2,compound,sulfur,Yeast,False,50.0,50.0,ug/L,log10 (unit unknown),ug/L,ug/L,True,按阈值单位假设,0.0071401666461023,0.2836892502248026,0.9804999999914144,0.0,compound,False,True,True,True
+Diethyl sulfide,DES,compound,sulfur,Yeast,False,1.2,1.2,ug/L,log10 (unit unknown),ug/L,ug/L,True,按阈值单位假设,0.6135325003580248,2.440672249702257,4.69512000390568,0.184,compound,False,True,True,True
+Dimethyl sulfide,DMS,compound,sulfur,Malt,False,17.25,19.0,ug/L,log10 (unit unknown),ug/L,ug/L,True,按阈值单位假设,24.23520749835579,75.41603451706493,520.4516347465662,0.624,compound,True,False,True,True
+Caryophyllene,E.caryophyllene,compound,terpene,Hops,False,0.28,0.23,mg/L,ug/L (assumed),mg/L,ug/L,True,按 µg/L 假设,0.0009846299999999,0.3064259839999996,40.92665990999999,0.0,compound,False,False,False,True
+Cinnamaldehyde,E.cinnamaldehyde,compound,aldehyde,Spices,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Methyl isoeugenol,E.methyl.isoeugenol,compound,phenol,Spices,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+E-nerolidol,E.nerolidol,compound,alcohol,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Ocimenone,E.ocimenone,compound,ketone,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Hydrogen sulfide,H2S,compound,sulfur,Yeast,False,3.5,3.5,ug/L,log10 (unit unknown),ug/L,ug/L,True,按阈值单位假设,8.488800004863217,18.436563997078725,49.44130996281957,0.92,compound,True,False,True,True
+Methanethiol,MeSH,compound,sulfur,Yeast,False,,,ug/L,log10 (unit unknown),,,False,无阈值,,,,,compound,False,True,True,False
+Sulfur dioxide,SO2.mg.L.,compound,sulfur,Yeast,False,15.33333333,11.0,mg/L,mg/L,mg/L,mg/L,True,,2.0499999997368232,5.605000000586492,11.849999990555824,0.004,compound,False,True,True,True
+E-2-nonenal,X.E..2.nonenal,compound,aldehyde,Others,False,,,mg/L,ug/L (assumed),,,False,无阈值,,,,,compound,True,False,True,False
+E-α-ionone,X.E..alpha.ionone,compound,ketone,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+E-β-damascenone,X.E..beta.damascenone,compound,ketone,Hops,False,,,mg/L,ug/L (assumed),,,False,无阈值,,,,,compound,False,False,False,False
+E-β-farnesene,X.E..beta.farnesene,compound,terpene,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+E-β-ionone,X.E..beta.ionone,compound,ketone,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+E-β-ocimene,X.E..beta.ocimene,compound,terpene,Hops,False,,,mg/L,ug/L (assumed),,,False,无阈值,,,,,compound,False,False,False,False
+E-dihydro-apofarnesal,X.E..dihydro.apofarnesal,compound,aldehyde,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+E-ortho-methoxy cinnamaldehyde,X.E..ortho.methoxy.cinnamaldehyde,compound,aldehyde,Spices,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+"E,E-2,4-decadienal",X.E.E..2.4.decadienal,compound,aldehyde,Others,False,,,mg/L,ug/L (assumed),,,False,无阈值,,,,,compound,False,False,False,False
+Z-β-farnesene,X.Z..beta.farnesene,compound,terpene,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Z-dihydro-apofarnesal,X.Z..dihydro.apofarnesal,compound,aldehyde,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Epicubenol,X1.10.di.epi.cubenol,compound,alcohol,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+"1,2-dihydro-8-hydroxy-2E-linalool",X1.2.dihydro.8.hydroxy..2E..linalool,compound,alcohol,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Alpha-terpineol,X1.alpha.terpineol,compound,alcohol,Hops,False,1.5,1.5,mg/L,ug/L (assumed),mg/L,ug/L,True,按 µg/L 假设,0.4026859385,2.2880348374499992,10.78934238,0.0,compound,False,False,False,True
+1-octen-3-ol,X1.octen.3.ol,compound,alcohol,Yeast,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+1-propanol,X1.propanol,compound,alcohol,Yeast,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+13-epi manool oxide,X13.epi.manool.oxide,compound,alcohol,Spices,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+14-hydroxy-9-epi-(E)-caryophyllene,X14.hydroxy.9.epi..E..caryophyllene,compound,terpene,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+14-hydroxy-α-humulene,X14.hydroxy.alpha.humulene,compound,terpene,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Diacetyl,X2.3.butanedione,compound,ketone,Yeast,False,0.29925,0.09,mg/L,ug/L (assumed),mg/L,ug/L,True,按 µg/L 假设,0.284672385,3.28980573,121.73101819999997,0.008,compound,True,False,True,True
+"2,3-dihydro-farnesol",X2.3.dihydro.farnesol,compound,alcohol,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+"2,6-dimethylpyrazine",X2.6.dimethyl.pyrazine,compound,pyrazine,Malt,False,,,A.U.,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+2-acetylfuran,X2.acetylfuran,compound,other,Malt,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+2-acetylpyrrole,X2.acetylpyrrole,compound,other,Malt,False,,,A.U.,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+2-butyl octanoate,X2.butyloctanoate,compound,ester,Yeast,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+2-ethyl-1-hexanol,X2.ethyl.1.hexanol,compound,alcohol,Yeast,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+2-ethyl-3-methylpyrazine,X2.ethyl.3.methylpyrazine,compound,pyrazine,Malt,False,,,A.U.,ug/L (assumed),,,False,无阈值,,,,,compound,False,False,False,False
+2-ethylhexyl acrylate,X2.ethylhexylsalicylate,compound,ester,Others,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Furfuryl alcohol,X2.furanmethanol,compound,alcohol,Others,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+2-methyl-1-butanol,X2.methyl.1.butanol,compound,alcohol,Yeast,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+2-methyl-benzofuran,X2.methyl.benzofuran,compound,other,Malt,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+2-methylbutyl octanoate,X2.methylbutyl.octanoate,compound,ester,Yeast,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+2-methyltetrahydrofuran-3-one,X2.methyltetrahydrofuran.3.one,compound,ketone,Malt,False,,,mg/L,ug/L (assumed),,,False,无阈值,,,,,compound,False,False,False,False
+2-pentyl furan,X2.pentyl.furan,compound,other,Malt,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+2-phenyl ethyl butyrate,X2.phenyl.ethyl.butyrate,compound,ester,Yeast,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+2-undecanol,X2.undecanol,compound,alcohol,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+2-undecanone,X2.undecanone,compound,ketone,Hops,False,,,A.U.,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+"2E,6E-methyl farnesoate",X2E.6E.methyl.farnesoate,compound,ester,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+"E,Z-farnesal",X2E.6Z.farnesal,compound,aldehyde,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+"Z,E-farnesal",X2Z.6E.farnesal,compound,aldehyde,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+"Z,E-farnesol",X2Z.6E.farnesol,compound,alcohol,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+"Z,Z-farnesol",X2Z.6Z.farnesol,compound,alcohol,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+3-furanmethanol,X3.furanmethanol,compound,alcohol,Malt,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+3-methyl-2-butenal,X3.methyl.2.butenal,compound,aldehyde,Internal standard solution,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+3-methyl-2-hexanol,X3.methyl.2.hexanol,compound,alcohol,Yeast,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+3-methylbutanal,X3.methylbutanal,compound,aldehyde,Malt,False,,,A.U.,ug/L (assumed),,,False,无阈值,,,,,compound,False,False,False,False
+Methionol,X3.methylthio.propanol,compound,alcohol,Others,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Cis-3-hexenol,X3Z.hexenol,compound,alcohol,Hops,False,,,mg/L,ug/L (assumed),,,False,无阈值,,,,,compound,False,False,False,False
+"4,8-α-epoxy-caryophyllane",X4.8.alpha.epoxy.caryophyllane,compound,terpene,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+4-ethyl-guaiacol,X4.ethyl.guaiacol,compound,phenol,Wild flora,False,,,A.U.,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+4-ethyl-phenol,X4.ethyl.phenol,compound,phenol,Wild flora,False,,,A.U.,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+4-methoxysalicylaldehyde,X4.methoxysalicylaldehyde,compound,aldehyde,Spices,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+4-methyl-1-pentanol,X4.methyl.1.pentanol,compound,alcohol,Yeast,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+4-vinylguaiacol,X4VG,compound,phenol,Yeast,False,0.206333333,0.2,mg/L,log10 (unit unknown),mg/L,mg/L,True,按阈值单位假设,0.009701583345085,0.216456062329207,0.6848299999942971,0.072,compound,True,False,True,True
+5-methylfurfural,X5.methylfurfural,compound,aldehyde,Malt,False,,,mg/L,ug/L (assumed),,,False,无阈值,,,,,compound,False,False,False,False
+Methyl heptenone,X6.methyl.5.hepten.2.one,compound,ketone,Yeast,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+9-epi-E-caryophyllene,X9.epi..E..caryophyllene,compound,terpene,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+"Z,Z-geranyl linalool",Z.Z.geranyl.linalool,compound,alcohol,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Z-nerolidol,Z.nerolidol,compound,alcohol,Hops,False,25.0,25.0,mg/L,ug/L (assumed),mg/L,ug/L,True,按 µg/L 假设,0.0099265435,0.1099820858999996,2.743348644,0.0,compound,False,False,False,True
+Acetaldehyde,acetaldehyde,compound,aldehyde,Yeast,False,50.0,50.0,mg/L,log10 (unit unknown),mg/L,mg/L,True,按阈值单位假设,4.104782497041067,11.543215008452869,18.562120001593847,0.0,compound,False,True,True,True
+Acetic acid,acetic_acid.g.L.,compound,acid,Wild flora,False,0.14025,0.145,g/L,g/L,g/L,g/L,True,,0.1699999998519286,0.7627499996300545,3.259999999490021,0.6,compound,False,False,False,True
+Allo-aromadendrene epoxide,alloaromadendrene.epoxide,compound,terpene,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+α-calacorene,alpha.calacorene,compound,terpene,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+α-eudesmol,alpha.eudesmol,compound,alcohol,Spices,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Alpha-humulene,alpha.humulene,compound,terpene,Hops,False,0.625,0.625,mg/L,ug/L (assumed),mg/L,ug/L,True,按 µg/L 假设,0.0118744959999999,0.1132785087999998,6.062247199999999,0.0,compound,True,False,True,True
+α-muurolol,alpha.muurolol,compound,alcohol,Hops,False,,,A.U.,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+α-phellandrene,alpha.phellandrene,compound,terpene,Hops,False,,,A.U.,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+α-terpinyl isobutanoate,alpha.terpinyl.isobutanoate,compound,ester,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Ambroxide,ambroxide,compound,terpene,Spices,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Ammonia,ammonia.mg.L.,compound,other,Malt,False,2.6,2.6,mg/L,mg/L,mg/L,mg/L,True,,9.56000000453557,51.74500000411784,201.03000015942948,0.876,compound,False,False,False,True
+Amyl acetate,amyl.acetate,compound,ester,Yeast,False,,,mg/L,ug/L (assumed),,,False,无阈值,,,,,compound,False,False,False,False
+Benzaldehyde,benzaldehyde,compound,aldehyde,Yeast,False,,,mg/L,ug/L (assumed),,,False,无阈值,,,,,compound,False,False,False,False
+Benzyl alcohol,benzyl.alcohol,compound,alcohol,Hops,False,,,mg/L,ug/L (assumed),,,False,无阈值,,,,,compound,False,False,False,False
+Benzyl benzoate,benzyl.benzoate,compound,ester,Others,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+β-cyclohomocitral,beta.cyclohomocitral,compound,aldehyde,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+β-humulene,beta.humulene,compound,terpene,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Beta-phellandrene,beta.phellandrene,compound,terpene,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Butyl acetate,butyl.acetate,compound,ester,Yeast,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Butylated hydroxytoluene,butylated.hydroxytoluene,compound,phenol,Others,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Cadalene,cadalene,compound,terpene,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Camphor,camphor,compound,ketone,Spices,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Car-3-en-2-one,car.3.en.2.one,compound,ketone,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+"Caryophylla-4,8-dien-5-ol",caryophylla.4.12..8.13..dien.5.alpha.ol,compound,terpene,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Caryophyllene acetate,caryophyllene.acetate,compound,ester,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Caryophyllene alcohol,caryophyllene.alcohol,compound,terpene,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Caryophyllene oxide,caryophyllene.oxide,compound,terpene,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Cis-β-terpineol,cis.beta.terpineol,compound,alcohol,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Cis-dihydro-β-terpineol,cis.dihydro.beta.terpineol,compound,alcohol,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Cis-linalool oxide,cis.linalool.oxide,compound,alcohol,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Citronellol,citronellol,compound,alcohol,Hops,False,0.0245,0.0245,mg/L,ug/L (assumed),mg/L,ug/L,True,按 µg/L 假设,0.215332454,2.45368868605,11.74178698,0.0,compound,False,False,False,True
+Cumin aldehyde,cumin.aldehyde,compound,aldehyde,Spices,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Dehydroxy-cis-linalool oxide,dehydroxy.cis.linalool.oxide,compound,alcohol,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Terpiryl acetate,delta.terpinyl.acetate,compound,ester,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Diethyl succinate,diethyl.succinate,compound,ester,Yeast,False,,,mg/L,ug/L (assumed),,,False,无阈值,,,,,compound,False,False,False,False
+Tobacarol,dihydroisocaryophyllene.epoxide,compound,alcohol,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Dimethoxy-E-citral,dimethoxy..E..citral,compound,aldehyde,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Dodecanal,dodecanal,compound,aldehyde,Spices,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Ethyl 9-decenoate,ethyl..9..decenoate,compound,ester,Yeast,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Ethyl cinnamate,ethyl..E..cinnamate,compound,ester,Others,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Ethyl linalool,ethyl..E..linalool,compound,alcohol,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Ethyl 5-methylhexanoate,ethyl.5.methylhexanoate,compound,ester,Yeast,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Ethyl benzoate,ethyl.benzoate,compound,ester,Yeast,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Ethyl butyrate,ethyl.butyrate,compound,ester,Yeast,False,0.45,0.45,mg/L,ug/L (assumed),mg/L,ug/L,True,按 µg/L 假设,0.0707352255,0.3380645549499997,1.883683746,0.0,compound,False,False,False,True
+Ethyl furoate,ethyl.furoate,compound,ester,Malt,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Ethyl 2-hexenoate,ethyl.hex..2E..enoate,compound,ester,Yeast,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Ethyl 3-hexanoate,ethyl.hex..3E..enoate,compound,ester,Yeast,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Ethyl hexadecanoate,ethyl.hexadecanoate,compound,ester,Yeast,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Ethyl hydrocinnamate,ethyl.hydrocinnamate,compound,ester,Spices,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Ethyl isobutyrate,ethyl.isobutyrate,compound,ester,Yeast,False,2.6,2.6,mg/L,ug/L (assumed),mg/L,ug/L,True,按 µg/L 假设,0.0425027719999999,0.4226011766,0.885719554,0.0,compound,False,False,False,True
+Ethyl lactate,ethyl.lactate,compound,ester,Others,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Ethyl nicotinate,ethyl.nicotinate,compound,ester,Others,False,6.0,6.0,mg/L,ug/L (assumed),mg/L,ug/L,True,按 µg/L 假设,0.011121075,0.1254924037499997,0.305614725,0.0,compound,False,False,False,True
+Ethyl octadecanoate,ethyl.octadecanoate,compound,ester,Yeast,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Ethyl pentadecanoate,ethyl.pentadecanoate,compound,ester,Yeast,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Ethyl pentanoate,ethyl.pentanoate,compound,ester,Yeast,False,,,,ug/L (assumed),,,False,无阈值,,,,,compound,False,False,False,False
+Ethyl phenylacetate,ethyl.phenylacetate,compound,ester,Yeast,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Ethyl tetradecanoate,ethyl.tetradecanoate,compound,ester,Yeast,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Ethyl tiglate,ethyl.tiglate,compound,ester,Yeast,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Ethyl 2-methylbutyrate,ethyl_2.methyl_butyrate,compound,ester,Others,False,0.027,0.027,mg/L,log10 (unit unknown),mg/L,mg/L,True,按阈值单位假设,0.0051725000003945,0.0376875000183906,0.2886800002487772,0.068,compound,False,False,False,True
+Ethyl acetate,ethyl_acetate,compound,ester,Yeast,False,24.0,23.0,mg/L,log10 (unit unknown),mg/L,mg/L,True,按阈值单位假设,27.657767474494083,53.54051776676761,130.907420116008,0.688,compound,False,False,False,True
+Ethyl decanoate,ethyl_decanoate,compound,ester,Yeast,False,1.035,1.035,mg/L,log10 (unit unknown),mg/L,mg/L,True,按阈值单位假设,0.1120875000457291,0.405786999666735,0.6501550002585712,0.0,compound,False,False,False,True
+Ethyl hexanoate,ethyl_hexanoate,compound,ester,Yeast,False,0.23,0.225,mg/L,log10 (unit unknown),mg/L,mg/L,True,按阈值单位假设,0.2358400000513106,0.4968477501277913,0.8351050001323597,0.536,compound,False,False,False,True
+Ethyl 3-methylbutyrate,ethyl_isovalerate,compound,ester,Others,False,0.1,0.1,mg/L,log10 (unit unknown),mg/L,mg/L,True,按阈值单位假设,0.0057000000032291,0.0379907499819758,0.1384050001061618,0.008,compound,False,False,False,True
+Ethyl octanoate,ethyl_octanoate,compound,ester,Yeast,False,0.7,0.75,mg/L,log10 (unit unknown),mg/L,mg/L,True,按阈值单位假设,0.4957325000197143,1.1080859997434236,2.00016499778537,0.2,compound,False,False,False,True
+Ethyl propionate,ethyl_propionate,compound,ester,Yeast,False,10.0,10.0,mg/L,log10 (unit unknown),mg/L,mg/L,True,按阈值单位假设,0.0683924999981743,0.2270554999649848,0.8168249991832439,0.0,compound,False,False,False,True
+Eucalyptol,eucalyptol,compound,alcohol,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Eugenol,eugenol,compound,phenol,Spices,False,,,mg/L,ug/L (assumed),,,False,无阈值,,,,,compound,False,False,False,False
+Eoeniculin,foeniculin,compound,other,Spices,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Furfural,furfural,compound,aldehyde,Malt,False,60.0,37.5,mg/L,ug/L (assumed),mg/L,ug/L,True,按 µg/L 假设,0.0082938109999999,0.1251417161999999,1.818860513,0.0,compound,False,False,False,True
+Gamma-eudesmol,gamma.eudesmol,compound,alcohol,Spices,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Gamma-nonalactone,gamma.nonalactone,compound,lactone,Yeast,False,,,mg/L,ug/L (assumed),,,False,无阈值,,,,,compound,False,False,False,False
+Geosmin,geosmin,compound,terpene,Wild flora,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Geraniol,geraniol,compound,alcohol,Hops,False,0.0315,0.023,mg/L,ug/L (assumed),mg/L,ug/L,True,按 µg/L 假设,0.137917771,1.1455374783499976,2.225405554,0.0,compound,False,False,False,True
+Germacrene D,germacrene.D,compound,terpene,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Glycerol,glycerol,compound,alcohol,Yeast,False,4.433333333,2.0,g/L,log10 (unit unknown),g/L,g/L,True,按阈值单位假设,2.5474999996847707,3.9867500022214784,5.975000005225607,0.784,compound,False,False,False,True
+Heptyl acetate,heptyl.acetate,compound,ester,Yeast,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Hexyl acetate,hexyl.acetate,compound,ester,Yeast,False,,,mg/L,ug/L (assumed),,,False,无阈值,,,,,compound,False,False,False,False
+Humulene epoxide II,humulene.epoxide.II,compound,terpene,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+5-hydroxymethylfurfural,hydroxy.methyl.furfural,compound,aldehyde,Malt,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Isoamyl lactate,isoamyl.lactate,compound,ester,Wild flora,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Isoamyl alcohol,isoamyl_alcohol,compound,alcohol,Yeast,False,40.015,45.0,mg/L,log10 (unit unknown),mg/L,mg/L,True,按阈值单位假设,40.540060020587504,72.49799873711275,102.09618494642032,0.392,compound,False,False,False,True
+Isoborneol,isoborneol,compound,alcohol,Others,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Isobutanol,isobutanol,compound,alcohol,Yeast,False,80.0,100.0,mg/L,log10 (unit unknown),mg/L,mg/L,True,按阈值单位假设,11.041395000153702,22.098903499259247,33.395959984166296,0.0,compound,False,False,False,True
+Isobutyl hexanoate,isobutyl.hexanoate,compound,ester,Yeast,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Isobutyl acetate,isobutyl_acetate,compound,ester,Yeast,False,1.0,1.0,mg/L,log10 (unit unknown),mg/L,mg/L,True,按阈值单位假设,0.0713649999576882,0.1919039999524251,0.4703450004111842,0.0,compound,False,False,False,True
+Isomaltol,isomaltol,compound,alcohol,Malt,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Isopentyl butanoate,isopentyl.butanoate,compound,ester,Yeast,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Isopentyl formate,isopentyl.formate,compound,ester,Yeast,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Isopentyl hexanoate,isopentyl.hexanoate,compound,ester,Yeast,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Isoamyl acetate,isopentyl_acetate,compound,ester,Yeast,False,0.603333333,0.6,mg/L,log10 (unit unknown),mg/L,mg/L,True,按阈值单位假设,2.181277498827402,6.585767995418929,13.081574985730157,0.844,compound,False,False,False,True
+Isopropyl hexadecanoate,isopropyl.hexadecanoate,compound,ester,Yeast,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Isopropyl laurate,isopropyl.laurate,compound,ester,Yeast,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Isopropyl tetradecanoate,isopropyl.tetradecanoate,compound,ester,Yeast,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Lactic acid,lactic_acid.mg.L.,compound,acid,Wild flora,False,416.6666667,400.0,mg/L,mg/L,mg/L,mg/L,True,,138.49999989558944,2292.449998483941,7187.500005003232,0.172,compound,False,False,False,True
+Limonene,limonene,compound,terpene,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Linalool,linalool,compound,alcohol,Hops,False,0.027285,0.0045,mg/L,ug/L (assumed),mg/L,ug/L,True,按 µg/L 假设,0.3706112180000001,9.749218308949988,32.48474768999999,0.136,compound,False,False,False,True
+Linalool isovalerate,linalool.isovalerate,compound,ester,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Manool,manool,compound,alcohol,Spices,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Manool oxide,manool.oxide,compound,alcohol,Spices,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Meta-cymenene,meta.cymenene,compound,terpene,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Methyl geranate,methyl.geranate,compound,ester,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Methyl hexadecanoate,methyl.hexadecanoate,compound,ester,Yeast,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Methyl para-anisate,methyl.para.anisate,compound,ester,Spices,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Methylpyrazine,methylpyrazine,compound,pyrazine,Malt,False,1.0,1.0,mg/L,ug/L (assumed),mg/L,ug/L,True,按 µg/L 假设,0.0002934455,0.0163323861499999,0.896099334,0.0,compound,False,False,False,True
+N-decanol,n.decanol,compound,alcohol,Yeast,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+N-dodecanol,n.dodecanol,compound,alcohol,Yeast,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+N-heptanol,n.heptanol,compound,alcohol,Yeast,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+N-hexanol,n.hexanol,compound,alcohol,Yeast,False,,,mg/L,ug/L (assumed),,,False,无阈值,,,,,compound,False,False,False,False
+N-nonanal,n.nonanal,compound,aldehyde,Yeast,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+N-nonanol,n.nonanol,compound,alcohol,Yeast,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+N-octanol,n.octanol,compound,alcohol,Yeast,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+N-pentanol,n.pentanol,compound,alcohol,Yeast,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+N-tetradecanol,n.tetradecanol,compound,alcohol,Yeast,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Neo-allo-ocimene,neo.allo.ocimene,compound,terpene,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Nerol,nerol,compound,alcohol,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Nerol oxide,nerol.oxide,compound,alcohol,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Neryl formate,neryl.formate,compound,ester,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Neryl isobutanoate,neryl.isobutanoate,compound,ester,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Neryl isovalerate,neryl.isovalerate,compound,ester,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Neryl propanoate,neryl.propanoate,compound,ester,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+2-nonanol,nonan.2.ol,compound,alcohol,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Octyl acetate,octyl_acetate,compound,ester,Yeast,False,0.5,0.5,mg/L,log10 (unit unknown),mg/L,mg/L,True,按阈值单位假设,0.002409999999837,0.0154317500018995,0.0360850000304277,0.0,compound,False,False,False,True
+O-cresol,ortho.cresol,compound,phenol,Yeast,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Pentyl octanoate,pentyl.octanoate,compound,ester,Yeast,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Perillyl acetate,perillyl.acetate,compound,ester,Spices,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Phenethyl acetate,phenethyl_acetate,compound,ester,Yeast,False,1.763333333,1.29,mg/L,log10 (unit unknown),mg/L,mg/L,True,按阈值单位假设,0.1963224998806346,0.5738467496918251,1.2805149994815217,0.0,compound,False,False,False,True
+Phenethyl alcohol,phenethyl_alcohol,compound,alcohol,Yeast,False,35.01,32.5,mg/L,log10 (unit unknown),mg/L,mg/L,True,按阈值单位假设,8.707522507296837,25.580894978275907,77.44717003318779,0.024,compound,False,False,False,True
+Phenylacetaldehyde,phenylacetaldehyde,compound,aldehyde,Others,False,,,mg/L,ug/L (assumed),,,False,无阈值,,,,,compound,False,False,False,False
+Prenyl isobutyrate,prenyl.isobutyrate,compound,ester,Yeast,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+N-propyl acetate,propyl.acetate,compound,ester,Yeast,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Propylene glycol,propylene.glycol,compound,alcohol,Others,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Kongol,selin.11.en.4.alpha.ol,compound,alcohol,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Spathulenol,spathulenol,compound,alcohol,Spices,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Styrene,styrene,compound,other,Yeast,False,,,mg/L,ug/L (assumed),,,False,无阈值,,,,,compound,False,False,False,False
+Tau-cadinol,tau.cadinol,compound,alcohol,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Tau-muurolol,tau.muurolol,compound,alcohol,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Terpinen-4-ol,terpinen.4.ol,compound,alcohol,Spices,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Terpinen-4-ol acetate,terpinen.4.ol.acetate,compound,ester,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Terpinolene,terpinolene,compound,terpene,Spices,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Trans-dihydro-α-terpinyl acetate,trans.dihydro.alpha.terpinyl.acetate,compound,ester,Hops,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Trans-dihydro-β-terpineol,trans.dihydro.beta.terpineol,compound,alcohol,Spices,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Valencene,valencene,compound,terpene,Spices,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Vanillin,vanillin,compound,phenol,Others,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Vinyl caprylate,vinyl.caprylate,compound,ester,Yeast,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+X-methyl-1-octanol,x.methyl.1.octanol,compound,alcohol,Yeast,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Y-methyl-1-octanol,y.methyl.1.octanol,compound,alcohol,Yeast,False,,,,log10 (unit unknown),,,False,无阈值,,,,,compound,False,False,False,False
+Carbon dioxide,CO2.PSI.,physicochemical,physicochemical,Others,False,,,PSI,PSI,,,False,无阈值,,,,,physicochemical,False,False,False,False
+Sugars,GFS,physicochemical,physicochemical,Malt,False,2.9,2.9,g/L,log10 (unit unknown),g/L,g/L,True,按阈值单位假设,0.1874999999244809,21.88100000067555,82.085000090245,0.18,physicochemical,False,False,False,True
+Betaglucan,betaglucan.mg.L.,physicochemical,physicochemical,Malt,False,,,mg/L,mg/L,,,False,无阈值,,,,,physicochemical,False,False,False,False
+Iso-alpha acids,bitterness,physicochemical,physicochemical,Hops,False,5.0,5.0,IBU,log10 (unit unknown),IBU,IBU,True,按阈值单位假设,18.16199999134335,43.21582502793432,62.25049999099036,0.864,physicochemical,False,False,False,True
+Color,color.EBC.,physicochemical,physicochemical,Malt,False,,,EBC,EBC,,,False,无阈值,,,,,physicochemical,False,False,False,False
+Ethanol,ethanol..v.v.,physicochemical,physicochemical,Yeast,False,1.757256,1.737199,v/v,v/v,v/v,v/v,True,,7.192499994572282,10.124749997529156,11.639999991587638,0.976,physicochemical,False,False,False,True
+Iron,iron,physicochemical,physicochemical,Others,False,0.1,0.1,mg/L,log10 (unit unknown),mg/L,mg/L,True,按阈值单位假设,0.0945499999605818,0.7399999999037434,5.0350000012794975,0.448,physicochemical,False,False,False,True
+Caloric value,kcalperc,physicochemical,physicochemical,Others,False,,,kcal%,log10 (unit unknown),,,False,无阈值,,,,,physicochemical,False,False,False,False
+pH,pH,physicochemical,physicochemical,Others,False,,,pH,log10(pH),,,False,无阈值,,,,,physicochemical,False,False,False,False
+Protein,protein.g.L.,physicochemical,physicochemical,Others,False,1.023933,0.846,g/L,g/L,g/L,g/L,True,,7.500000005382116,19.692499993622924,35.199999961247016,0.996,physicochemical,False,False,False,True
+Unfermentables,unfermentables,physicochemical,physicochemical,Malt,False,,,,log10 (unit unknown),,,False,无阈值,,,,,physicochemical,False,False,False,False
+Total acids,acids_sum,aggregate,aggregate,Unknown,True,,,,log10 (unit unknown),,,False,无阈值,,,,,aggregate,False,False,False,False
+Total hop aroma compounds,aroma_hops_sum,aggregate,aggregate,Unknown,True,,,,log10 (unit unknown),,,False,无阈值,,,,,aggregate,False,False,False,False
+Total ester compounds,esters_sum,aggregate,aggregate,Unknown,True,,,,log10 (unit unknown),,,False,无阈值,,,,,aggregate,False,False,False,False
+Total sulfur compounds,sulfur_sum,aggregate,aggregate,Unknown,True,,,,log10 (unit unknown),,,False,无阈值,,,,,aggregate,False,False,False,False

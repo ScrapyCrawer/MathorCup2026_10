@@ -42,6 +42,15 @@
 - 图 18 `X4vg` 原生 SHAP 前几名：Terpinyl acetate、4-vinylguaiacol、Isoamyl lactate；4-vinylguaiacol 方向为正，和 05 的 `strong` 一致。
 - 原生图使用全部 231 个特征，所以理化协变量会进入前几名；Top-3 化合物提名仍以 05 的 216 个单体化合物为准。
 
+## 关键结论（稳定性 × 合理性联合）
+
+- 150 条 Top-3：**A 52**（稳定且化学支持）、**B 78**（稳定但化学证据弱）、**C 4**（化学支持但不稳）、**D 16**（两者都弱）。
+- 50 维联合等级：**高 16 / 中 14 / 低 20**。
+- 高等级代表：`alcohol`、`orange`、`A_esters_isoaa`、`sweetness`、`A_malt_cara`。
+- `X4vg` 的 Top-1 是 4-vinylguaiacol（A），但第 2/3 条是 B，所以整维只能算“中”，不能把三条都当强证据。
+- `dms`、`diacetyl`、`t2n`、`stale_hops` 属于 B/D，联合报告里明确写“稳定性和化学证据都不足/机制不清”。
+- 联合报告：[output/q2/stability_rationality_report.md](output/q2/stability_rationality_report.md)。
+
 ## 关键结论（化学合理性）
 
 - **证据等级**（本文规则）：`strong 24`、`moderate 32`、`weak 41`、`insufficient 53`（150 条）。
@@ -84,14 +93,15 @@
 ## 文件索引
 
 - 图：`output/q2/figure/f01`–`f18`，逐图说明见 `output/q2/figure/README.md`
-- 表：`output/q2/table/t01`–`t32`，逐表说明见 `output/q2/table/README.md`
+- 联合报告：`output/q2/stability_rationality_report.md`
+- 表：`output/q2/table/t01`–`t35`，逐表说明见 `output/q2/table/README.md`
 - 中间结果：`data/processed/q2/`
   - `node_metadata.csv`、`graph_edges.csv`、`graph_nodes.csv`、`graph_modules.csv`
   - `module_sensory.csv`、`module_enrichment_origin.csv`、`module_enrichment_class.csv`
   - `graph_null_modularity.csv`、`knn_sensitivity.csv`、`graph_summary.json`
   - `importance_*.csv`、`importance_scores.csv`、`importance_consensus.csv`、`top10_preliminary.csv`
   - `bootstrap_frequency.csv`、`final_top3.csv`、`method_jaccard*.csv`、`rule_sensitivity.csv`、`stability_summary.csv`、`defect_check.csv`
-  - `threshold_check.csv`、`final_top3_rationality.csv`、`rationality_summary.csv`、`external_importance*.csv`、`six_csv_sign.csv`、`sensory_consistency.csv`、`consumer_support.csv`、`shap_pkg_top_features.csv`
+  - `threshold_check.csv`、`final_top3_rationality.csv`、`rationality_summary.csv`、`chemical_interpretation.csv`、`stability_rationality_joint.csv`、`stability_rationality_summary.csv`、`external_importance*.csv`、`six_csv_sign.csv`、`sensory_consistency.csv`、`consumer_support.csv`、`shap_pkg_top_features.csv`
 - 核心代码：`src/q2/q2_graph.py`、`src/q2/q2_importance.py`、`src/q2/q2_stability.py`、`src/q2/q2_rationality.py`
 
 ## 口径与限制

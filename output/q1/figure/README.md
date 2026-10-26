@@ -12,8 +12,7 @@
 
 - 图 1 上排/下排的区别看面板标题括号里的“原始浓度 / 已 log10”。
 - 所有图的主标题都在图片下方；图内不写解释性长句。
-- 数据来源：`data/processed/chemistry_audit.csv`、`chemistry_log10.csv`。
-
+- 数据来源：`data/processed/q1/chemistry_audit.csv`、`chemistry_log10.csv`。
 ## 建模阶段
 
 | 图号 | 文件 | 标题 | 展示什么 | 一句话结论 |
@@ -29,8 +28,7 @@
 
 - 图题都在图片下方；图 4 的箱线图每点是一个感官维度。
 - 图 5 的横轴是 4.csv 的标准化实测值，不是原始 0–6。
-- 数据来源：`data/processed/`；生成脚本：`src/q1/q1_model.py` + 本 notebook。
-
+- 数据来源：`data/processed/q1/`；生成脚本：`src/q1/q1_model.py` + 本 notebook。
 ## 外部一致性
 
 | 图号 | 文件 | 标题 | 展示什么 | 一句话结论 |

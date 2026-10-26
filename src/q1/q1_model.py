@@ -3,7 +3,7 @@
 
 约定
 ----
-- 输入：data/processed/ 下的 chemistry_log10.csv（保留缺失）、sensory_std.csv、
+- 输入：data/processed/q1/ 下的 chemistry_log10.csv（保留缺失）、sensory_std.csv、
   sensory_grades.csv、column_metadata.csv、sensory_dimensions.csv、
   calibration_params.csv、split_train_test.csv、cv_folds.csv。
 - 预处理（插补 / 缩尾 / 标准化）只在训练折内 fit，再 transform 验证/测试折。
@@ -27,7 +27,7 @@ MISSING_COLS = ["amyl.acetate", "aroma_hops_sum", "methylpyrazine", "X2.3.butane
 
 # __file__ = <root>/src/q1/q1_model.py
 ROOT = Path(__file__).resolve().parents[2]
-PROC = ROOT / "data" / "processed"
+PROC = ROOT / "data" / "processed" / "q1"
 TAB = ROOT / "output" / "q1" / "table"
 FIG = ROOT / "output" / "q1" / "figure"
 

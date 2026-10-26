@@ -49,6 +49,11 @@
 | `consumer_support.csv` | 50×4 | 7.csv 消费者描述符支持 |
 | `shap_pkg_top_features.csv` | 42×7 | shap 包原生图的 3 个维度 Top-14 特征 |
 
+| `chemical_interpretation.csv` | 50×10 | 每维 Top-3、类别、来源、标志物、支持计数、化学解释、警示 |
+
+| `stability_rationality_joint.csv` | 150×31 | 最终 Top-3 的稳定性×化学证据联合表 |
+| `stability_rationality_summary.csv` | 50×18 | 每维联合等级与 A/B/C/D 计数 |
+
 ## 口径
 
 - 主图是 kNN 图（k=8），不是固定阈值图；阈值图只用于说明“为什么不用阈值”。

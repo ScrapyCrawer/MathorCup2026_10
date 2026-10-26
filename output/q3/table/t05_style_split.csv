@@ -1,0 +1,251 @@
+﻿beer,style,role,split,cv_scheme
+6,Amber,main,holdout,holdout30
+11,Amber,main,train,holdout30
+19,Amber,main,train,holdout30
+32,Amber,main,train,holdout30
+43,Amber,main,train,holdout30
+63,Amber,main,train,holdout30
+92,Amber,main,holdout,holdout30
+126,Amber,main,holdout,holdout30
+128,Amber,main,train,holdout30
+137,Amber,main,train,holdout30
+158,Amber,main,holdout,holdout30
+210,Amber,main,train,holdout30
+3,Blond,main,holdout,holdout30
+5,Blond,main,train,holdout30
+30,Blond,main,holdout,holdout30
+35,Blond,main,holdout,holdout30
+46,Blond,main,train,holdout30
+49,Blond,main,train,holdout30
+59,Blond,main,holdout,holdout30
+62,Blond,main,train,holdout30
+64,Blond,main,train,holdout30
+70,Blond,main,holdout,holdout30
+71,Blond,main,train,holdout30
+73,Blond,main,train,holdout30
+76,Blond,main,train,holdout30
+77,Blond,main,train,holdout30
+94,Blond,main,holdout,holdout30
+101,Blond,main,train,holdout30
+110,Blond,main,train,holdout30
+113,Blond,main,train,holdout30
+121,Blond,main,train,holdout30
+125,Blond,main,train,holdout30
+127,Blond,main,train,holdout30
+136,Blond,main,train,holdout30
+149,Blond,main,holdout,holdout30
+164,Blond,main,train,holdout30
+193,Blond,main,train,holdout30
+215,Blond,main,holdout,holdout30
+234,Blond,main,train,holdout30
+238,Blond,main,train,holdout30
+246,Blond,main,train,holdout30
+248,Blond,main,holdout,holdout30
+249,Blond,main,train,holdout30
+14,Brett/cofermented,exploratory,train,loo
+122,Brett/cofermented,exploratory,train,loo
+150,Brett/cofermented,exploratory,train,loo
+203,Brett/cofermented,exploratory,train,loo
+222,Brett/cofermented,exploratory,train,loo
+236,Brett/cofermented,exploratory,train,loo
+25,Brown,main,holdout,holdout30
+36,Brown,main,train,holdout30
+53,Brown,main,train,holdout30
+78,Brown,main,holdout,holdout30
+89,Brown,main,train,holdout30
+98,Brown,main,train,holdout30
+108,Brown,main,train,holdout30
+109,Brown,main,holdout,holdout30
+112,Brown,main,train,holdout30
+129,Brown,main,holdout,holdout30
+206,Brown,main,train,holdout30
+237,Brown,main,train,holdout30
+1,Brut,exploratory,train,loo
+130,Brut,exploratory,train,loo
+192,Brut,exploratory,train,loo
+205,Brut,exploratory,train,loo
+13,Christmas,main,train,holdout30
+38,Christmas,main,holdout,holdout30
+60,Christmas,main,train,holdout30
+95,Christmas,main,train,holdout30
+102,Christmas,main,train,holdout30
+106,Christmas,main,holdout,holdout30
+180,Christmas,main,train,holdout30
+181,Christmas,main,holdout,holdout30
+214,Christmas,main,train,holdout30
+16,Dubbel,main,train,holdout30
+48,Dubbel,main,train,holdout30
+100,Dubbel,main,train,holdout30
+107,Dubbel,main,train,holdout30
+111,Dubbel,main,train,holdout30
+174,Dubbel,main,holdout,holdout30
+187,Dubbel,main,train,holdout30
+194,Dubbel,main,train,holdout30
+198,Dubbel,main,holdout,holdout30
+221,Dubbel,main,holdout,holdout30
+74,Faro,exploratory,train,loo
+151,Faro,exploratory,train,loo
+250,Faro,exploratory,train,loo
+159,Flanders old brown,exploratory,train,loo
+161,Flanders old brown,exploratory,train,loo
+167,Flanders old brown,exploratory,train,loo
+179,Flanders old brown,exploratory,train,loo
+190,Flanders old brown,exploratory,train,loo
+33,Fruitbeer,main,train,holdout30
+50,Fruitbeer,main,holdout,holdout30
+165,Fruitbeer,main,train,holdout30
+177,Fruitbeer,main,train,holdout30
+184,Fruitbeer,main,train,holdout30
+207,Fruitbeer,main,train,holdout30
+227,Fruitbeer,main,train,holdout30
+247,Fruitbeer,main,holdout,holdout30
+8,Hoppy,main,holdout,holdout30
+9,Hoppy,main,train,holdout30
+27,Hoppy,main,train,holdout30
+31,Hoppy,main,holdout,holdout30
+39,Hoppy,main,train,holdout30
+55,Hoppy,main,holdout,holdout30
+65,Hoppy,main,train,holdout30
+72,Hoppy,main,train,holdout30
+79,Hoppy,main,train,holdout30
+80,Hoppy,main,train,holdout30
+97,Hoppy,main,train,holdout30
+114,Hoppy,main,train,holdout30
+120,Hoppy,main,holdout,holdout30
+143,Hoppy,main,holdout,holdout30
+169,Hoppy,main,train,holdout30
+213,Hoppy,main,train,holdout30
+219,Hoppy,main,train,holdout30
+24,Kriek,main,train,holdout30
+54,Kriek,main,holdout,holdout30
+82,Kriek,main,train,holdout30
+88,Kriek,main,train,holdout30
+138,Kriek,main,train,holdout30
+153,Kriek,main,holdout,holdout30
+156,Kriek,main,train,holdout30
+220,Kriek,main,holdout,holdout30
+232,Kriek,main,train,holdout30
+241,Kriek,main,train,holdout30
+12,Lambic,main,train,holdout30
+18,Lambic,main,train,holdout30
+21,Lambic,main,train,holdout30
+41,Lambic,main,train,holdout30
+42,Lambic,main,train,holdout30
+75,Lambic,main,holdout,holdout30
+115,Lambic,main,holdout,holdout30
+116,Lambic,main,train,holdout30
+144,Lambic,main,holdout,holdout30
+162,Lambic,main,train,holdout30
+211,Lambic,main,train,holdout30
+2,Low/No alcohol,main,holdout,holdout30
+10,Low/No alcohol,main,train,holdout30
+40,Low/No alcohol,main,train,holdout30
+83,Low/No alcohol,main,holdout,holdout30
+86,Low/No alcohol,main,train,holdout30
+141,Low/No alcohol,main,train,holdout30
+155,Low/No alcohol,main,train,holdout30
+223,Low/No alcohol,main,train,holdout30
+28,Pils/Lager,main,train,holdout30
+81,Pils/Lager,main,train,holdout30
+90,Pils/Lager,main,train,holdout30
+96,Pils/Lager,main,holdout,holdout30
+119,Pils/Lager,main,holdout,holdout30
+124,Pils/Lager,main,train,holdout30
+139,Pils/Lager,main,train,holdout30
+185,Pils/Lager,main,holdout,holdout30
+209,Pils/Lager,main,train,holdout30
+218,Pils/Lager,main,train,holdout30
+230,Pils/Lager,main,train,holdout30
+7,Saison,main,holdout,holdout30
+20,Saison,main,train,holdout30
+29,Saison,main,train,holdout30
+56,Saison,main,train,holdout30
+58,Saison,main,holdout,holdout30
+132,Saison,main,holdout,holdout30
+145,Saison,main,train,holdout30
+166,Saison,main,train,holdout30
+183,Saison,main,train,holdout30
+242,Saison,main,train,holdout30
+131,Scotch,exploratory,train,loo
+146,Scotch,exploratory,train,loo
+168,Scotch,exploratory,train,loo
+216,Scotch,exploratory,train,loo
+233,Scotch,exploratory,train,loo
+52,Stout/Porter,main,train,holdout30
+61,Stout/Porter,main,holdout,holdout30
+67,Stout/Porter,main,holdout,holdout30
+87,Stout/Porter,main,train,holdout30
+103,Stout/Porter,main,train,holdout30
+123,Stout/Porter,main,train,holdout30
+173,Stout/Porter,main,train,holdout30
+182,Stout/Porter,main,holdout,holdout30
+188,Stout/Porter,main,holdout,holdout30
+201,Stout/Porter,main,train,holdout30
+202,Stout/Porter,main,train,holdout30
+212,Stout/Porter,main,train,holdout30
+231,Stout/Porter,main,train,holdout30
+4,Strong ale,main,train,holdout30
+37,Strong ale,main,train,holdout30
+51,Strong ale,main,train,holdout30
+91,Strong ale,main,holdout,holdout30
+99,Strong ale,main,train,holdout30
+104,Strong ale,main,train,holdout30
+105,Strong ale,main,train,holdout30
+117,Strong ale,main,train,holdout30
+133,Strong ale,main,train,holdout30
+134,Strong ale,main,holdout,holdout30
+148,Strong ale,main,train,holdout30
+170,Strong ale,main,train,holdout30
+175,Strong ale,main,holdout,holdout30
+186,Strong ale,main,train,holdout30
+196,Strong ale,main,holdout,holdout30
+225,Strong ale,main,train,holdout30
+226,Strong ale,main,holdout,holdout30
+235,Strong ale,main,train,holdout30
+15,Tripel,main,train,holdout30
+17,Tripel,main,train,holdout30
+23,Tripel,main,holdout,holdout30
+34,Tripel,main,train,holdout30
+45,Tripel,main,train,holdout30
+47,Tripel,main,holdout,holdout30
+57,Tripel,main,train,holdout30
+66,Tripel,main,holdout,holdout30
+68,Tripel,main,train,holdout30
+69,Tripel,main,train,holdout30
+85,Tripel,main,holdout,holdout30
+93,Tripel,main,train,holdout30
+135,Tripel,main,holdout,holdout30
+140,Tripel,main,train,holdout30
+147,Tripel,main,train,holdout30
+154,Tripel,main,train,holdout30
+157,Tripel,main,train,holdout30
+163,Tripel,main,train,holdout30
+171,Tripel,main,train,holdout30
+189,Tripel,main,holdout,holdout30
+191,Tripel,main,holdout,holdout30
+199,Tripel,main,train,holdout30
+204,Tripel,main,holdout,holdout30
+217,Tripel,main,train,holdout30
+228,Tripel,main,train,holdout30
+239,Tripel,main,train,holdout30
+240,Tripel,main,train,holdout30
+245,Tripel,main,train,holdout30
+26,West Flanders ale,exploratory,train,loo
+84,West Flanders ale,exploratory,train,loo
+118,West Flanders ale,exploratory,train,loo
+176,West Flanders ale,exploratory,train,loo
+178,West Flanders ale,exploratory,train,loo
+200,West Flanders ale,exploratory,train,loo
+244,West Flanders ale,exploratory,train,loo
+22,Wheat,main,holdout,holdout30
+44,Wheat,main,train,holdout30
+142,Wheat,main,train,holdout30
+152,Wheat,main,train,holdout30
+160,Wheat,main,train,holdout30
+172,Wheat,main,holdout,holdout30
+195,Wheat,main,train,holdout30
+197,Wheat,main,holdout,holdout30
+208,Wheat,main,train,holdout30
+224,Wheat,main,train,holdout30
+229,Wheat,main,holdout,holdout30
+243,Wheat,main,train,holdout30

@@ -4,8 +4,8 @@
 输入
 ----
 - `data/processed/q2/final_top3.csv`
-- `data/processed/q2/node_metadata.csv`、`column_metadata.csv`
-- `data/processed/q2/chemistry_log10.csv`、`sensory_std.csv`
+- `data/processed/q2/node_metadata.csv`
+- `data/processed/q1/column_metadata.csv`、`chemistry_log10.csv`、`sensory_std.csv`
 - `data/raw/8.xlsx`：阈值表、GBM MDI、GBM SHAP
 - `data/raw/5.csv`、`6.csv`
 - `output/q1/table/t12_consumer_vs_panel.csv`
@@ -425,3 +425,86 @@ def summary_table(ann: pd.DataFrame, consumer: pd.DataFrame) -> pd.DataFrame:
               n_known=("marker_match", lambda s: int(s.sum())))
          .reset_index())
     return g.merge(consumer, on="dimension", how="left")
+
+# ---------------------------------------------------------------- 化学解释表
+_CHEM_TEXT = {
+    "hops": "酒花萜烯/萜醇（里那醇、香叶醇、香茅醇、葎草烯）是柑橘/花香/草本香气的经典来源",
+    "malt": "麦芽/美拉德产物（甲基吡嗪、糠醛、5-甲基糠醛）贡献谷物/烘烤/焦糖香，酵母酯类补充甜香",
+    "esters": "酵母代谢的乙酸酯/乙酯（乙酸异戊酯、辛酸乙酯、己酸乙酯）对应香蕉/果香/花香",
+    "acidity": "乳酸/乙酸是酸味与酸感的直接来源",
+    "lactic": "乳酸是酸感/酸味的直接来源",
+    "acetic": "乙酸是酸味/醋味的直接来源",
+    "bitternes": "酒花 α-酸/葎草烯是苦味的主要来源",
+    "body": "乙醇、甘油与酯类共同影响醇厚感/酒体",
+    "alcohol": "乙醇、高级醇、乙酯与乙醛共同驱动酒精感/溶剂感",
+    "sweetness": "甘油、乙醇与麦芽糖类影响甜感",
+    "co2": "CO₂ 是理化协变量，不是化合物",
+    "dms": "DMS 是硫代谢/陈化标志物，对应蔬菜/硫味",
+    "diacetyl": "2,3-丁二酮（双乙酰）是奶油/爆米花缺陷标志物",
+    "X4vg": "4-乙烯基愈创木酚由酵母对阿魏酸脱羧生成，对应丁香/烟熏",
+    "t2n": "反-2-壬烯醛是纸板/陈化缺陷标志物",
+    "stale_hops": "α-葎草烯是陈酒花/陈化的参考标志物",
+    "metallic": "铁等金属离子与金属味相关",
+    "orange": "柠檬烯/里那醇等萜类对应柑橘/橙皮",
+    "coriander": "里那醇等萜醇对应芫荽/草本",
+    "clove": "丁香酚/4-乙烯基愈创木酚对应丁香/香料",
+    "barnyard": "4-乙基苯酚/4-乙基愈创木酚等对应畜栏/野生发酵",
+    "overall": "整体喜好是混合信号，单一化合物解释力有限",
+    "aftertaste": "后味是混合信号，单一化合物解释力有限",
+}
+
+def _chem_key(dim: str) -> str:
+    if dim.startswith("A_malt") or dim.startswith("F_malt"):
+        return "malt"
+    if dim.startswith("A_hops") or dim.startswith("F_hops"):
+        return "hops"
+    if dim.startswith("A_esters") or dim.startswith("F_esters"):
+        return "esters"
+    return dim
+
+def chemical_interpretation(ann: pd.DataFrame,
+                            aux: pd.DataFrame | None = None) -> pd.DataFrame:
+    """每个维度一段化学解释 + 支持计数 + 主要警示。
+
+    aux: 可选，`top_physicochemical.csv`；用于补充“理化辅助第一”。
+    """
+    aux1 = {}
+    if aux is not None:
+        a = aux.loc[aux["rank"] == 1]
+        aux1 = {r.dimension: (r.node, float(r.score)) for r in a.itertuples()}
+    rows = []
+    for dim, sub in ann.groupby("dimension", sort=False):
+        top3 = "; ".join(f"{r.node} ({r.feature})" for r in sub.itertuples())
+        classes = "; ".join(pd.unique(sub["chemical_class"]))
+        origins = "; ".join(pd.unique(sub["origin"]))
+        markers = "; ".join(sub.loc[sub["marker_match"], "node"].tolist())
+        supports = sub["support"].value_counts().to_dict()
+        support_txt = " / ".join(f"{k} {supports.get(k, 0)}"
+                                 for k in ["strong", "moderate", "weak", "insufficient"])
+        base = _CHEM_TEXT.get(_chem_key(dim), "该维度缺少明确的单一化学类别解释")
+        if markers:
+            base = base + "；本轮命中典型标志物：" + markers
+        else:
+            base = (base + "；本轮 Top-3 未命中该维度的典型标志物（"
+                    + classes + "），只能作为支持性/统计性证据")
+            if dim in DEFECT_MARKERS:
+                base += "，不能作为该缺陷的化学解释"
+        if dim in aux1:
+            base += f"；理化辅助第一：{aux1[dim][0]}（score={aux1[dim][1]:.3f}）"
+        caveat = []
+        if dim in DEFECT_MARKERS and not len(sub[sub["marker_match"]]):
+            caveat.append(f"未命中已知标志物 {DEFECT_MARKERS[dim]}")
+        if (sub["support"] == "insufficient").any():
+            caveat.append("存在 insufficient 条目")
+        if (sub["gate"] == "exploratory").any():
+            caveat.append("Q1 预测能力弱，Top-3 仅探索性")
+        rows.append(dict(
+            dimension=dim, top3=top3, chemical_classes=classes,
+            origins=origins, marker_hits=markers,
+            support_counts=support_txt,
+            auxiliary_top1=(aux1.get(dim, ("", np.nan))[0]),
+            auxiliary_score=(aux1.get(dim, ("", np.nan))[1]),
+            chemistry_note=base,
+            caveat="；".join(caveat) if caveat else "—",
+        ))
+    return pd.DataFrame(rows)
