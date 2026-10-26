@@ -1,0 +1,45 @@
+﻿style,version,real_scope,mean_abs_diff,max_abs_diff,top_dims
+Blond,compliant,holdout,0.1316387663479541,0.37191235434089487,F_hops_citrus|A_hops_citrus|A_hops_all
+Blond,fidelity,holdout,0.1305908140791275,0.37358099892835755,F_hops_citrus|A_hops_citrus|A_hops_all
+Tripel,compliant,holdout,0.19222233934073898,0.4225384553500485,F_hops_all|metallic|A_hops_tropical
+Tripel,fidelity,holdout,0.1994393343792177,0.4212838498994307,F_hops_all|metallic|A_hops_tropical
+Strong ale,compliant,holdout,0.1805424440713929,0.6102259966854997,F_malt_grain|alcohol|A_malt_burn
+Strong ale,fidelity,holdout,0.17883611469564065,0.6187841608639892,F_malt_grain|alcohol|F_malt_burn
+Hoppy,compliant,holdout,0.2058875590229757,0.6698720545845018,F_hops_noble|F_hops_all|bitternes
+Hoppy,fidelity,holdout,0.21327493855668905,0.7004561471521507,F_hops_noble|F_hops_all|bitternes
+Stout/Porter,compliant,holdout,0.15775013544885494,0.5261058101883693,A_malt_bread|F_malt_burn|A_malt_burn
+Stout/Porter,fidelity,holdout,0.1677252315150447,0.5814698391564792,F_malt_burn|A_malt_bread|A_malt_burn
+Amber,compliant,holdout,0.20211062550301828,0.46882921634328545,A_esters_fruity|A_malt_grain|acidity
+Amber,fidelity,holdout,0.19154171473137457,0.48786117796240713,A_esters_fruity|A_malt_grain|acidity
+Brown,compliant,holdout,0.17557361821369744,0.4873985033188729,X4vg|F_esters_ethac|F_esters_all
+Brown,fidelity,holdout,0.17424672537436642,0.45282402265212607,X4vg|F_esters_ethac|F_esters_all
+Wheat,compliant,holdout,0.15084602922681362,0.7926876452760246,orange|dms|co2
+Wheat,fidelity,holdout,0.158538313193631,0.8274612763386984,orange|dms|co2
+Lambic,compliant,holdout,0.2529478449654494,1.4188953648277234,orange|acidity|acetic
+Lambic,fidelity,holdout,0.25647875985795965,1.4345069377756914,orange|acidity|acetic
+Pils/Lager,compliant,holdout,0.13387125256954663,0.6389920575954201,t2n|F_malt_bread|F_esters_ethac
+Pils/Lager,fidelity,holdout,0.12644744312964987,0.6288565204592284,t2n|F_malt_bread|F_esters_all
+Dubbel,compliant,holdout,0.1911815243726074,0.62090212717546,A_malt_burn|F_esters_ethac|sweetness
+Dubbel,fidelity,holdout,0.20080146143922564,0.6413461913732129,A_malt_burn|F_esters_ethac|sweetness
+Kriek,compliant,holdout,0.2124069580557319,0.7840424405302016,acidity|lactic|alcohol
+Kriek,fidelity,holdout,0.2112801139215465,0.7741883454470877,acidity|lactic|alcohol
+Saison,compliant,holdout,0.2936189119746358,1.4387304823883362,orange|F_esters_isoaa|sweetness
+Saison,fidelity,holdout,0.29105505128341397,1.4223113968577903,orange|F_esters_isoaa|sweetness
+Christmas,compliant,holdout,0.23363296505545456,0.8939893072293631,F_malt_grain|aftertaste|A_malt_grain
+Christmas,fidelity,holdout,0.22585577951736335,0.8656595546785031,F_malt_grain|aftertaste|A_malt_grain
+Fruitbeer,compliant,holdout,0.37698852325716403,1.9587174281508644,F_hops_tropical|A_hops_tropical|A_esters_fruity
+Fruitbeer,fidelity,holdout,0.38144384771467876,1.9347375109409652,F_hops_tropical|A_hops_tropical|A_esters_fruity
+Low/No alcohol,compliant,holdout,0.3572439458752223,1.2421609262779496,alcohol|aftertaste|A_esters_all
+Low/No alcohol,fidelity,holdout,0.3521793197404985,1.2013810466999588,alcohol|aftertaste|A_esters_all
+West Flanders ale,compliant,all,0.2136879207277835,1.1677565843491702,acetic|acidity|lactic
+West Flanders ale,fidelity,all,0.2169400045732821,1.1717933508765972,acetic|acidity|lactic
+Brett/cofermented,compliant,all,0.17242826715915324,0.5711680975637787,barnyard|stale_hops|A_hops_woody
+Brett/cofermented,fidelity,all,0.17042369817937947,0.565255261466815,barnyard|stale_hops|A_hops_woody
+Flanders old brown,compliant,all,0.1752133720172435,0.846097551801454,acidity|lactic|acetic
+Flanders old brown,fidelity,all,0.18233467081062343,0.9287303890747737,acidity|lactic|acetic
+Scotch,compliant,all,0.17889228387323808,0.6635770826631426,A_malt_cara|F_malt_cara|A_malt_all
+Scotch,fidelity,all,0.17639757984090096,0.6452525467556213,A_malt_cara|F_malt_cara|A_malt_all
+Brut,compliant,all,0.33781524477971103,0.8743092548685617,A_hops_noble|A_malt_grain|lactic
+Brut,fidelity,all,0.340315996777011,0.8690576342285641,A_hops_noble|A_malt_grain|lactic
+Faro,compliant,all,0.2642188509555874,1.5858917533991996,sweetness|diacetyl|bitternes
+Faro,fidelity,all,0.26124024562012454,1.5926726372503779,sweetness|diacetyl|bitternes
