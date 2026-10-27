@@ -1,0 +1,111 @@
+﻿style,rank,dimension,cohens_d
+Blond,1,F_hops_citrus,0.616060468320284
+Blond,2,metallic,0.596262884873197
+Blond,3,A_hops_citrus,0.5492458875441835
+Blond,4,X4vg,0.4853387083845394
+Blond,5,A_hops_all,0.2657254987182239
+Tripel,1,alcohol,0.651900275047103
+Tripel,2,F_malt_bread,0.5089748353015313
+Tripel,3,X4vg,0.470107768659066
+Tripel,4,co2,0.4497380706939716
+Tripel,5,bitternes,0.38772945751459137
+Strong ale,1,alcohol,1.9566587143864331
+Strong ale,2,body,1.4353228957705362
+Strong ale,3,F_esters_ethac,1.4100453347195296
+Strong ale,4,F_esters_all,1.376955644864899
+Strong ale,5,F_malt_all,1.34783942813749
+Hoppy,1,F_hops_all,2.0547149629151322
+Hoppy,2,F_hops_noble,1.989227543903804
+Hoppy,3,A_hops_all,1.7031137644167604
+Hoppy,4,A_hops_noble,1.6532907965504036
+Hoppy,5,bitternes,1.640319849979562
+Stout/Porter,1,F_malt_burn,2.054030847582714
+Stout/Porter,2,A_malt_burn,1.9010221124476807
+Stout/Porter,3,F_malt_all,1.7082267262684032
+Stout/Porter,4,A_malt_all,1.5625015221809335
+Stout/Porter,5,body,0.9591656373884052
+Amber,1,stale_hops,0.5900609755553674
+Amber,2,barnyard,0.5380025105194539
+Amber,3,A_hops_woody,0.3733906852040472
+Amber,4,A_esters_fruity,0.2836796892405067
+Amber,5,co2,0.27537344521163754
+Brown,1,F_malt_cara,0.8678278037671379
+Brown,2,A_malt_cara,0.7632877333048961
+Brown,3,F_malt_bread,0.6589447149329588
+Brown,4,F_malt_all,0.6478645217372098
+Brown,5,alcohol,0.48109144640895696
+Wheat,1,coriander,1.4858811255725055
+Wheat,2,orange,0.9753627925671867
+Wheat,3,dms,0.9269601081052636
+Wheat,4,X4vg,0.9018786681781902
+Wheat,5,metallic,0.8707759526528743
+Lambic,1,acidity,2.418128824048033
+Lambic,2,lactic,2.3211191262582322
+Lambic,3,acetic,2.039867077068006
+Lambic,4,barnyard,0.5656018422969443
+Lambic,5,stale_hops,0.5173283718440284
+Pils/Lager,1,t2n,1.6669931253592567
+Pils/Lager,2,dms,1.089109089605311
+Pils/Lager,3,barnyard,0.4418442583942121
+Pils/Lager,4,stale_hops,0.4119328854491031
+Pils/Lager,5,metallic,0.35321537017012716
+Dubbel,1,metallic,0.9535157272893693
+Dubbel,2,F_malt_cara,0.6522358727235461
+Dubbel,3,clove,0.46934476005844894
+Dubbel,4,A_malt_cara,0.46761907001831926
+Dubbel,5,A_malt_all,0.40301635861130536
+Kriek,1,acidity,2.487156543755122
+Kriek,2,A_esters_fruity,2.0095172927921103
+Kriek,3,lactic,2.000593348833747
+Kriek,4,acetic,1.6842782205110318
+Kriek,5,F_esters_fruity,1.6624055863160705
+Saison,1,F_hops_citrus,1.4902360484762007
+Saison,2,F_hops_all,1.2327991537100762
+Saison,3,A_hops_citrus,1.0445952185621536
+Saison,4,F_hops_noble,0.9938079210126523
+Saison,5,bitternes,0.9472430126689988
+Christmas,1,clove,1.8332468859103304
+Christmas,2,F_malt_grain,1.4927676945814592
+Christmas,3,body,1.4396485728115942
+Christmas,4,F_malt_all,1.3866117805883271
+Christmas,5,A_malt_cara,1.3398999006784642
+Fruitbeer,1,F_esters_fruity,1.4634876419834042
+Fruitbeer,2,F_hops_tropical,1.4062883591380921
+Fruitbeer,3,A_esters_fruity,1.3189567925970478
+Fruitbeer,4,sweetness,1.2984417745736887
+Fruitbeer,5,A_esters_isoaa,1.2026284755197363
+Low/No alcohol,1,orange,1.1593410470494907
+Low/No alcohol,2,A_malt_grain,0.48747785637171337
+Low/No alcohol,3,sweetness,0.43681541927697926
+Low/No alcohol,4,clove,0.40933386926198756
+Low/No alcohol,5,F_malt_grain,0.23347725375004394
+West Flanders ale,1,acetic,2.942924840054591
+West Flanders ale,2,lactic,2.010619280964058
+West Flanders ale,3,acidity,2.0077989539216254
+West Flanders ale,4,diacetyl,1.0266731634393813
+West Flanders ale,5,orange,0.6815899019001991
+Brett/cofermented,1,barnyard,1.548503717245579
+Brett/cofermented,2,stale_hops,1.4838928177871735
+Brett/cofermented,3,A_hops_woody,1.3877407809365707
+Brett/cofermented,4,F_hops_woody,1.008498225208364
+Brett/cofermented,5,bitternes,0.927566339558297
+Flanders old brown,1,lactic,1.6559095481290134
+Flanders old brown,2,acidity,1.5922813060801404
+Flanders old brown,3,acetic,1.432402764858164
+Flanders old brown,4,diacetyl,0.9621136965101651
+Flanders old brown,5,F_esters_ethac,0.5443285182853909
+Scotch,1,A_malt_cara,1.8174310976784365
+Scotch,2,F_malt_cara,1.779748711578201
+Scotch,3,A_malt_all,1.3998262177638363
+Scotch,4,F_malt_all,1.2892246955629962
+Scotch,5,body,0.9836951585700823
+Brut,1,A_malt_grain,1.9629654900249964
+Brut,2,A_hops_noble,1.9518435349629115
+Brut,3,dms,1.6904143283392394
+Brut,4,lactic,1.6266904230047585
+Brut,5,A_hops_woody,1.5842341732648144
+Faro,1,sweetness,2.780743338541459
+Faro,2,diacetyl,1.632777442365
+Faro,3,t2n,1.328592708918407
+Faro,4,lactic,1.0431270356939963
+Faro,5,A_malt_cara,0.8546487977335951

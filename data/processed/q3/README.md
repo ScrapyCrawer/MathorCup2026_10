@@ -1,6 +1,6 @@
-# Q3 中间数据说明（第一、二、三、四步）
+# Q3 中间数据说明（完整五步）
 
-生成脚本：`src/q3/01_preprocess.ipynb`、`src/q3/02_generate.ipynb`、`src/q3/03_validate.ipynb`、`src/q3/04_migration.ipynb`、`src/q3/04_migration.ipynb`
+生成脚本：`src/q3/01_preprocess.ipynb`、`src/q3/02_generate.ipynb`、`src/q3/03_validate.ipynb`、`src/q3/04_migration.ipynb`、`src/q3/05_fingerprint.ipynb`
 
 ## 文件
 
@@ -79,3 +79,20 @@
 - 仿射：P(Tripel) 0.006 → 0.545。
 - 风险增加条数：全部方法/风险模式均为 0。
 - strict 版浓度上升条数：0；neutral 版允许升到阈值，见 `migration_defect.csv`。
+
+## 第五步新增
+
+| 文件 | 行×列 | 说明 |
+|---|---|---|
+| `fingerprint_full.csv` | 4752×12 | 22 风格 × 216 化合物的三路证据 |
+| `fingerprint_top10.csv` | 220×12 | 每风格 Top-10 |
+| `fingerprint_dims.csv` | 110×4 | 每风格正向 top 5 感官维度 |
+| `fingerprint_stability.csv` | 22×6 | 风格内 bootstrap top-10 Jaccard |
+| `fingerprint_sensitivity.csv` | 7×5 | 权重/Q2/维度/真实-合成 FC |
+
+## 第五步关键数字
+
+- 主风格指纹：0.40 log2FC + 0.35 SHAP + 0.25 Q2；小风格：0.60 log2FC + 0.40 Q2。
+- 主风格 Top-10 平均 bootstrap Jaccard：0.666。
+- 敏感性最低场景：synthetic_fc，Jaccard 0.508。
+- 合成 FC vs 真实 FC：top-10 Jaccard 0.508。

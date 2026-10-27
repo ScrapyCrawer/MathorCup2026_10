@@ -30,3 +30,11 @@
 | 图 8 | `f08_migration_probability.png` | 逐样本目标风格概率 | 每个点是一条 Pils/Lager 样本，橙色=迁移前、蓝色=迁移后，灰色线连接同一样本 | 迁移前全部接近 0；均值平移约 0.36、仿射约 0.55 |
 | 图 9 | `f09_migration_defects.png` | 逐样本缺陷浓度前后对比 | 每个点是一条源样本；横轴源/neutral/strict，虚线为阈值 | strict 被压到阈值或保持源值；neutral 可升到阈值 |
 | 图 10 | `f10_migration_sensory.png` | 迁移前后感官变化 | 5 个关键维度 × 4 方法/风险 | alcohol/body 明显向 Tripel 移动 |
+
+## 第五步：风味指纹
+
+| 编号 | 文件 | 图题 | 内容 | 结论 |
+|---|---|---|---|---|
+| 图 11 | `f11_fingerprint_heatmap.png` | 风格指纹热图 | 22 风格 × Top-10 高频化合物的 log2FC | 风格间方向/强度差异明显 |
+| 图 12 | `f12_style_dims.png` | 风格相关感官维度 | 22 风格 × 25 个高区分度的 Cohen's d | 给 Q2 Top-3 映射提供依据 |
+| 图 13 | `f13_fingerprint_stability.png` | 指纹稳定性 | 敏感性场景 + bootstrap Jaccard | 主风格大多在 0.5–0.8 |

@@ -43,3 +43,13 @@
 | 表 21 | `t21_migration_classifier.csv` | 迁移前后 P(Tripel) | 均值平移 0.361 |
 | 表 22 | `t22_migration_sensory.csv` | 迁移前后 50 维连续 z | 供画像变化分析 |
 | 表 23 | `t23_migration_metrics.csv` | 方法/风险汇总 | 见上 |
+
+## 第五步：风味指纹
+
+| 编号 | 文件 | 内容 | 关键结论 |
+|---|---|---|---|
+| 表 24 | `t24_fingerprint_full.csv` | 22 风格 × 216 化合物的三路证据 | 全量指纹 |
+| 表 25 | `t25_fingerprint_top10.csv` | 每风格 Top-10 | 主风格平均 Jaccard 0.666 |
+| 表 26 | `t26_fingerprint_dims.csv` | 每风格正向 top 5 感官维度 | 用于 Q2 Top-3 映射 |
+| 表 27 | `t27_fingerprint_stability.csv` | bootstrap top-10 Jaccard / rank ρ | 逐风格稳定性 |
+| 表 28 | `t28_fingerprint_sensitivity.csv` | 权重/Q2/维度/合成 FC | 见敏感性结论 |
